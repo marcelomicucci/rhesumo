@@ -1,0 +1,309 @@
+{
+ "id": "semana-2026-11-28",
+ "data": "2026-11-28",
+ "semanal": true,
+ "numero": 31,
+ "manchete": "demanda de viagens e eventos avança enquanto clima, capacidade e regras operacionais exigem contingência",
+ "resumo_executivo": [
+  "A aviação brasileira transportou 110,9 milhões de passageiros de janeiro a outubro, enquanto o turismo internacional deixou R$ 53,8 bilhões no país e o Réveillon de Fortaleza tem previsão de 760 mil turistas.",
+  "A oferta e a disputa por passageiros corporativos se reorganizam: a Latam liderou o mercado doméstico de outubro com 39,8%, a Gol lançou nova cabine e o estudo Air Monitor 2027 prevê alta de até 5,3% nas tarifas econômicas dentro da América do Sul.",
+  "Chuva intensa, fumaça e queimadas seguem pressionando mobilidade e operações no Norte, Sudeste e Centro-Oeste; Belém registrou mais de 15 focos de incêndio e o fim de semana tem alertas para temporais e inundações.",
+  "A IA avança para reservas e para a rotina de startups: a Agoda integrou agente de reserva ao Meta Muse e levantamento da ABStartups aponta adoção por 85% das startups brasileiras.",
+  "A transição regulatória exige preparação: novas regras para IBS e CBS afetam optantes do Simples, e o eSocial determina atualização das jornadas após o fim da escala 6x1."
+ ],
+ "alertas": [
+  {
+   "titulo": "Corredor de umidade e primeira ZCAS provocam temporais do Norte ao Sudeste e risco de inundações no Sul",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/meio-ambiente/noticia/2026/11/28/corredor-de-umidade-deve-provocar-temporais-do-norte-ao-sudeste-neste-fim-de-semana-sul-tem-risco-de-inundacoes.ghtml",
+   "publicado_em": "2026-11-28",
+   "categoria": "clima",
+   "local": "Norte, Sudeste e Sul do Brasil, com atenção a áreas urbanas e de encosta",
+   "periodo": "28 e 29/11; instabilidades podem persistir nos primeiros dias da semana seguinte",
+   "resumo": "Um corredor de umidade favorece temporais com chuva forte, raios e rajadas de até 85 km/h. A primeira ZCAS do período chuvoso está prevista para sábado e domingo; no Sul, a previsão indica chuva de até 180 mm e risco de transbordamento de rios já cheios.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "São Paulo tem alerta para tempestades, alagamentos e deslizamentos neste sábado",
+   "fonte": "Agência SP",
+   "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-risco-de-tempestades-em-sao-paulo-neste-sabado-28/",
+   "publicado_em": "2026-11-27",
+   "categoria": "clima",
+   "local": "Estado de São Paulo, com atenção ao Litoral Norte e às regiões central e leste",
+   "periodo": "28/11",
+   "resumo": "A Defesa Civil prevê pancadas de chuva moderada a forte, raios, rajadas de vento e possibilidade de granizo isolado. Há risco de alagamentos, enxurradas, elevação de rios e córregos e deslizamentos em áreas de encosta sobre solo encharcado.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Goiás tem 162 municípios sob alerta potencial de tempestades",
+   "fonte": "Portal 6",
+   "url": "https://portal6.com.br/2026/11/28/sobe-para-162-numero-de-municipios-goianos-com-alerta-de-tempestades-neste-final-de-semana/",
+   "publicado_em": "2026-11-28",
+   "categoria": "clima",
+   "local": "Goiás, especialmente as regiões Central e Sul",
+   "periodo": "28/11",
+   "resumo": "O boletim do Cimehgo colocou 162 dos 246 municípios goianos sob risco potencial de tempestades, com chuva de 20 a 40 mm por hora, podendo chegar a 60 mm no dia, granizo, descargas elétricas e rajadas acima de 60 km/h.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "INMET emite alerta amarelo de chuvas intensas para Manaus e região",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/11/27/chuvas-intensas-de-ate-50-mm-em-manaus-e-regiao-alerta-amarelo-do-inmet-risco-baixo-de-alagamentos",
+   "publicado_em": "2026-11-27",
+   "categoria": "clima",
+   "local": "Manaus e cidades do Centro Amazonense",
+   "periodo": "28/11, das 0h às 23h59",
+   "resumo": "O alerta amarelo prevê chuva de até 30 mm por hora e ventos de até 60 km/h, com risco de corte de energia, queda de galhos, alagamentos e descargas elétricas.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Fiscalização aérea identifica mais de 15 focos de queimadas em Belém",
+   "fonte": "Agência Belém",
+   "url": "https://agencia.belem.pa.gov.br/fiscalizacao-aerea-identifica-mais-de-15-focos-de-queimadas-em-belem/",
+   "publicado_em": "2026-11-27",
+   "categoria": "clima",
+   "local": "Belém (PA)",
+   "periodo": "27/11; monitoramento e investigação em andamento",
+   "resumo": "Uma operação integrada identificou mais de 15 focos de incêndio em diferentes áreas de Belém, com suspeita de origem criminosa. O monitoramento mapeou concentração de fumaça e riscos à saúde e à segurança de comunidades próximas.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Greve de pilotos na Aerolíneas Argentinas deixa efeitos residuais em voos entre Brasil e Argentina",
+   "fonte": "VisaHQ (fonte original: Clarín)",
+   "url": "https://www.visahq.news/es/2026-11-27/br/pilots-strike-at-aerolneas-argentinas-ripples-into-brazil-argentina-business-travel/",
+   "publicado_em": "2026-11-27",
+   "categoria": "greve",
+   "local": "Buenos Aires (EZE/AEP), São Paulo/Guarulhos (GRU) e Rio de Janeiro/Galeão (GIG)",
+   "periodo": "Greve de 26 a 27/11; ajustes de horário podem se estender até o fim de semana",
+   "resumo": "A paralisação de 24 horas levou ao cancelamento ou remarcação de cerca de 300 voos e afetou 6.000 passageiros, incluindo conexões entre Buenos Aires, São Paulo e Rio. A greve terminou ao meio-dia de 27/11, mas empresas relataram reacomodação limitada e tarifas de última hora elevadas.",
+   "severo": true,
+   "idioma_original": "es"
+  },
+  {
+   "titulo": "Norse Atlantic cancela todos os voos e pede falência na subsidiária norueguesa",
+   "fonte": "Skift",
+   "url": "https://skift.com/2026/11/27/norse-atlantic-collapses-as-norwegian-arm-files-for-bankruptcy/",
+   "publicado_em": "2026-11-27",
+   "categoria": "sistemas",
+   "local": "Voos da Norse Atlantic Airways",
+   "periodo": "A partir de 27/11; sem normalização informada",
+   "resumo": "A Norse Atlantic cancelou todos os voos e interrompeu as vendas depois de sua subsidiária norueguesa decidir pedir falência por não conseguir captar caixa no curto prazo. O pedido não se estende à controladora listada nem à subsidiária do Reino Unido; as 12 aeronaves Boeing 787 tiveram avisos de término de arrendamento contestados.",
+   "severo": true,
+   "idioma_original": "en"
+  },
+  {
+   "titulo": "Greve no handling da SATA nos Açores mantém risco de cancelamentos até domingo",
+   "fonte": "Correio da Manhã / Lusa",
+   "url": "https://www.cmjornal.pt/sociedade/detalhe/greve-no-handling-da-sata-com-adesao-superior-a-90",
+   "publicado_em": "2026-11-26",
+   "categoria": "greve",
+   "local": "Aeroportos dos Açores, Portugal",
+   "periodo": "26 a 29/11",
+   "resumo": "A greve dos serviços de assistência em terra da SATA teve adesão superior a 90%. A empresa ativou plano de contingência e permitiu alterações de reserva antes ou depois da paralisação, mas houve relato de um enorme número de voos cancelados.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Ataques houthis continuam afetando a alta temporada de Riyadh",
+   "fonte": "Skift",
+   "url": "https://skift.com/2026/11/26/houthi-attacks-gut-riyadhs-peak-season",
+   "publicado_em": "2026-11-26",
+   "categoria": "conflito",
+   "local": "Riyadh, Arábia Saudita; King Khalid International Airport e King Abdullah Financial District",
+   "periodo": "Desde outubro; ataque mais recente citado em 24/11",
+   "resumo": "Ataques contra o aeroporto King Khalid interromperam voos de entrada no início da alta temporada. Uma sequência de ataques, incluindo o mais recente em 24/11 no distrito financeiro King Abdullah, manteve companhias estrangeiras, organizadores de eventos e visitantes internacionais afastados.",
+   "severo": true,
+   "idioma_original": "en"
+  },
+  {
+   "titulo": "Mpox chega a quatro casos confirmados no Piauí em 2026",
+   "fonte": "G1 PI",
+   "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/26/mpox-piaui-casos-confirmados.ghtml",
+   "publicado_em": "2026-11-26",
+   "categoria": "saude",
+   "local": "Teresina (PI)",
+   "periodo": "2026; dado informado em 26/11",
+   "resumo": "O Piauí tinha quatro casos confirmados de mpox em 2026, concentrados em Teresina, e outros nove casos suspeitos. O Brasil somava 1.631 casos confirmados em 2026.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Aviação brasileira supera marca de 100 milhões de passageiros em 2026",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/empresas/2026/11/aviacao-brasileira-supera-marca-de-100-milhoes-de-passageiros-em-2026_233891.html",
+     "publicado_em": "2026-11-23",
+     "resumo": "De janeiro a outubro, a aviação brasileira transportou 110,9 milhões de passageiros domésticos e internacionais, alta de cerca de 3,8% sobre os 106,8 milhões de 2025. Em outubro, o mercado internacional somou 2,5 milhões de passageiros, alta de 6,6%, enquanto o doméstico ficou em 8,8 milhões, 1,1% abaixo de outubro do ano anterior.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Latam atinge 40% de participação no mercado doméstico em outubro; Gol e Azul seguem próximas",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/pesquisas-e-estatisticas/2026/11/latam-atinge-40-de-participacao-de-mercado-domestico-em-outubro-gol-e-azul-seguem-coladas_233902.html",
+     "publicado_em": "2026-11-24",
+     "resumo": "O mercado aéreo doméstico transportou cerca de 8,84 milhões de passageiros em outubro. A Latam liderou, com 3,51 milhões e 39,8% de participação, seguida por Gol, com 30,6%, e Azul, com 29,6%; em RPK, as participações foram de 41,2%, 29,9% e 28,8%.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Gol lança nova cabine para disputar passageiro corporativo e de maior renda",
+     "fonte": "Valor Econômico",
+     "url": "https://valor.globo.com/empresas/noticia/2026/11/25/gol-lana-nova-cabine-para-disputar-passageiro-corporativo-e-de-maior-renda.ghtml",
+     "publicado_em": "2026-11-25",
+     "resumo": "A Gol lançou uma nova cabine para disputar passageiros corporativos e de maior renda. A companhia incorporou o Airbus A330 à frota e lançou a cabine business de longa distância Insignia; a Latam é hoje a única aérea com cabine premium sem assento do meio nas aeronaves maiores em voos domésticos no Brasil.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Norse Atlantic cancela todos os voos e pede falência na subsidiária norueguesa",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/11/27/norse-atlantic-collapses-as-norwegian-arm-files-for-bankruptcy/",
+     "publicado_em": "2026-11-27",
+     "resumo": "A Norse Atlantic cancelou todos os voos e interrompeu as vendas depois de sua subsidiária norueguesa decidir pedir falência por falta de caixa no curto prazo. O pedido não se estende à controladora listada nem à subsidiária do Reino Unido; os avisos de término de arrendamento sobre as 12 aeronaves Boeing 787 foram contestados.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "COO da Agoda diz que ninguém sabe ainda qual será o modelo de negócio das reservas por IA",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/11/27/agodas-coo-on-ai-booking-nobody-knows-the-business-model-yet",
+     "publicado_em": "2026-11-27",
+     "resumo": "O COO da Agoda afirmou que a reserva por IA é disruptiva, mas que ainda não há clareza sobre o modelo de negócio ou a forma comercial. A agência integrou o Meta Muse, agente que pesquisa e reserva em nome do usuário, e vê ChatGPT e Gemini como oportunidade.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "8 em cada 10 startups brasileiras já usam inteligência artificial, mostra levantamento",
+     "fonte": "Valor Econômico",
+     "url": "https://valor.globo.com/inovacao/noticia/2026/11/27/8-em-cada-10-startups-brasileiras-ja-usam-inteligencia-artificial-mostra-levantamento.ghtml",
+     "publicado_em": "2026-11-27",
+     "resumo": "A inteligência artificial faz parte da rotina de 85% das startups brasileiras, segundo a nona edição do Mapeamento do Ecossistema Brasileiro de Startups da ABStartups, com dados de 3.136 empresas de todos os estados coletados entre setembro e novembro. Healthtechs ultrapassaram edtechs como principal segmento do ecossistema.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "Feira Pará Negócios espera movimentar R$ 40 milhões e receber 40 mil visitantes em Belém",
+     "fonte": "G1",
+     "url": "https://g1.globo.com/pa/para/noticia/2026/11/23/feira-para-negocios-espera-movimentar-r-40-milhoes-e-reunir-40-mil-visitantes-em-belem.ghtml",
+     "publicado_em": "2026-11-23",
+     "resumo": "A 12ª Feira Pará Negócios será realizada de 4 a 6 de dezembro no Hangar, em Belém, com o tema Inovação e Negócios Sustentáveis na Amazônia. A organização espera 40 mil visitantes, 360 expositores, R$ 40 milhões em negócios e a capacitação de cerca de 11 mil pessoas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Réveillon de Fortaleza deve movimentar R$ 7 bilhões e gerar mais de 174 mil empregos",
+     "fonte": "Prefeitura de Fortaleza",
+     "url": "https://www.fortaleza.ce.gov.br/noticias/reveillon-de-fortaleza-deve-movimentar-r-7-bilhoes-na-economia-e-gerar-mais-de-174-mil-empregos",
+     "publicado_em": "2026-11-26",
+     "resumo": "A Prefeitura estima impacto econômico de R$ 7 bilhões, sendo R$ 5,1 bilhões diretos, e 174.272 empregos formais e informais. A previsão é receber 760 mil turistas entre 23 de dezembro de 2026 e 8 de janeiro de 2027, com ocupação hoteleira de até 95% e estadia média de nove dias; a programação será distribuída em três polos.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Centro de Convenções de Castanhal chega a 65% das obras e gera mais de 170 empregos",
+     "fonte": "Agência Pará",
+     "url": "https://agenciapara.com.br/noticia/80736/centro-de-convencoes-de-castanhal-alcanca-65-de-obras-executadas-e-gera-mais-de-170-empregos-locais",
+     "publicado_em": "2026-11-24",
+     "resumo": "O Centro de Convenções de Castanhal chegou a 65% de execução, com acabamento do pavilhão de feiras e cobertura de auditórios e teatro. O equipamento prevê pavilhão para feiras e exposições, salão de eventos e oito salas multiuso, com entrega no primeiro semestre de 2027; a obra gera mais de 170 empregos locais.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Semana Internacional do Café 2026 movimenta R$ 200 milhões em negócios",
+     "fonte": "Diário do Comércio",
+     "url": "https://diariodocomercio.com.br/agronegocio/semana-internacional-cafe-2026-balanco-negocios/",
+     "publicado_em": "2026-11-27",
+     "resumo": "A 14ª Semana Internacional do Café, realizada de 11 a 13 de novembro no Expominas, gerou R$ 200 milhões em negócios, 33% acima de 2025. A visitação chegou a 29 mil, alta de 7%, com 61% de decisores de compra, 3 mil compradores de café verde, 360 rodadas de negócios, mais de 200 expositores e representantes de 33 países e das 27 unidades da Federação.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Simples Nacional terá novas regras para IBS e CBS",
+     "fonte": "CBIC",
+     "url": "https://cbic.org.br/reforma-tributaria-simples-nacional-tera-novas-regras-para-ibs-e-cbs/",
+     "publicado_em": "2026-11-25",
+     "resumo": "Resolução do Comitê Gestor do Simples Nacional, publicada em 24/11, regulamenta apuração, recolhimento e creditamento de IBS e CBS por optantes do Simples, com tabelas e percentuais para 2027 e 2028. O regime de caixa para apuração termina a partir de 2027, e valores ainda não recebidos até 31 de dezembro de 2026 deverão entrar na apuração de dezembro.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Com efeito Trabuco, dólar cai 7,07% na semana, maior queda desde 2008 para o período",
+     "fonte": "Valor Econômico",
+     "url": "https://valor.globo.com/financas/noticia/2026/11/27/com-efeito-trabuco-dolar-despenca-7percent-na-semana-maior-queda-desde-2008-para-o-periodo.ghtml",
+     "publicado_em": "2026-11-27",
+     "resumo": "O dólar à vista caiu 4% na sexta-feira, fechando a R$ 5,5146 após mínima de R$ 5,4795, e acumulou queda de 7,07% na semana, a maior semanal desde outubro de 2008. O movimento ocorreu após a confirmação de Luiz Carlos Trabuco para a Fazenda em 2027, enquanto o mercado aguardava medidas concretas de ajuste de gastos.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Fim da escala 6x1 exige atualização das jornadas no eSocial até 15 de janeiro",
+     "fonte": "eSocial",
+     "url": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro/",
+     "publicado_em": "2026-11-27",
+     "resumo": "A Emenda Constitucional nº 141/2026 entra em vigor em 16 de dezembro de 2026, com dois dias de descanso semanal e jornada máxima de 42 horas, reduzida para 40 horas um ano depois, sem redução salarial. A partir de 1º de dezembro, o eSocial terá novos códigos; todos os empregadores devem atualizar os vínculos ativos até 15 de janeiro de 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Um ano após a COP30, 10 das 37 obras anunciadas em Belém seguem inacabadas",
+     "fonte": "R7",
+     "url": "https://noticias.r7.com/para/obras-inacabadas-da-cop30-preocupam-cidadaos-de-belem-que-devem-enfrentar-enchentes-27112026/",
+     "publicado_em": "2026-11-27",
+     "resumo": "De 37 obras anunciadas por Belém para a COP30, dez seguem inacabadas, incluindo uma estação de passageiros junto ao Aeroporto Internacional de Belém e projetos de mobilidade urbana. Moradores temem enchentes no inverno amazônico; a prefeitura atribui atrasos a mudanças de projeto e burocracia.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Estudo Amex GBT prevê alta de até 5,3% nas tarifas econômicas da América do Sul em 2027",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/aviacao/2026/11/amex-gbt-preve-passagens-mais-caras-e-aponta-pressao-sobre-viagens-corporativas-em-2027_233906.html",
+     "publicado_em": "2026-11-24",
+     "resumo": "O Air Monitor 2027, da American Express Global Business Travel, prevê alta de 4,2% a 5,3% nas tarifas de classe econômica em voos dentro da América do Sul, de 1,8% a 2,3% entre a região e a Europa e de 1,9% a 2,4% entre a região e a América do Norte. Em 2025, a receita acessória de 58 companhias comparáveis cresceu 13,4%, contra 7,2% da receita total.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 103
+}

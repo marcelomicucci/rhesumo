@@ -1,0 +1,322 @@
+{
+ "id": "2026-11-30",
+ "data": "2026-11-30",
+ "semanal": false,
+ "numero": 32,
+ "manchete": "Clima e capacidade operacional entram no centro das decisões de viagens, eventos e turismo",
+ "resumo_executivo": [
+  "Alertas de fumaça, chuva, baixa visibilidade e interrupções de transporte exigem contingência em Manaus, no Amazonas e na Grande São Paulo.",
+  "O plano aeroviário recomenda decidir entre 2028 e 2032 sobre um novo aeroporto de grande porte em São Paulo; a demanda projetada para a área terminal chega a 165,6 milhões de passageiros em 2056.",
+  "Parintins 2027 esgotou 5.428 ingressos em cerca de 30 minutos, enquanto o Amazônia POP adiou a programação por causa da fumaça em Manaus.",
+  "A mudança da jornada pressiona custos: 87% dos bares e restaurantes preveem reajuste.",
+  "Há oportunidades no edital de R$ 34.700.452,11 do IFMA para agenciamento e organização de eventos institucionais, com propostas até 17 de dezembro."
+ ],
+ "alertas": [
+  {
+   "titulo": "Defesa Civil emite alerta de risco severo para alagamentos em Manaus",
+   "fonte": "G1 Amazonas",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/defesa-civil-emite-alerta-de-risco-severo-para-alagamentos-em-manaus-qualidade-do-ar-varia-entre-boa-e-moderada.ghtml",
+   "publicado_em": "2026-11-29",
+   "categoria": "clima",
+   "local": "Manaus (AM)",
+   "periodo": "29/11, com aviso específico válido até 23h",
+   "resumo": "A Defesa Civil emitiu alertas de risco severo de alagamentos e deslizamentos em meio à previsão de chuva ao longo do domingo. A precipitação poderia reduzir a fumaça; a qualidade do ar variava entre boa e moderada.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Prefeitura de Manaus mantém escolas e parques fechados por causa da qualidade do ar",
+   "fonte": "G1 Amazonas",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/prefeitura-de-manaus-mantem-escolas-parque-cidade-da-crianca-e-complexos-de-educacao-especial-fechados-nesta-segunda-devido-a-qualidade-do-ar.ghtml",
+   "publicado_em": "2026-11-29",
+   "categoria": "saude",
+   "local": "Manaus (AM)",
+   "periodo": "30/11; suspensão iniciada em 26/11",
+   "resumo": "As aulas da rede municipal e o funcionamento de parques e complexos de educação especial continuariam suspensos em 30/11 devido à péssima qualidade do ar. A suspensão ocorreu após piora do ar e aumento de atendimentos a crianças com problemas respiratórios.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Paralisação de 24 linhas da Viação Miracatiba afeta transporte metropolitano na Grande SP",
+   "fonte": "G1 São Paulo",
+   "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/30/paralisacao-de-linhas-da-viacao-miracatiba-afeta-transporte-metropolitano-na-grande-sp.ghtml",
+   "publicado_em": "2026-11-30",
+   "categoria": "greve",
+   "local": "Cotia, Embu das Artes, Itapecerica da Serra, Taboão da Serra e outras cidades da Grande São Paulo",
+   "periodo": "30/11, durante a manhã; sem normalização informada na coleta",
+   "resumo": "Ao menos 24 linhas metropolitanas da Viação Miracatiba foram interrompidas após representantes sindicais bloquearem a entrada da garagem. As linhas atendem municípios da Grande São Paulo e fazem ligações com São Paulo e Osasco.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Surto de ebola avança no leste da República Democrática do Congo",
+   "fonte": "G1 Mundo",
+   "url": "https://g1.globo.com/mundo/noticia/2026/11/30/surto-de-ebola-deixa-mais-de-6-mil-mortos-na-republica-democratica-do-congo.ghtml",
+   "publicado_em": "2026-11-30",
+   "categoria": "saude",
+   "local": "Leste da República Democrática do Congo",
+   "periodo": "Desde meados de maio; dados divulgados em 29/11",
+   "resumo": "O governo registrava 12.254 infectados e 6.025 mortes desde a declaração do surto, em meados de maio. A resposta era prejudicada pela violência de grupos rebeldes e por ataques contra equipes de saúde.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Terremoto de magnitude 7,4 atinge o Alasca e alerta de tsunami é cancelado",
+   "fonte": "G1 Mundo",
+   "url": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-alasca.ghtml",
+   "publicado_em": "2026-11-30",
+   "categoria": "clima",
+   "local": "Mar de Bering e Ilhas Aleutas, Alasca",
+   "periodo": "30/11; alerta posteriormente rebaixado e cancelado",
+   "resumo": "Um terremoto de magnitude 7,4 foi seguido por réplicas de magnitude 7,2 e 6,2. O alerta de tsunami para partes das Aleutas foi posteriormente rebaixado e cancelado; não havia ameaça para outras áreas costeiras do Pacífico nos Estados Unidos ou no Canadá.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "EUA destroem drone iraniano no Estreito de Ormuz",
+   "fonte": "G1 Mundo",
+   "url": "https://g1.globo.com/mundo/noticia/2026/11/30/eua-destroem-drone-do-ira-que-tentava-instalar-minas-no-estreito-de-ormuz.ghtml",
+   "publicado_em": "2026-11-30",
+   "categoria": "conflito",
+   "local": "Estreito de Ormuz",
+   "periodo": "29/11; episódio informado em 30/11",
+   "resumo": "Forças dos Estados Unidos destruíram um drone marítimo iraniano antes que ele instalasse minas no Estreito de Ormuz. Segundo o Comando Central dos EUA, mais de 4 mil embarcações comerciais atravessaram o estreito sob proteção americana nos últimos meses.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Voo da Azul retorna a Manaus por baixa visibilidade em Porto Urucu",
+   "fonte": "G1 Amazonas",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/video-voo-da-azul-retorna-a-manaus-por-baixa-visibilidade-em-porto-urucu.ghtml",
+   "publicado_em": "2026-11-28",
+   "categoria": "aeroporto",
+   "local": "Porto Urucu e Aeroporto Internacional Eduardo Gomes, Manaus (AM)",
+   "periodo": "28/11; voo retomado após melhora da visibilidade",
+   "resumo": "O voo AD 9585, da Azul, retornou a Manaus porque a baixa visibilidade impediu o pouso em Porto Urucu. Após a melhora das condições meteorológicas, a aeronave decolou novamente e pousou em segurança.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Fumaça prejudica navegação no Rio Amazonas",
+   "fonte": "G1 Amazonas",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/video-embarcacoes-emitem-sinais-sonoros-para-evitar-acidentes-em-meio-a-fumaca-que-encobre-o-rio-amazonas.ghtml",
+   "publicado_em": "2026-11-28",
+   "categoria": "clima",
+   "local": "Rio Amazonas, região de Parintins (AM)",
+   "periodo": "28/11; situação informada na data da reportagem",
+   "resumo": "A fumaça provocada por queimadas reduziu a visibilidade no Rio Amazonas, na região de Parintins. Embarcações de grande porte passaram a emitir sinais sonoros para alertar sobre outros barcos durante a navegação.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Chuva com ventos fortes arrasta telhados de barracas em praia de Palmas",
+   "fonte": "G1 Tocantins",
+   "url": "https://g1.globo.com/to/tocantins/noticia/2026/11/29/chuva-forte-arrasta-telhados-de-barracas-e-causa-estragos-em-praia-de-palmas.ghtml",
+   "publicado_em": "2026-11-29",
+   "categoria": "clima",
+   "local": "Praia dos Buritis, Palmas (TO)",
+   "periodo": "29/11; sem feridos relatados na última atualização",
+   "resumo": "Uma chuva forte de cerca de meia hora atingiu a região central de Palmas e provocou estragos na Praia dos Buritis. O vento arrastou telhados e pelo menos cinco barracas foram danificadas.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Incêndio na Linha 11-Coral interrompe trens e afeta o Expresso Aeroporto",
+   "fonte": "G1 São Paulo",
+   "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/29/video-incendio-atinge-fiacao-sobre-trilhos-da-linha-11-coral-no-bras-e-circulacao-de-trens-esta-paralisada.ghtml",
+   "publicado_em": "2026-11-29",
+   "categoria": "sistemas",
+   "local": "Brás e Tatuapé, São Paulo (SP)",
+   "periodo": "29/11, das 19h35 às 20h57; circulação retomada",
+   "resumo": "Um incêndio na fiação sobre os trilhos da Linha 11-Coral, perto da estação Brás, levou passageiros a desembarcar e caminhar pelos trilhos. A operação entre Brás e Tatuapé e o Serviço Expresso Aeroporto foram retomados após a interrupção.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Tempestade coloca Juiz de Fora em alerta máximo para deslizamentos",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo",
+   "publicado_em": "2026-11-29",
+   "categoria": "clima",
+   "local": "Juiz de Fora (MG)",
+   "periodo": "29/11; previsão de novas chuvas mantinha o alerta",
+   "resumo": "Uma tempestade acumulou 17 mm de chuva em três horas e levou Juiz de Fora ao alerta máximo para risco de deslizamentos. A Defesa Civil contabilizava 186 ocorrências até o início da tarde, sem vítimas ou desabrigados, e havia pontos de alagamento.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Fortaleza pode recomendar suspensão de eventos por calor extremo",
+   "fonte": "G1 Ceará",
+   "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/fortaleza-pode-recomendar-suspensao-de-eventos-por-causa-de-calor-extremo-associado-ao-fenomeno-el-nino.ghtml",
+   "publicado_em": "2026-11-30",
+   "categoria": "clima",
+   "local": "Fortaleza (CE)",
+   "periodo": "A partir do decreto publicado em 24/11; em períodos de risco associado ao calor extremo",
+   "resumo": "Órgãos que integram o Comitê de Enfrentamento dos Efeitos do El Niño podem recomendar a suspensão de eventos públicos e privados com concentração de pessoas. A decisão será baseada no monitoramento do tempo, em avisos e alertas e no Protocolo de Calor e Saúde.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Incêndio florestal avança sobre áreas de conservação no sul do Amapá",
+   "fonte": "G1 Amapá",
+   "url": "https://g1.globo.com/ap/amapa/noticia/2026/11/29/o-que-se-sabe-sobre-o-incendio-que-atinge-florestas-no-sul-do-amapa-e-destroi-areas-de-preservacao.ghtml",
+   "publicado_em": "2026-11-29",
+   "categoria": "clima",
+   "local": "Laranjal do Jari e Vitória do Jari (AP), Vale do Jari",
+   "periodo": "Desde 18/11; fase crítica informada em 29/11",
+   "resumo": "O incêndio entrou em fase crítica em 18/11 e avançou sobre florestas, unidades de conservação e comunidades rurais. A área inclui a Reserva de Desenvolvimento Sustentável São Francisco do Iratapuru e a Resex do Rio Cajari.",
+   "severo": true,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Plano aeroviário propõe decidir até 2032 sobre novo aeroporto de grande porte em São Paulo",
+     "fonte": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/infra/plano-sugere-decisao-sobre-novo-aeroporto-para-desafogar-sp-ate-2032/",
+     "publicado_em": "2026-11-30",
+     "resumo": "O novo Plano Aeroviário Nacional recomenda iniciar estudos de localização e viabilidade de um novo aeroporto de grande porte na região metropolitana de São Paulo. O documento sugere decisão entre 2028 e 2032; a demanda da área terminal é projetada em 84,7 milhões de passageiros em 2025, 122,6 milhões em 2040 e 165,6 milhões em 2056.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Custo da judicialização aérea cresce pelo valor da indenização, não pelo volume de processos",
+     "fonte": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/infra/a-conta-da-judicializacao-aerea-esta-no-preco-nao-no-volume/",
+     "publicado_em": "2026-11-30",
+     "resumo": "Dados da Abear mostram que o custo da judicialização aérea passou de R$ 420 milhões em 2020 para R$ 2,5 bilhões em 2024, enquanto o número de processos cresceu cerca de 190%. Descontada a inflação de 27,7%, cada processo passou a custar cerca de 60% mais; o dano moral aparece em 82% das condenações e responde por 88% do valor condenatório.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Vila Galé Poesia abre parcialmente em dezembro no Centro Histórico de São Luís",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/hotelaria-2/vila-gale-poesia-se-prepara-para-abertura-parcial-em-sao-luis-e-ja-tem-espacos-concluidos/",
+     "publicado_em": "2026-11-28",
+     "resumo": "O Vila Galé Collection Poesia tem abertura parcial prevista para dezembro de 2026 no Centro Histórico de São Luís. A expansão da rede na capital maranhense soma R$ 100 milhões e inclui dois hotéis e cinco restaurantes; o Vila Galé Collection Ópera já está em funcionamento.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Parintins 2027 esgota ingressos em 30 minutos; São Paulo lidera vendas fora do Amazonas",
+     "fonte": "G1 Amazonas",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/festival-de-parintins-2027-sao-paulo-lidera-vendas-de-ingressos-fora-do-amazonas-veja-ranking.ghtml",
+     "publicado_em": "2026-11-28",
+     "resumo": "Os ingressos para o 60º Festival Folclórico de Parintins, marcado para 25, 26 e 27 de junho de 2027, esgotaram em cerca de 30 minutos. Foram disponibilizados 5.428 ingressos; São Paulo liderou as compras fora do Amazonas, com 455 unidades.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Expedia faz maior sequência de aquisições desde 2015, com foco em tecnologia e oferta",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/11/30/expedias-biggest-buying-spree-since-2015-looks-nothing-like-the-last-one/",
+     "publicado_em": "2026-11-30",
+     "resumo": "O Expedia Group acumula sua maior sequência de aquisições desde 2015, incluindo o acordo para comprar a tcheca Kiwi.com. Segundo a reportagem, a estratégia prioriza marcas menores voltadas a tecnologia e suprimento, em vez das grandes fusões do ciclo anterior.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Pluxee cancela cartões virtuais após acesso não autorizado a sistemas no Brasil",
+     "fonte": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+     "publicado_em": "2026-11-29",
+     "resumo": "A Pluxee cancelou preventivamente parte dos cartões virtuais após identificar acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil. O incidente expôs CPF, nome do titular e número do cartão, sem acesso a senhas, dados biométricos ou credenciais; a empresa comunicou o caso à ANPD.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "Fortaleza pode recomendar suspensão de eventos por causa de calor extremo ligado ao El Niño",
+     "fonte": "G1 Ceará",
+     "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/fortaleza-pode-recomendar-suspensao-de-eventos-por-causa-de-calor-extremo-associado-ao-fenomeno-el-nino.ghtml",
+     "publicado_em": "2026-11-30",
+     "resumo": "Em períodos de risco associado ao calor extremo, órgãos de Fortaleza podem recomendar a suspensão de eventos públicos e privados com concentração de pessoas. A recomendação será baseada no monitoramento do tempo, em avisos e alertas e no Protocolo de Calor e Saúde.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Festival Amazônia POP adia programação por causa da fumaça em Manaus",
+     "fonte": "G1 Amazonas",
+     "url": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/29/ingressos-do-festival-amazonia-pop-continuam-validos-apos-adiamento-por-causa-da-fumaca-em-manaus-diz-organizacao.ghtml",
+     "publicado_em": "2026-11-29",
+     "resumo": "O Festival Amazônia POP, previsto para 6, 7 e 8 de dezembro em Manaus, foi adiado por causa da fumaça. Os ingressos já adquiridos continuam válidos para as novas datas, ainda não divulgadas, sem necessidade de troca.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão",
+     "fonte": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao",
+     "publicado_em": "2026-11-29",
+     "resumo": "A FAB concluiu o lançamento comercial do foguete suborbital SEBIT#2, da sul-coreana Innospace, no Centro de Lançamento de Alcântara. O veículo atingiu 28,6 quilômetros de altitude e percorreu 90,7 quilômetros na horizontal em 213 segundos, sem anomalias na trajetória.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Saúde indígena no AM perde 85% das embarcações em três anos; MPF aciona a União",
+     "fonte": "G1 Amazonas",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/30/saude-indigena-no-am-perde-85percent-das-embarcacoes-em-tres-anos-mpf-aciona-a-justica-contra-a-uniao.ghtml",
+     "publicado_em": "2026-11-30",
+     "resumo": "A frota usada na saúde indígena do Médio Rio Solimões e Afluentes caiu de 131 barcos em 2023 para 19 em 2026, uma redução de 85%. O serviço atende 22.882 indígenas em 14 municípios e 226 aldeias; dos 95 motores cadastrados, ao menos 21 estão com defeito, desgaste severo ou sem condições de uso.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Incêndio no sul do Amapá avança sobre florestas e destrói árvores centenárias",
+     "fonte": "G1 Amapá",
+     "url": "https://g1.globo.com/ap/amapa/noticia/2026/11/29/o-que-se-sabe-sobre-o-incendio-que-atinge-florestas-no-sul-do-amapa-e-destroi-areas-de-preservacao.ghtml",
+     "publicado_em": "2026-11-29",
+     "resumo": "O fogo atingia Laranjal do Jari e Vitória do Jari, no Vale do Jari, incluindo áreas de conservação e comunidades rurais. A reportagem cita a destruição de árvores centenárias como angelim-vermelho, castanheiras, maçarandubas e piquiás.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Fim da escala 6x1: 87% dos bares e restaurantes preveem reajuste de preços",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/11/fim-da-escala-6x1-87-dos-bares-e-restaurantes-preveem-reajuste-de-precos_234043.html",
+     "publicado_em": "2026-11-27",
+     "resumo": "Pesquisa da Abrasel com duas mil empresas mostra que 87% dos empresários consideram necessário reajustar preços e um em cada três pretende reduzir dias ou horários de funcionamento. A primeira etapa da mudança entra em vigor em 16 de dezembro, com jornada máxima de 44 para 42 horas semanais; o setor projeta aumento de 20% no custo da folha.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Quase uma em cada cinco reservas via Booking.com na Europa termina em cancelamento",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180284_casi-una-de-cada-cinco-reservas-hoteleras-en-bookingcom-acaba-en-cancelacion.html",
+     "publicado_em": "2026-11-30",
+     "resumo": "O European Hotel Distribution Study 2026 aponta taxa de cancelamento de 19% nas reservas feitas pelo Booking.com na Europa em 2025, contra 9,1% nos sites próprios dos hotéis e 11,7% no Expedia. O estudo associa a distribuição por terceiros a custo operacional relevante.",
+     "tipo": "estudo",
+     "idioma_original": "es"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 33
+}

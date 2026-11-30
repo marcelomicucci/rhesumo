@@ -2,16 +2,6 @@
  "atualizado": "2026-11-28",
  "feiras": [
   {
-   "nome": "ExpoTEA 2026",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "pais": "Brasil",
-   "inicio": "2026-11-27",
-   "fim": "2026-11-29",
-   "setor": "saude",
-   "url": "https://www.expotea.com.br/"
-  },
-  {
    "nome": "APAS Conecta 2026",
    "cidade": "São Paulo",
    "uf": "SP",

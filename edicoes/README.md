@@ -5,6 +5,7 @@
 
 ## Novembro de 2026
 
+- [30/11/2026](2026/11/2026-11-30.md) — Clima e capacidade operacional entram no centro das decisões de viagens, eventos e turismo
 - [28/11/2026 · Rhesumo da Semana](2026/11/semana-2026-11-28.md) — demanda de viagens e eventos avança enquanto clima, capacidade e regras operacionais exigem contingência
 - [27/11/2026](2026/11/2026-11-27.md) — Clima e interrupções elevam a necessidade de contingência; turismo e eventos sustentam a demanda
 - [26/11/2026](2026/11/2026-11-26.md) — Clima pressiona a mobilidade enquanto reforma tributária e IA avançam no turismo e em eventos

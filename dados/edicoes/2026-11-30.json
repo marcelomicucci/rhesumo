@@ -8,7 +8,7 @@
   "Alertas de fumaça, chuva, baixa visibilidade e interrupções de transporte exigem contingência em Manaus, no Amazonas e na Grande São Paulo.",
   "O plano aeroviário recomenda decidir entre 2028 e 2032 sobre um novo aeroporto de grande porte em São Paulo; a demanda projetada para a área terminal chega a 165,6 milhões de passageiros em 2056.",
   "Parintins 2027 esgotou 5.428 ingressos em cerca de 30 minutos, enquanto o Amazônia POP adiou a programação por causa da fumaça em Manaus.",
-  "A mudança da jornada pressiona custos: 87% dos bares e restaurantes preveem reajuste.",
+  "Pesquisas apontam maior gasto corporativo e de eventos em 2027, mas também pressão de custos: 87% dos bares e restaurantes preveem reajuste com a mudança da jornada.",
   "Há oportunidades no edital de R$ 34.700.452,11 do IFMA para agenciamento e organização de eventos institucionais, com propostas até 17 de dezembro."
  ],
  "alertas": [
@@ -297,6 +297,15 @@
   {
    "titulo": "Estudos & Pesquisas",
    "noticias": [
+    {
+     "titulo": "Alagev: 89% das empresas preveem gastar mais com viagens corporativas em 2027",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/mice/alagev-89-das-empresas-preveem-aumento-dos-gastos-com-viagens-corporativas-e-63-querem-investir-mais-em-eventos/",
+     "publicado_em": "2026-11-26",
+     "resumo": "As pesquisas anuais da Alagev indicam que 89% dos gestores de viagens corporativas esperam gastar mais em 2027 e 63% dos responsáveis por eventos preveem ampliar o investimento. A PAVC 2026 aponta que 53% dos gestores não têm objetivos definidos para seus programas, 63% consideram necessária uma revisão das políticas de viagem, 33% integram ferramentas de reserva online ao ERP e 51% mantêm mais da metade dos processos manuais. O INDEX 2026 projeta R$ 205,6 bilhões em gastos com viagens corporativas no Brasil em 2026, alta de 5%.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
     {
      "titulo": "Fim da escala 6x1: 87% dos bares e restaurantes preveem reajuste de preços",
      "fonte": "PANROTAS",

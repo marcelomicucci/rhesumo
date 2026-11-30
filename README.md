@@ -40,7 +40,7 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **32 edições**, **487 notícias**
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **32 edições**, **488 notícias**
 e **165 alertas de viagem**, de **138 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 

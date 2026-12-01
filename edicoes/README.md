@@ -3,6 +3,10 @@
 [← Voltar](../README.md) · [Abrir no site](https://rhesumo.rhes.com.br/#/arquivo)
 
 
+## Dezembro de 2026
+
+- [01/12/2026](2026/12/2026-12-01.md) — Expansão da aviação convive com pressão regulatória e risco climático
+
 ## Novembro de 2026
 
 - [30/11/2026](2026/11/2026-11-30.md) — Clima e capacidade operacional entram no centro das decisões de viagens, eventos e turismo

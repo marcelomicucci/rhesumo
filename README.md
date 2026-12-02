@@ -12,11 +12,11 @@
 
 ---
 
-### Hoje no Rhesumo · 01/12/2026
+### Hoje no Rhesumo · 02/12/2026
 
-> **Expansão da aviação convive com pressão regulatória e risco climático**
+> **Aviação entra em 2027 entre expansão regional, custo elevado e demanda internacional**
 >
-> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-01)
+> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-02)
 
 ---
 
@@ -40,8 +40,8 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **33 edições**, **508 notícias**
-e **172 alertas de viagem**, de **140 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **34 edições**, **524 notícias**
+e **176 alertas de viagem**, de **142 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 
 ## Dados abertos
@@ -56,13 +56,13 @@ Tudo está disponível em formatos simples, para ler ou reutilizar:
 
 ## Últimas edições
 
+- [02/12/2026](edicoes/2026/12/2026-12-02.md) — Aviação entra em 2027 entre expansão regional, custo elevado e demanda internacional
 - [01/12/2026](edicoes/2026/12/2026-12-01.md) — Expansão da aviação convive com pressão regulatória e risco climático
 - [30/11/2026](edicoes/2026/11/2026-11-30.md) — Clima e capacidade operacional entram no centro das decisões de viagens, eventos e turismo
 - [28/11/2026 · Rhesumo da Semana](edicoes/2026/11/semana-2026-11-28.md) — demanda de viagens e eventos avança enquanto clima, capacidade e regras operacionais exigem contingência
 - [27/11/2026](edicoes/2026/11/2026-11-27.md) — Clima e interrupções elevam a necessidade de contingência; turismo e eventos sustentam a demanda
 - [26/11/2026](edicoes/2026/11/2026-11-26.md) — Clima pressiona a mobilidade enquanto reforma tributária e IA avançam no turismo e em eventos
 - [25/11/2026](edicoes/2026/11/2026-11-25.md) — Clima pressiona operações enquanto aviação, IA e eventos redesenham oportunidades para 2027
-- [24/11/2026](edicoes/2026/11/2026-11-24.md) — Clima e câmbio elevam o risco operacional enquanto turismo e infraestrutura mantêm demanda
 
 [Ver todas as edições →](edicoes/README.md)
 

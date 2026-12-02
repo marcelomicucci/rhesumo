@@ -2,16 +2,6 @@
  "atualizado": "2026-11-28",
  "feiras": [
   {
-   "nome": "APAS Conecta 2026",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "pais": "Brasil",
-   "inicio": "2026-12-01",
-   "fim": "2026-12-01",
-   "setor": "varejo",
-   "url": "https://www.apasconecta.com.br/"
-  },
-  {
    "nome": "CCXP26",
    "cidade": "São Paulo",
    "uf": "SP",

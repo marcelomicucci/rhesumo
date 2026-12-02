@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-02",
+ "data": "2026-12-02",
+ "semanal": false,
+ "numero": 34,
+ "manchete": "Aviação entra em 2027 entre expansão regional, custo elevado e demanda internacional",
+ "resumo_executivo": [
+  "A aviação combina novas rotas e planos de conectividade com pressão de custos, enquanto o QAV subiu em dezembro.",
+  "A WestJet iniciou a rota sazonal São Paulo–Calgary, e a Senacon monitora tarifas e oferta para Brasília no período da posse presidencial.",
+  "A Alagev ampliou sua base de empresas compradoras e a parceria Conta Simples–Wooba leva cartões virtuais ao fluxo de emissão de agências e operadoras.",
+  "Relatório da Tourism Economics projeta crescimento das chegadas internacionais em 2027 e aponta forte interesse por novos destinos, eventos e uso de IA no planejamento.",
+  "O mercado de eventos abre oportunidades regionais e institucionais, com a Rota da Diversidade da WTM e três editais do PNCP em alimentação e eventos."
+ ],
+ "alertas": [
+  {
+   "titulo": "Temporal provoca alagamentos, transborda rio Paraibuna e leva Levy Gasparian a decretar calamidade pública",
+   "fonte": "Mercado & Eventos",
+   "url": "https://www.mercadoeeventos.com.br/noticias/clima/temporal-provoca-alagamentos-transborda-rio-paraibuna-e-leva-levy-gasparian-a-decretar-calamidade-publica/",
+   "publicado_em": "2026-12-01",
+   "categoria": "clima",
+   "local": "Comendador Levy Gasparian, interior do Rio de Janeiro",
+   "periodo": "01/12/2026 e próximas horas",
+   "resumo": "Um forte temporal provocou alagamentos, fez o rio Paraibuna transbordar e levou a prefeitura a decretar estado de calamidade pública. A Defesa Civil permaneceu em alerta diante da previsão de novas chuvas.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Tempestade solar pode afetar GPS, satélites e rádios na sexta-feira",
+   "fonte": "Mercado & Eventos",
+   "url": "https://www.mercadoeeventos.com.br/noticias/clima/tempestade-solar-deve-atingir-a-terra-na-sexta-feira-e-pode-afetar-gps-satelites-e-radios/",
+   "publicado_em": "2026-12-01",
+   "categoria": "sistemas",
+   "local": "Terra; possíveis efeitos em sistemas de navegação, rádio e satélites",
+   "periodo": "04/12/2026, com instabilidade possível durante o fim de semana",
+   "resumo": "A NOAA prevê tempestade geomagnética de categoria G1 na sexta-feira, com expectativa de índice Kp 5 e potencial para interferências pontuais em navegação, comunicação por rádio e operações de satélites. A previsão não indica apagões generalizados, interrupções em massa da internet ou paralisação de redes móveis.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Austrália cria taxa adicional de AU$ 1.500 para pedidos de vistos feitos no país",
+   "fonte": "Mercado & Eventos",
+   "url": "https://www.mercadoeeventos.com.br/noticias/destinos/exterior/australia-cria-taxa-adicional-de-au-1-500-para-pedidos-de-vistos-feitos-no-pais/",
+   "publicado_em": "2026-12-01",
+   "categoria": "regulacao",
+   "local": "Austrália",
+   "periodo": "Desde 28/11/2026",
+   "resumo": "O governo passou a cobrar taxa adicional de AU$ 1.500 para determinadas categorias de vistos solicitadas por pessoas que já estão na Austrália. A cobrança abrange, entre outras, solicitações de visto de estudante, graduação temporária, parceiro, filhos e pais, com exceções para alguns grupos.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Brasil estende isenção de visto para turistas chineses até 2028",
+   "fonte": "PANROTAS",
+   "url": "https://www.panrotas.com.br/mercado/destinos/2026/12/brasil-estende-isencao-de-visto-para-turistas-chineses-ate-2028_234149.html",
+   "publicado_em": "2026-12-01",
+   "categoria": "regulacao",
+   "local": "Brasil e China",
+   "periodo": "Até 31/12/2028; permanência de até 30 dias",
+   "resumo": "O Brasil estenderá até 31 de dezembro de 2028 a isenção de vistos para cidadãos chineses que viajem ao País por até 30 dias, acompanhando a prorrogação anunciada pela China para turistas brasileiros. Entre maio e outubro de 2026, o Brasil recebeu 111.586 viajantes chineses, alta de 106,84% sobre o mesmo período de 2025.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Petrobras aumenta preço do querosene de aviação em 0,8% em dezembro",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/petrobras-aumenta-preco-do-querosene-de-aviacao-em-08-em-dezembro/",
+     "publicado_em": "2026-12-01",
+     "resumo": "O preço médio do querosene de aviação vendido pela Petrobras às distribuidoras subiu 0,8% a partir de 1º de dezembro, acréscimo de R$ 0,05 por litro. O valor médio passou de R$ 6,690 para R$ 6,742; desde março, a alta acumulada é de 87,7%.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "WestJet celebra nova rota São Paulo-Calgary e estuda manter voos em 2027",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/12/westjet-celebra-rota-sao-paulo-calgary-e-estuda-manter-voos-em-2027_234145.html",
+     "publicado_em": "2026-12-01",
+     "resumo": "A WestJet iniciou a rota direta São Paulo–Calgary, com três voos por semana em operação sazonal de dezembro de 2026 a fevereiro de 2027. A companhia trata a primeira temporada como teste e estuda manter a rota em 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Pernambuco mira novas rotas internacionais e alerta para pressão de custos na aviação em 2027",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/feiras-e-eventos/pernambuco-mira-novas-rotas-internacionais-e-alerta-para-pressao-de-custos-na-aviacao-em-2027/",
+     "publicado_em": "2026-12-01",
+     "resumo": "Painel realizado no Visit Travel Show 2026, em Porto de Galinhas, reuniu Azul, Iberia, Aena Brasil e Empetur para discutir conectividade, demanda e desafios econômicos. Os participantes destacaram que novas rotas dependem do trabalho conjunto entre aeroportos, companhias aéreas, governo e trade e da capacidade de gerar demanda nos mercados emissores.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Senacon monitora preços de passagens aéreas para posse presidencial em Brasília",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/aviacao/parcerias/2026/12/senacon-monitora-precos-de-passagens-aereas-para-posse-presidencial-em-brasilia_234139.html",
+     "publicado_em": "2026-12-01",
+     "resumo": "A Senacon abriu procedimento para acompanhar preços, oferta de voos e critérios de formação das tarifas com destino a Brasília e nos voos de retorno durante a posse presidencial. O monitoramento cobre viagens realizadas entre 29 de dezembro de 2026 e 7 de janeiro de 2027, com pedidos de informações às companhias, à Anac e ao Cade.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Passagens aéreas do Dia de Ação de Graças subiram 39%; ônibus e trens ganharam demanda",
+     "fonte": "Fortune",
+     "url": "https://fortune.com/2026/12/01/thanksgiving-airfare-prices-holiday-travel/",
+     "publicado_em": "2026-12-01",
+     "resumo": "As tarifas aéreas domésticas de ida e volta para o Dia de Ação de Graças subiram 39% em relação ao ano anterior, embora as companhias tenham programado 2,2% mais voos. A demanda na rede da Greyhound e da FlixBus superou os dois anos anteriores e as expectativas da empresa; a matéria também informa que a Amtrak teve seu primeiro ano de US$ 4 bilhões.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Tailândia perde 160 mil assentos de inverno com colapso da Norse Atlantic",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/01/thailand-loses-160000-winter-seats-with-norse-atlantics-collapse/",
+     "publicado_em": "2026-12-01",
+     "resumo": "O colapso da Norse Atlantic retirou quase 160 mil assentos programados de sete rotas do Reino Unido e dos países nórdicos para a Tailândia na temporada de inverno 2026–27. A Thai Airways informou que não tem plano imediato de ampliar voos; a perda de capacidade ocorre enquanto a Tailândia prevê queda nas chegadas de estrangeiros pelo segundo ano seguido.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Alagev encerra 2026 com crescimento de 14% em sua base de empresas",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/mercado/2026/12/alagev-encerra-2026-com-crescimento-de-14-em-sua-base-de-empresas_234122.html",
+     "publicado_em": "2026-12-01",
+     "resumo": "O número de empresas classificadas como clientes finais na Alagev passou de 390 para 444, aumento de 14%, e esse público representa 71% da base de associados. Para 2027, a entidade prioriza oportunidades de negócios, presença territorial e advocacy diante da reforma tributária e das mudanças nas jornadas de trabalho.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Conta Simples anuncia parceria com a Wooba para simplificar pagamentos",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/empresas/2026/12/conta-simples-anuncia-parceria-com-a-wooba-para-simplificar-pagamentos_234135.html",
+     "publicado_em": "2026-12-01",
+     "resumo": "A Conta Simples passou a integrar suas soluções de pagamento ao Woopay, usado pelos clientes Wooba. Agências e operadoras poderão pagar passagens e hotéis com cartões virtuais gerados por transação, com valor, fornecedor e dados da reserva vinculados; a solução prevê até 35 dias para pagamento e mais de uma data de fechamento, conforme as condições de cada empresa.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "WTM Latin America abre inscrições para a Rota da Diversidade 2027",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/feiras/2026/12/wtm-latin-america-abre-inscricoes-para-a-rota-da-diversidade-2027_234133.html",
+     "publicado_em": "2026-12-01",
+     "resumo": "As inscrições para projetos da Rota da Diversidade 2027 começam em 3 de dezembro e ficam abertas até 26 de fevereiro de 2027. A iniciativa integra a programação da WTM Latin America 2027, marcada para 13 a 15 de abril no Expo Center Norte, em São Paulo, e está em sua quarta edição, destacando empresas, destinos e organizações que desenvolvem ações de diversidade no turismo.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Fundo Amazônia anuncia R$ 93,8 milhões para combate a incêndios florestais",
+     "fonte": "Portal Marcos Santos",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/01/fundo-amazonia-anuncia-r-938-milhoes-para-combate-a-incendios-florestais/",
+     "publicado_em": "2026-12-01",
+     "resumo": "O Fundo Amazônia anunciou R$ 93,8 milhões para prevenção e combate a incêndios florestais em 154 unidades de conservação federais da Amazônia Legal. A maior parcela, R$ 52,2 milhões, será destinada a operações aéreas, com previsão de 3,3 mil horas de voo; o projeto do ICMBio terá duração de 30 meses e abrangerá os nove estados da Amazônia Legal.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Companhias aéreas brasileiras avançam em ranking global, mas seguem longe do topo",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/turismo-em-dados/companhias-aereas-brasileiras-avancam-em-ranking-global-mas-seguem-longe-do-topo/",
+     "publicado_em": "2026-12-01",
+     "resumo": "No AirHelp Score 2026, que avaliou 118 companhias, a Latam ficou na 56ª posição, a Azul na 92ª e a Gol na 95ª entre as empresas que operam no mercado doméstico brasileiro. Gol e Azul receberam nota zero no processamento de pedidos de indenização pelo segundo ano consecutivo; a Qantas liderou o ranking com nota geral 7,97.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Viagens internacionais devem crescer 8% em 2027, projeta Tourism Economics",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/viagens-internacionais-devem-crescer-8-em-2027-projeta-tourism-economics_234121.html",
+     "publicado_em": "2026-12-01",
+     "resumo": "Relatório do HBX Group e da Tourism Economics projeta crescimento de 8% nas chegadas internacionais em 2027, após alta de 2% em 2026. Em 2026, as chegadas internacionais devem atingir quase 1,6 bilhão e as viagens intrarregionais cresceram 3%; quase um em cada quatro viajantes (24%) usou chatbot ou assistente virtual para planejar ou reservar a viagem internacional mais recente, ante 10% em 2024.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 32
+}

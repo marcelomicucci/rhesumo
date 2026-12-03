@@ -1,0 +1,210 @@
+{
+ "id": "2026-12-03",
+ "data": "2026-12-03",
+ "semanal": false,
+ "numero": 35,
+ "manchete": "Aviação e eventos entram em 2027 com mais oferta, mas sob pressão de custos e riscos operacionais",
+ "resumo_executivo": [
+  "A Aena programou 22,2 milhões de assentos em seus 18 aeroportos brasileiros entre dezembro e fevereiro, alta de 4,2%, com 36 rotas novas ou sazonais.",
+  "A conectividade internacional está desigual: a rede da Aena cresce, enquanto Cuba perde 46% da capacidade aérea na temporada de inverno 2026-2027 e a Plus Ultra prevê pedir recuperação judicial.",
+  "A BCD projeta passagens aéreas 2,4% mais caras em 2027; eventos ainda sustentam consumo, mas a geração de empregos desacelerou em relação a 2025.",
+  "No Norte, o Pará atribui ao Amazonas a origem mais provável da fumaça em Manaus e informa R$ 50 milhões em multas por desmatamento e queimadas.",
+  "Há oportunidades no PNCP para organização de eventos, alimentação para eventos e agenciamento de viagens em PA, MA e GO."
+ ],
+ "alertas": [
+  {
+   "titulo": "Inmet alerta para tempestades no Sudeste nesta quinta-feira",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/inmet-alerta-para-tempestades-nesta-quinta-feira-para-o-sudeste-veja-mapa/",
+   "publicado_em": "2026-12-03",
+   "categoria": "clima",
+   "local": "Rio de Janeiro; Vale do Paraíba (SP); sul de Minas Gerais; sul do Espírito Santo",
+   "periodo": "03/12/2026, até 23h59",
+   "resumo": "O Inmet emitiu aviso de fortes tempestades para parte do Sudeste. Todo o estado do Rio de Janeiro está na área do alerta, assim como o Vale do Paraíba, o sul de Minas Gerais e o sul do Espírito Santo.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "El Niño deve persistir até pelo menos março de 2027",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/03/el-nino-mais-forte-marco-2027-onu.ghtml",
+   "publicado_em": "2026-12-03",
+   "categoria": "clima",
+   "local": "Pacífico Equatorial e Amazônia",
+   "periodo": "Até pelo menos março de 2027; pico esperado entre dezembro de 2026 e janeiro de 2027",
+   "resumo": "A OMM informou que o El Niño atual, descrito como o mais intenso já registrado, tem 100% de chance de persistir até março de 2027. A previsão indica mais calor no planeta e chuvas abaixo da média na Amazônia; a temperatura do mar no Pacífico Equatorial pode chegar a 3,8°C acima da média.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Plus Ultra prevê pedir recuperação judicial nesta sexta-feira",
+   "fonte": "Hosteltur",
+   "url": "https://www.hosteltur.com/180384_plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-sindicatos.html",
+   "publicado_em": "2026-12-03",
+   "categoria": "outro",
+   "local": "Espanha e operação internacional da Plus Ultra",
+   "periodo": "04/12/2026, segundo a previsão comunicada aos sindicatos",
+   "resumo": "A companhia aérea informou à representação sindical que prevê apresentar o concurso de credores nesta sexta-feira. Segundo fontes sindicais, não houve acordo sobre o fechamento e a demissão de seus 659 trabalhadores.",
+   "severo": false,
+   "idioma_original": "es"
+  },
+  {
+   "titulo": "Cuba perde 46% da capacidade aérea na temporada de inverno",
+   "fonte": "Hosteltur",
+   "url": "https://www.hosteltur.com/180371_el-turismo-cubano-se-queda-sin-aviones-la-capacidad-aerea-cae-un-46-este-invierno.html",
+   "publicado_em": "2026-12-03",
+   "categoria": "outro",
+   "local": "Cuba, com recorte próximo de 90% em Varadero",
+   "periodo": "Temporada de inverno 2026-2027",
+   "resumo": "As companhias aéreas programaram cerca de 666.700 assentos de saída dos aeroportos cubanos para o inverno 2026-2027, 46% menos que na temporada anterior. Varadero registra corte de capacidade próximo de 90%.",
+   "severo": false,
+   "idioma_original": "es"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Aeroportos da Aena terão 22,2 milhões de assentos na alta temporada, alta de 4,2%",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aeroportos-da-aena-terao-222-milhoes-de-assentos-na-alta-temporada-alta-de-42_234171.html",
+     "publicado_em": "2026-12-02",
+     "resumo": "Os 18 aeroportos administrados pela Aena no Brasil terão 22,2 milhões de assentos programados entre dezembro e fevereiro, alta de 4,2% sobre a temporada anterior. A oferta doméstica soma 19,3 milhões de assentos e a internacional, 2,8 milhões; a rede terá 36 rotas a mais, sendo 27 sazonais e 9 novas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Cuba perde 46% da capacidade aérea na temporada de inverno 2026-2027",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180371_el-turismo-cubano-se-queda-sin-aviones-la-capacidad-aerea-cae-un-46-este-invierno.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "As companhias aéreas programaram cerca de 666.700 assentos de saída dos aeroportos de Cuba para o inverno 2026-2027, 46% menos que na temporada anterior. Varadero registra um recorte de capacidade próximo de 90%.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    },
+    {
+     "titulo": "Embraer mantém foco em jatos regionais enquanto avalia parceiros para um avião maior",
+     "fonte": "Simple Flying",
+     "url": "https://simpleflying.com/why-embraer-launched-bigger-jet-despite-record-35-billion-backlog/",
+     "publicado_em": "2026-12-03",
+     "resumo": "A Embraer entregou seu 2.000º E-Jet, um E195-E2, à Azul em setembro e fechou o terceiro trimestre com carteira recorde de US$ 35,7 bilhões. Mesmo com a demanda, executivos não preveem lançar um narrowbody totalmente novo em 2027; a empresa busca parceiros e avalia jatos comerciais, aeronaves executivas pesadas e plataformas de defesa.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Lula define Moses Rodrigues para comandar o Ministério do Turismo; Gustavo Feliciano deve assumir a Embratur",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/gente/movimentacao/2026/12/lula-escolhe-moses-rodrigues-para-comandar-mtur-gustavo-feliciano-deve-assumir-embratur_234174.html",
+     "publicado_em": "2026-12-02",
+     "resumo": "O presidente Luiz Inácio Lula da Silva vai anunciar Moses Rodrigues como novo ministro do Turismo, segundo O Globo. Gustavo Feliciano deve ser deslocado para a Embratur; a escolha ocorreu em reunião com lideranças do União Brasil em Brasília.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Inovents quer integrar planejamento de voos à programação de eventos corporativos",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/12/inovents-visa-integrar-planejamento-de-voos-a-programacao-de-eventos-corporativos_234180.html",
+     "publicado_em": "2026-12-02",
+     "resumo": "A Inovents apresentou o projeto Malha Aérea, que integra planejamento de voos e deslocamentos à programação de eventos corporativos. A implementação está prevista para 2027 e inclui acompanhamento dos voos em tempo real durante a operação.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "Copa Feminina de 2027 vende 450 mil ingressos em três horas e meia",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/uncategorized/copa-feminina-2027-vende-450-mil-ingressos-em-tres-horas-e-meia/",
+     "publicado_em": "2026-12-02",
+     "resumo": "A Copa Feminina de 2027 vendeu 450 mil ingressos nas primeiras três horas e meia da abertura dos pacotes. O Mundial será disputado no Brasil entre 24 de junho e 25 de julho de 2027, e torcedores de 94 países participaram da primeira etapa de vendas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "ILTM Cannes 2026 antecipa viagens de luxo que serão comercializadas em 2027",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/viagens-de-luxo/eventos/2026/12/na-iltm-cannes-2026-comecam-as-viagens-mais-sofisticadas-do-mundo-veja-fotos-do-2o-dia_234186.html",
+     "publicado_em": "2026-12-02",
+     "resumo": "Na ILTM Cannes 2026, consultores de viagens e fornecedores ampliam repertório, fortalecem relações e antecipam desejos de clientes. A feira reúne conversas sobre produtos que ainda nem chegaram ao mercado e que podem formar roteiros e experiências para 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "PIB recua 0,4% no terceiro trimestre, puxado por quedas em comércio e serviços",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/pib-recua-04-no-3o-trimestre-puxado-por-quedas-em-comercio-e-servicos_234156.html",
+     "publicado_em": "2026-12-02",
+     "resumo": "O PIB brasileiro recuou 0,4% no terceiro trimestre ante o segundo, primeira queda nessa comparação desde o segundo trimestre de 2021. O comércio caiu 1,3% e os serviços, 0,4%; ante o terceiro trimestre de 2025, a economia cresceu 1,1%.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "STF dá cinco dias para governo explicar regras da escala 5x2",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/politica/flavio-dino-da-5-dias-para-governo-explicar-regras-do-fim-da-escala-6x1/",
+     "publicado_em": "2026-12-02",
+     "resumo": "O ministro Flávio Dino deu cinco dias para o governo apresentar esclarecimentos sobre as regras de implementação da escala 5x2. O STF também pediu informações ao Congresso sobre a implementação da nova jornada.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Pará diz ao STF que queimadas no Amazonas são a fonte mais provável da fumaça em Manaus",
+     "fonte": "G1 Pará",
+     "url": "https://g1.globo.com/pa/para/noticia/2026/12/02/para-rebate-amazonas-no-stf-e-diz-que-queimadas-no-estado-vizinho-sao-fonte-mais-provavel-da-fumaca-em-manaus.ghtml",
+     "publicado_em": "2026-12-02",
+     "resumo": "O Pará respondeu ao STF que as queimadas no Amazonas são a fonte mais provável da fumaça em Manaus. O governo paraense apresentou balanço de fiscalização e informou ter aplicado R$ 50 milhões em multas por desmatamento e queimadas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "BCD projeta alta de 2,4% no preço médio das passagens corporativas em 2027",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/pesquisas-e-estatisticas/2026/12/viagens-corporativas-ficam-mais-caras-em-2027-veja-projecoes-da-bcd-para-aereo-e-hotelaria_234170.html",
+     "publicado_em": "2026-12-02",
+     "resumo": "O Travel Market Report da BCD prevê que o preço médio das passagens aéreas ficará 2,4% mais alto em 2027. O relatório também registra aumento de 67% no combustível de aviação na semana seguinte ao início do conflito no Irã, e a Oxford Economics prevê inflação de 4,2% em 2027.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Eventos mantêm consumo em alta, mas contratações desaceleram em 2026",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/feiras-e-eventos/eventos-mantem-consumo-em-alta-mas-contratacoes-desaceleram-em-2026/",
+     "publicado_em": "2026-12-02",
+     "resumo": "Segundo o Radar Econômico da Abrape, o core business registrou saldo positivo de 3.431 empregos formais em outubro e acumulou 12.568 vagas entre janeiro e outubro, resultado 31,9% inferior ao do mesmo período do ano anterior. O consumo ligado a atividades de recreação alcançou R$ 128,74 bilhões no período, alta de 6,6%.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 37
+}

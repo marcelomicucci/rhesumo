@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [03/12/2026](2026/12/2026-12-03.md) — Aviação e eventos entram em 2027 com mais oferta, mas sob pressão de custos e riscos operacionais
 - [02/12/2026](2026/12/2026-12-02.md) — Aviação entra em 2027 entre expansão regional, custo elevado e demanda internacional
 - [01/12/2026](2026/12/2026-12-01.md) — Expansão da aviação convive com pressão regulatória e risco climático
 

@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-04",
+ "data": "2026-12-04",
+ "semanal": false,
+ "numero": 36,
+ "manchete": "Aviação amplia oferta e apoio, enquanto operações e custos pedem atenção",
+ "resumo_executivo": [
+  "O governo anunciou medidas de crédito, prazo e tributação para apoiar a continuidade das operações das companhias aéreas.",
+  "A alta temporada combina expansão de assentos e novas ligações internacionais com novos produtos para o passageiro corporativo.",
+  "A automação já aparece na cotação e na reserva de viagens, enquanto o fretamento cresce entre empresas, grupos e organizadores de eventos.",
+  "A greve nos controles de segurança do Aeroporto de Barcelona-El Prat e a operação incerta do cruzeiro Buenavista exigem acompanhamento de reservas e deslocamentos.",
+  "O PNCP registra oportunidades em estruturas para eventos e em coffee break e kits lanche em São Paulo."
+ ],
+ "alertas": [
+  {
+   "titulo": "Vigilantes de segurança do aeroporto de El Prat iniciam greve na véspera do feriado espanhol",
+   "fonte": "Hosteltur",
+   "url": "https://www.hosteltur.com/180419_los-vigilantes-de-seguridad-de-el-prat-inician-una-huelga-en-visperas-del-puente.html",
+   "publicado_em": "2026-12-04",
+   "categoria": "greve",
+   "local": "Aeroporto de Barcelona-El Prat, Espanha",
+   "periodo": "04/12/2026 a 07/01/2027",
+   "resumo": "Os trabalhadores responsáveis pelos controles de segurança do Aeroporto de Barcelona-El Prat iniciaram greve nesta sexta-feira, às vésperas do feriado espanhol da Constituição. O sindicato CSIF convocou a paralisação até 7 de janeiro por causa da sobrecarga de trabalho, e os serviços mínimos foram fixados em 90%.",
+   "severo": false,
+   "idioma_original": "es"
+  },
+  {
+   "titulo": "Corazul: cruzeiro desta sexta (4) tem operação incerta em meio à série de cancelamentos",
+   "fonte": "Mercado & Eventos",
+   "url": "https://www.mercadoeeventos.com.br/noticias/cruzeiros/corazul-cruzeiro-desta-sexta-4-tem-operacao-incerta-em-meio-a-serie-de-cancelamentos-armadora-nao-responde/",
+   "publicado_em": "2026-12-03",
+   "categoria": "outro",
+   "local": "Litoral de Santos (SP), navio Buenavista",
+   "periodo": "Saída prevista em 04/12/2026; retomada sem garantia",
+   "resumo": "A saída do navio Buenavista prevista para esta sexta-feira permanece sem garantia. A embarcação está retida no litoral de Santos, sem autorização judicial para deixar o Brasil; das 11 saídas programadas entre o fim de outubro e novembro, apenas duas foram realizadas.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Companhias aéreas terão crédito de até R$ 3 bilhões e medidas para aliviar custos",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/governo-anuncia-credito-de-ate-r-3-bilhoes-e-medidas-para-aliviar-custos-de-companhias-aereas_234225.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "Duas medidas provisórias assinadas em 3 de dezembro incluem linha de financiamento de até R$ 3 bilhões para capital de giro, prorrogação de prazos de tarifas de navegação aérea e manutenção, em 2027, da alíquota de 3% sobre pagamentos ao exterior por leasing de aeronaves e motores.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Azul anuncia mais de 153 mil assentos para EUA durante as férias de verão",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/aviacao/2026/12/azul-anuncia-mais-de-153-mil-assentos-para-eua-durante-as-ferias-de-verao_234209.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "A Azul programou mais de 153 mil assentos para os Estados Unidos entre 5 de dezembro de 2026 e 14 de fevereiro de 2027, em 606 voos para Orlando e Fort Lauderdale a partir de Viracopos, Confins, Recife e Belém. Também estão previstos 48 voos sazonais para Curaçao.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "JetSmart inicia voos diretos entre Buenos Aires e Alagoas",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/jetsmart-inicia-voos-diretos-entre-buenos-aires-e-alagoas_234219.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "A JetSmart iniciou a ligação entre Buenos Aires e Alagoas com cinco frequências semanais em dezembro e sete por semana em janeiro e fevereiro de 2027. A companhia prevê manter a rota durante todo o ano de 2027 e estima impacto econômico superior a R$ 136 milhões no estado.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Gol Premium: categoria amplia oferta para viajantes corporativos, diz CEO",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/aviacao/2026/12/gol-premium-categoria-amplia-oferta-para-viajantes-corporativos-diz-ceo_233990.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "A Gol reformulará as categorias de assentos de toda a frota Boeing 737, com início a partir de fevereiro de 2027. A Gol Premium substituirá a Gol+Conforto, ocupará as três primeiras fileiras e terá 12 assentos por avião, com bloqueio do assento central, embarque prioritário e outros diferenciais.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Flytour e Blis AI usam IA no WhatsApp para agilizar cotações e acelerar crescimento de agência",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/tecnologia-e-inovacao/flytour-e-blis-ai-usam-ia-no-whatsapp-para-agilizar-cotacoes-e-acelerar-crescimento-de-agencia/",
+     "publicado_em": "2026-12-03",
+     "resumo": "A Flytour e a Blis AI implementaram automação por inteligência artificial integrada ao WhatsApp em uma agência de Poços de Caldas. A parceria reduziu em 30% o tempo de cotação e gerou crescimento de 15% na operação; em uma concorrência, o cliente reabriu a seleção de fornecedores após conhecer a solução.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Muse, agente de IA da Meta, chega ao Brasil e já pode reservar viagens",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/muse-agente-ia-da-meta-chega-ao-brasil-e-ja-pode-reservar-viagens-saiba-mais_234197.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "O Muse chegou ao Brasil no iOS, Android, muse.ai e WhatsApp. A ferramenta tem mais de 20 parceiros e pode comparar preços, consultar voos e reservar viagens na mesma conversa, além de acompanhar pedidos e comprar ingressos.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Azul registra alta de 37% nos fretamentos e avanço de 52% na receita em 2026",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/azul-registra-alta-de-37-nos-fretamentos-e-avanco-de-52-na-receita-em-2026/",
+     "publicado_em": "2026-12-03",
+     "resumo": "Entre janeiro e outubro de 2026, a Azul registrou crescimento de 37% no número de fretamentos e de 52% na receita, em comparação com o mesmo período de 2025. O segmento corporativo foi o que mais contratou voos fretados desde 2025, e o mercado de eventos MICE também se destacou.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Experience Expo 2026 bate recorde de associações apoiadoras e reúne quase 3 mil organizadores",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/feiras-e-eventos/experience-expo-2026-bate-recorde-de-associacoes-apoiadoras-e-reune-quase-3-mil-organizadores/",
+     "publicado_em": "2026-12-03",
+     "resumo": "A terceira edição do Experience Expo, realizada em 30 de novembro e 1º de dezembro em São Paulo, reuniu 120 marcas e teve apoio de 22 associações, oito a mais que em 2025. O encontro também promoveu pela primeira vez no Brasil reuniões da UFI e reuniu quase 3 mil organizadores.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Reforma tributária: novo decreto ajusta regras sobre pagamentos antecipados e NFs",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/economia-politica/2026/12/reforma-tributaria-novo-decreto-ajusta-regras-sobre-pagamentos-antecipados-e-nfs_234204.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "O Decreto 13.194/2026 detalha procedimentos de apuração e recolhimento da CBS e trata de pagamentos antecipados, programas de fidelidade e obrigações fiscais. As regras podem repercutir na rotina de agências, operadoras, hotéis, companhias aéreas e empresas de meios de pagamento.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Pets influenciam viagens de quase 80% dos tutores, aponta pesquisa do MTur",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/pets-influenciam-viagens-de-quase-80-dos-tutores-aponta-pesquisa-do-mtur_234195.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "Pesquisa do Ministério do Turismo com a Unesco ouviu 1.218 pessoas nas cinco regiões. Para 76,1% dos tutores, os pets são parte da família; 93,7% consideram a existência de hospedagem pet friendly antes de escolher o destino, e 43,5% viajam pelo menos três vezes ao ano com seus animais.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Setor de eventos gera 12,6 mil empregos até outubro, 31,9% menos que em 2025",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/setor-de-eventos-gera-126-mil-empregos-ate-outubro-319-menos-que-em-2025_234182.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "O core business do setor de eventos gerou 12.568 empregos formais de janeiro a outubro de 2026, 31,9% menos que no mesmo período de 2025. O consumo em recreação chegou a R$ 128,74 bilhões no período, recorde da série e 6,6% acima de 2025.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Internacional",
+   "noticias": [
+    {
+     "titulo": "Turismo espanhol encara 2027 com prudente otimismo após 2026 positivo",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180395_el-turismo-encara-2027-con-prudente-optimismo-tras-un-positivo-2026-marcado-por-la-tension-geopolitica.html",
+     "publicado_em": "2026-12-03",
+     "resumo": "O presidente da Mesa del Turismo da Espanha avalia 2026 como um bom ano e encara 2027 com prudente otimismo, sem esperar crescimento explosivo. Durante o verão, o turismo chegou a representar 21,5% do PIB espanhol, enquanto a entidade cita combustível, inflação e perda de poder de compra como ameaças.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    },
+    {
+     "titulo": "Ryanair freia crescimento e fecha novembro com 13,8 milhões de passageiros",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180406_ryanair-encadena-cuatro-meses-de-desaceleracion-hasta-estancar-su-crecimiento.html",
+     "publicado_em": "2026-12-04",
+     "resumo": "A Ryanair transportou 13,8 milhões de passageiros em novembro, o mesmo volume de novembro de 2025, após quatro meses de desaceleração. No exercício fiscal iniciado em abril, acumulou 158,9 milhões de passageiros, 5% acima do período anterior; o encarecimento do combustível condiciona a expansão.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 30
+}

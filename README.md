@@ -12,11 +12,11 @@
 
 ---
 
-### Hoje no Rhesumo · 04/12/2026
+### Hoje no Rhesumo · 05/12/2026
 
-> **Aviação amplia oferta e apoio, enquanto operações e custos pedem atenção**
+> **oferta e demanda avançam, mas custos, clima e operação exigem gestão mais precisa**
 >
-> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-04)
+> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/semana-2026-12-05)
 
 ---
 
@@ -40,8 +40,8 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **36 edições**, **554 notícias**
-e **182 alertas de viagem**, de **142 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **37 edições**, **562 notícias**
+e **186 alertas de viagem**, de **149 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 
 ## Dados abertos
@@ -56,13 +56,13 @@ Tudo está disponível em formatos simples, para ler ou reutilizar:
 
 ## Últimas edições
 
+- [05/12/2026 · Rhesumo da Semana](edicoes/2026/12/semana-2026-12-05.md) — oferta e demanda avançam, mas custos, clima e operação exigem gestão mais precisa
 - [04/12/2026](edicoes/2026/12/2026-12-04.md) — Aviação amplia oferta e apoio, enquanto operações e custos pedem atenção
 - [03/12/2026](edicoes/2026/12/2026-12-03.md) — Aviação e eventos entram em 2027 com mais oferta, mas sob pressão de custos e riscos operacionais
 - [02/12/2026](edicoes/2026/12/2026-12-02.md) — Aviação entra em 2027 entre expansão regional, custo elevado e demanda internacional
 - [01/12/2026](edicoes/2026/12/2026-12-01.md) — Expansão da aviação convive com pressão regulatória e risco climático
 - [30/11/2026](edicoes/2026/11/2026-11-30.md) — Clima e capacidade operacional entram no centro das decisões de viagens, eventos e turismo
 - [28/11/2026 · Rhesumo da Semana](edicoes/2026/11/semana-2026-11-28.md) — demanda de viagens e eventos avança enquanto clima, capacidade e regras operacionais exigem contingência
-- [27/11/2026](edicoes/2026/11/2026-11-27.md) — Clima e interrupções elevam a necessidade de contingência; turismo e eventos sustentam a demanda
 
 [Ver todas as edições →](edicoes/README.md)
 

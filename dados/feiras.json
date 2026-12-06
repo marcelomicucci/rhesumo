@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28",
+ "atualizado": "2026-12-05",
  "feiras": [
   {
    "nome": "CCXP26",
@@ -10,6 +10,16 @@
    "fim": "2026-12-06",
    "setor": "outro",
    "url": "https://ccxp.com.br/"
+  },
+  {
+   "nome": "Feira Pará Negócios 2026",
+   "cidade": "Belém",
+   "uf": "PA",
+   "pais": "Brasil",
+   "inicio": "2026-12-04",
+   "fim": "2026-12-06",
+   "setor": "multissetorial",
+   "url": "https://feiraparanegocios.com.br/"
   },
   {
    "nome": "Marketplace Trade Show 2026",
@@ -58,6 +68,15 @@
    "url": "https://www.ifema.es/en/fitur"
   },
   {
+   "nome": "Sirha Lyon 2027",
+   "cidade": "Lyon",
+   "pais": "França",
+   "inicio": "2027-01-21",
+   "fim": "2027-01-25",
+   "setor": "alimentos",
+   "url": "https://www.sirha-lyon.com/"
+  },
+  {
    "nome": "Sigep World 2027",
    "cidade": "Rimini",
    "pais": "Itália",
@@ -94,6 +113,15 @@
    "url": "https://www.ism-cologne.com/"
   },
   {
+   "nome": "NY NOW Winter 2027",
+   "cidade": "Nova York",
+   "pais": "Estados Unidos",
+   "inicio": "2027-01-31",
+   "fim": "2027-02-02",
+   "setor": "varejo",
+   "url": "https://nynow.com/"
+  },
+  {
    "nome": "Madrid Fusión 2027",
    "cidade": "Madri",
    "pais": "Espanha",
@@ -101,6 +129,16 @@
    "fim": "2027-02-03",
    "setor": "alimentos",
    "url": "https://www.madridfusion.net/"
+  },
+  {
+   "nome": "Show Rural Coopavel 2027",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "pais": "Brasil",
+   "inicio": "2027-02-01",
+   "fim": "2027-02-05",
+   "setor": "agro",
+   "url": "https://www.showrural.com.br/sobre.html"
   },
   {
    "nome": "Spielwarenmesse 2027",
@@ -130,6 +168,15 @@
    "url": "https://www.emittistanbul.com/"
   },
   {
+   "nome": "BIT Milano 2027",
+   "cidade": "Milão",
+   "pais": "Itália",
+   "inicio": "2027-02-09",
+   "fim": "2027-02-11",
+   "setor": "outro",
+   "url": "https://bit.fieramilano.it/en/"
+  },
+  {
    "nome": "BioFach 2027",
    "cidade": "Nuremberg",
    "pais": "Alemanha",
@@ -149,6 +196,36 @@
    "url": "https://www.exporevestir.com.br/"
   },
   {
+   "nome": "FESPA Brasil 2027",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "pais": "Brasil",
+   "inicio": "2027-03-01",
+   "fim": "2027-03-04",
+   "setor": "industria",
+   "url": "https://www.fespa.com/en/events/fespa-brasil-2027/"
+  },
+  {
+   "nome": "Amazonas Óleo, Gás e Energia 2027",
+   "cidade": "Manaus",
+   "uf": "AM",
+   "pais": "Brasil",
+   "inicio": "2027-03-09",
+   "fim": "2027-03-11",
+   "setor": "industria",
+   "url": "https://amazonasoleogasenergia.com.br/"
+  },
+  {
+   "nome": "INTER'ISP Teresina 2027",
+   "cidade": "Teresina",
+   "uf": "PI",
+   "pais": "Brasil",
+   "inicio": "2027-03-11",
+   "fim": "2027-03-11",
+   "setor": "tecnologia",
+   "url": "https://www.interisp.com.br/"
+  },
+  {
    "nome": "Tecnoshow Comigo 2027",
    "cidade": "Rio Verde",
    "uf": "GO",
@@ -157,6 +234,16 @@
    "fim": "2027-04-09",
    "setor": "agro",
    "url": "https://www.tecnoshowcomigo.com.br/"
+  },
+  {
+   "nome": "Big Show Amazônia 2027",
+   "cidade": "Manaus",
+   "uf": "AM",
+   "pais": "Brasil",
+   "inicio": "2027-04-06",
+   "fim": "2027-04-08",
+   "setor": "varejo",
+   "url": "https://bigshowamazonia.com.br/"
   },
   {
    "nome": "Feicon 2027",
@@ -227,6 +314,16 @@
    "fim": "2027-05-21",
    "setor": "saude",
    "url": "https://www.hospitalar.com/"
+  },
+  {
+   "nome": "TranspoAmazônia 2027",
+   "cidade": "Manaus",
+   "uf": "AM",
+   "pais": "Brasil",
+   "inicio": "2027-05-19",
+   "fim": "2027-05-21",
+   "setor": "outro",
+   "url": "https://transpoamazonia.com.br/"
   }
  ]
 }

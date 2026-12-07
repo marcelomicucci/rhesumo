@@ -2,36 +2,6 @@
  "atualizado": "2026-12-05",
  "feiras": [
   {
-   "nome": "CCXP26",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "pais": "Brasil",
-   "inicio": "2026-12-03",
-   "fim": "2026-12-06",
-   "setor": "outro",
-   "url": "https://ccxp.com.br/"
-  },
-  {
-   "nome": "Feira Pará Negócios 2026",
-   "cidade": "Belém",
-   "uf": "PA",
-   "pais": "Brasil",
-   "inicio": "2026-12-04",
-   "fim": "2026-12-06",
-   "setor": "multissetorial",
-   "url": "https://feiraparanegocios.com.br/"
-  },
-  {
-   "nome": "Marketplace Trade Show 2026",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "pais": "Brasil",
-   "inicio": "2026-12-05",
-   "fim": "2026-12-06",
-   "setor": "varejo",
-   "url": "https://www.marketplacetradeshow.com.br/"
-  },
-  {
    "nome": "CES 2027",
    "cidade": "Las Vegas",
    "pais": "Estados Unidos",

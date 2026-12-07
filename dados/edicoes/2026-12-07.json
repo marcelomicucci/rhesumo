@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-07",
+ "data": "2026-12-07",
+ "semanal": false,
+ "numero": 38,
+ "manchete": "Clima exige atenção operacional enquanto IA e experiências redesenham viagens",
+ "resumo_executivo": [
+  "Alertas meteorológicos atingem Manaus e áreas de cinco estados, com risco de chuva forte, ventos, granizo e ocorrências urbanas.",
+  "A Feira Pará Negócios reuniu mais de trezentos estandes e quatrocentos empreendedores no Hangar, reforçando a agenda de negócios e turismo do Pará.",
+  "Ourtrip lançou um aplicativo que reúne passagens e hotéis em um único carrinho e acrescenta recursos inteligentes para acompanhar despesas.",
+  "Empresas de turismo estão reforçando ofertas segmentadas, experiências e novos mercados: Stella Barros mira luxo, esporte e Disney; Puerto Rico prepara a Fitur 2027 com hipersegmentação.",
+  "Pesquisas apontam demanda por férias offline e por experiências corporativas tão simples quanto aplicativos pessoais; o relatório de tendências para 2027 reúne 10 macrotendências e 47 tendências de viagens."
+ ],
+ "alertas": [
+  {
+   "titulo": "Inmet emite alerta laranja de tempestade para 5 estados; veja as cidades",
+   "fonte": "Jovem Pan",
+   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-07-12-2026",
+   "publicado_em": "2026-12-06",
+   "categoria": "clima",
+   "local": "Áreas do Paraná, São Paulo, Mato Grosso do Sul, Minas Gerais e Goiás; inclui Campo Grande (MS)",
+   "periodo": "07/12/2026, das 0h às 23h59",
+   "resumo": "O Inmet emitiu alerta laranja de perigo para 623 municípios. A previsão é de chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos de 60 a 100 km/h e queda de granizo.",
+   "severo": true,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "América do Sul tem destinos interessantes; conheça conexões saindo de Belém",
+     "fonte": "O Liberal",
+     "url": "https://www.oliberal.com/economia/america-do-sul-tem-destinos-interessantes-conheca-conexoes-saindo-de-belem-1.1194286",
+     "publicado_em": "2026-12-06",
+     "resumo": "A reportagem aponta um momento propício para o turismo de brasileiros na América do Sul. Uma agente de viagens de Belém cita cotações aproximadas de R$ 1 para 278 pesos argentinos, 594 pesos colombianos e 0,61 sol peruano, e recomenda planejamento cambial e atenção às diferenças entre cotações oficiais e alternativas na Argentina.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "A primeira impressão: MSC World Asia estreia em viagem pelo Mediterrâneo",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/a-primeira-impressao-msc-world-asia-estreia-em-viagem-pelo-mediterraneo-confira_234259.html",
+     "publicado_em": "2026-12-06",
+     "resumo": "O MSC World Asia começou a receber passageiros em 04/12, iniciando a operação no Mediterrâneo. O navio tem 333,3 metros, 22 decks e capacidade para até 6.758 hóspedes, com mais de 40 bares, lounges, cafés e restaurantes, 24 experiências novas ou aprimoradas, sete piscinas e 13 hidromassagens.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Presente na ILTM, Stella Barros investe em esportes, experiências e novo produto Disney",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/12/presente-na-iltm-stella-barros-investe-em-esportes-experiencias-e-novo-produto-disney_234255.html",
+     "publicado_em": "2026-12-07",
+     "resumo": "A Stella Barros, do Grupo Águia, prepara para 2027 uma renovação em três frentes: experiências de alto padrão, turismo esportivo e uma releitura das viagens Disney. A diretora executiva apresentou ao PANROTAS, durante a ILTM na França, o Stella Barros Lab, voltado à curadoria de produtos; o crescimento do luxo e a valorização das experiências motivaram a área.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Queensland corteja a Índia e inclui voo direto na lista de desejos",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/07/queensland-courts-india-with-a-direct-flight-on-its-wish-list/",
+     "publicado_em": "2026-12-07",
+     "resumo": "Queensland incluiu a Índia entre seus seis mercados turísticos prioritários e está disposta a pagar para levar uma companhia aérea indiana a Brisbane, Gold Coast ou Cairns. A Índia já é o quinto maior mercado emissor da Austrália: em 2025, os visitantes indianos cresceram 2%, para 451.520, com gasto 11% maior, segundo a Tourism Research Australia.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Porto Rico se prepara para a Fitur 2027 com estratégia baseada em hipersegmentação",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180434_puerto-rico-reorienta-su-estrategia-turistica-hacia-el-viajero-responsable-y-la-diversificacion-mas-alla-de-san-juan.html",
+     "publicado_em": "2026-12-06",
+     "resumo": "Porto Rico registrou o recorde de 8,5 milhões de visitantes em 2025, que representaram US$ 8,1 bilhões em gasto, e aposta na hipersegmentação para 2027. Segundo a porta-voz do Discover Puerto Rico, a chegada de visitantes espanhóis cresceu 17% com as conexões aéreas; a estratégia inclui descentralizar o turismo para além de San Juan e atrair o viajante responsável.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Ourtrip lança aplicativo que integra reservas e recursos inteligentes para viagens",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/ourtrip-lanca-aplicativo-que-integra-reservas-e-recursos-inteligentes-para-viagens_234262.html",
+     "publicado_em": "2026-12-07",
+     "resumo": "A Ourtrip lançou um aplicativo para organizar viagens pessoais em uma única plataforma. O app reúne busca e reserva de passagens e hotéis em um só carrinho, com pagamento único, e permite registrar e acompanhar despesas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Dados de viagens podem virar nova fonte de receita para companhias aéreas e hotéis",
+     "fonte": "PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/dados-de-viagens-podem-virar-nova-fonte-de-receita-para-companhias-aereas-e-hoteis_234263.html",
+     "publicado_em": "2026-12-07",
+     "resumo": "Companhias aéreas, hotéis e plataformas digitais têm dados sobre intenção de consumo, histórico de viagens, reservas, frequência e preferências de hospedagem. A colaboração de dados pode criar redes de mídia, ampliar parcerias e medir o retorno das campanhas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Capital One compra a startup de viagens com IA Outfit Labs",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/05/capital-one-acquired-ai-travel-startup-outfit-labs-scoop/",
+     "publicado_em": "2026-12-05",
+     "resumo": "A Capital One adquiriu a Outfit Labs, startup de Chicago que operava um aplicativo de planejamento de viagens personalizado e descoberta local, segundo porta-voz da companhia ao Skift. O valor não foi divulgado; a empresa tinha cerca de uma dúzia de funcionários e o negócio ocorreu no fim de novembro.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "Azul Viagens reúne 150 lojistas em convenção em Alagoas",
+     "fonte": "Brasilturis",
+     "url": "https://brasilturis.com.br/2026/12/06/azul-viagens-reune-150-lojistas-em-convencao-em-alagoas/",
+     "publicado_em": "2026-12-06",
+     "resumo": "A Convenção de Lojistas da Azul Viagens começou em 06/12 no Vila Galé Alagoas, reunindo cerca de 150 franqueados e clientes. A programação inclui capacitação, integração e networking e segue até 10/12; houve um coquetel de boas-vindas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Pará Negócios movimenta a economia paraense e destaca a região do Marajó",
+     "fonte": "A Província do Pará",
+     "url": "https://aprovinciadopara.com.br/para-negocios-movimenta-a-economia-paraense-e-destaca-a-regiao-do-marajo",
+     "publicado_em": "2026-12-06",
+     "resumo": "A Feira Pará Negócios abriu no Hangar, em Belém, com mais de trezentos estandes e quatrocentos empreendedores de indústria, comércio e serviços. A publicação descreve a feira como vitrine para novos mercados em ascensão; o diretor da ANM destacou a presença de empreendedores de todo o Pará.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Comércio do Amazonas prevê R$ 3,86 bilhões em vendas no Natal",
+     "fonte": "G1 Amazonas",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/05/comercio-do-amazonas-preve-r-386-bilhoes-em-vendas-no-natal.ghtml",
+     "publicado_em": "2026-12-05",
+     "resumo": "O comércio varejista do Amazonas deve movimentar R$ 3,86 bilhões no Natal de 2026, maior valor da série histórica da CNC iniciada em 2012. A Fecomércio AM projeta crescimento real de 1,3% ante 2025 e 1.630 vagas temporárias, alta de 8,2%; juros altos, inflação e endividamento são obstáculos ao consumo.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Lula diz que governo promove ajustes no orçamento para Brasil voltar a crescer",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/lula-diz-que-governo-promove-ajustes-no-orcamento-para-brasil-voltar-a-crescer/",
+     "publicado_em": "2026-12-06",
+     "resumo": "Lula afirmou que o governo promove ajustes no orçamento para o Brasil voltar a crescer e elogiou a experiência do futuro ministro da Fazenda, Luiz Carlos Trabuco. A declaração ocorreu após o IBGE informar recuo de 0,4% do PIB no terceiro trimestre e o Congresso concluir votação que prevê superávit primário de 0,5% do PIB em 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Férias sem celular: 80% dos brasileiros acreditam que ficariam mais conectados à natureza",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/turismo-em-dados/ferias-sem-celular-80-dos-brasileiros-acreditam-que-ficariam-mais-conectados-a-natureza/",
+     "publicado_em": "2026-12-04",
+     "resumo": "Pesquisa do Skyscanner com mil brasileiros, dentro de levantamento global com mais de 28 mil viajantes, mostra que 80% acreditam que ficariam mais conectados à natureza se estivessem intencionalmente offline. Outros 77% esperam se conectar mais consigo mesmos e 74% dizem que aproveitariam melhor o presente; sete em dez não conseguem se desligar imediatamente.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Pesquisa mostra que viajantes querem reservas corporativas tão simples quanto seus aplicativos pessoais",
+     "fonte": "Travelling for Business",
+     "url": "https://travellingforbusiness.co.uk/news/employees-want-business-travel-booking-to-feel-as-seamless-as-their-personal-apps/",
+     "publicado_em": "2026-12-04",
+     "resumo": "Pesquisa encomendada pela Uber for Business com 506 profissionais do Reino Unido mostra que 71% prefeririam usar aplicativos e sites familiares em compras de trabalho. Outros 85% dependem mais de aplicativos pessoais do que há cinco anos, citando WhatsApp, ChatGPT, Copilot, Google Maps e Uber; quase seis em dez apontam o controle de recibos como maior frustração.",
+     "tipo": "estudo",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Relatório reúne 10 macrotendências e 47 tendências de viagens para 2027",
+     "fonte": "Thiago Akira",
+     "url": "https://thiagoakira.com.br/tendencias-do-turismo-2027",
+     "publicado_em": "2026-12-02",
+     "resumo": "O relatório Tendências do Turismo e do Marketing 2027 a 2030 tem 63 páginas, reúne 10 macrotendências e 47 tendências e usa dados de Booking.com, Hilton, Expedia, Skift, Euromonitor, Embratur e outras 46 fontes. Entre os achados, registra 690 milhões de chegadas internacionais no primeiro semestre de 2026, alta de 0,4%, e aponta que 93,9% do gasto turístico no Brasil é doméstico, com R$ 971,7 bilhões movimentados em 2025, equivalentes a 7,7% do PIB.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 20
+}

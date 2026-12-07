@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [07/12/2026](2026/12/2026-12-07.md) — Clima exige atenção operacional enquanto IA e experiências redesenham viagens
 - [05/12/2026 · Rhesumo da Semana](2026/12/semana-2026-12-05.md) — oferta e demanda avançam, mas custos, clima e operação exigem gestão mais precisa
 - [04/12/2026](2026/12/2026-12-04.md) — Aviação amplia oferta e apoio, enquanto operações e custos pedem atenção
 - [03/12/2026](2026/12/2026-12-03.md) — Aviação e eventos entram em 2027 com mais oferta, mas sob pressão de custos e riscos operacionais

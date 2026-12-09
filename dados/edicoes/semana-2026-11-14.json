@@ -106,15 +106,6 @@
      "resumo": "A Turkish Airlines suspenderá, a partir de 13 de novembro, a venda no Brasil de bilhetes ponto a ponto que não tenham o país como origem ou destino. Bilhetes com origem ou destino no Brasil continuam autorizados; reembolsos de passagens já emitidas podem ser processados por NDC ou GDS, e reemissões devem ser tratadas com o Help Desk Agências.",
      "tipo": "noticia",
      "idioma_original": "pt"
-    },
-    {
-     "titulo": "Corazul suspende cruzeiros do Buenavista no Brasil até 30 de novembro",
-     "fonte": "PANROTAS",
-     "url": "https://www.panrotas.com.br/mercado/cruzeiros/2026/11/corazul-suspende-cruzeiros-no-buenavista-no-brasil-ate-30-de-novembro-entenda_233595.html",
-     "publicado_em": "2026-11-12",
-     "resumo": "A Corazul suspendeu os cruzeiros do Buenavista no Brasil até 30 de novembro, ampliando em mais de duas semanas o período de ajustes técnicos e operacionais. As saídas de 13 e 14 de novembro foram canceladas; passageiros podem remarcar ou cancelar com reembolso integral.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
     }
    ]
   },
@@ -129,15 +120,6 @@
      "resumo": "A Argo Solutions lançou o Hoovie, plataforma de gestão de viagens e despesas corporativas com recursos de inteligência artificial, a partir de um ciclo de R$ 80 milhões em investimentos. A ferramenta reúne etapas da jornada de viagem, conectando aéreas, hotéis, locadoras e despesas; a empresa opera em 16 países da América Latina.",
      "tipo": "noticia",
      "idioma_original": "pt"
-    },
-    {
-     "titulo": "Expedia confirma ataque cibernético por fornecedor terceirizado",
-     "fonte": "Skift",
-     "url": "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/",
-     "publicado_em": "2026-11-12",
-     "resumo": "A Expedia Group confirmou que atacantes chegaram a seus sistemas por meio de um fornecedor comprometido, em um ataque de cadeia de suprimentos que também atingiu outras empresas. A empresa não divulgou a extensão de eventual exposição de dados e informou que suas plataformas permaneciam seguras para viajantes e parceiros.",
-     "tipo": "noticia",
-     "idioma_original": "en"
     },
     {
      "titulo": "United Airlines restringirá agentes pessoais de IA nas reservas de voos",
@@ -191,20 +173,6 @@
      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-libera-acesso-as-novas-apis-de-apuracao-da-cbs",
      "publicado_em": "2026-11-09",
      "resumo": "As versões 2.0 das APIs de consulta à apuração de débitos e créditos de CBS estão disponíveis desde 28 de outubro em produção restrita e produção beta. Para usar os serviços, contribuintes ou procuradores digitais precisam gerar uma chave de acesso; quem já tinha chave deve cancelá-la e emitir outra.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
-    }
-   ]
-  },
-  {
-   "titulo": "Pará, Amazônia & Sustentabilidade",
-   "noticias": [
-    {
-     "titulo": "Incêndios em Alter do Chão mobilizam brigadistas e Pará decreta emergência ambiental",
-     "fonte": "G1",
-     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/13/incendios-florestais-seguem-mobilizando-brigadistas-em-alter-do-chao-para-decreta-emergencia.ghtml",
-     "publicado_em": "2026-11-13",
-     "resumo": "Incêndios florestais mobilizaram equipes em áreas próximas a Pindobal, Irurama e Areia Branca, em Alter do Chão, em 12 de novembro. O governo do Pará decretou emergência ambiental e climática em todo o estado por 120 dias e suspendeu permissões de queima em 31 municípios.",
      "tipo": "noticia",
      "idioma_original": "pt"
     }

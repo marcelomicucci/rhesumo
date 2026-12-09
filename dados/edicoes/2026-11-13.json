@@ -89,15 +89,6 @@
    "titulo": "Aviação & Turismo",
    "noticias": [
     {
-     "titulo": "Corazul suspende cruzeiros do Buenavista no Brasil até 30 de novembro",
-     "fonte": "PANROTAS",
-     "url": "https://www.panrotas.com.br/mercado/cruzeiros/2026/11/corazul-suspende-cruzeiros-no-buenavista-no-brasil-ate-30-de-novembro-entenda_233595.html",
-     "publicado_em": "2026-11-12",
-     "resumo": "A Corazul suspendeu os cruzeiros do Buenavista no Brasil até 30 de novembro, ampliando em mais de duas semanas o período de ajustes técnicos e operacionais. As saídas de 13 e 14 de novembro foram canceladas; passageiros podem remarcar ou cancelar com reembolso integral.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
-    },
-    {
      "titulo": "Buser começa a vender passagens aéreas em seis rotas do Sudeste",
      "fonte": "PANROTAS",
      "url": "https://www.panrotas.com.br/mercado/transporte/2026/11/buser-comeca-a-vender-passagens-aereas-em-seis-rotas-do-sudeste_233589.html",
@@ -105,20 +96,6 @@
      "resumo": "A Buser iniciou em 13 de novembro a venda de passagens aéreas em sua plataforma digital, além do transporte rodoviário. A operação experimental reúne seis rotas entre capitais do Sudeste, com voos operados por Azul, Gol e Latam, exclusivamente em classe econômica.",
      "tipo": "noticia",
      "idioma_original": "pt"
-    }
-   ]
-  },
-  {
-   "titulo": "Viagens Corporativas & Tecnologia",
-   "noticias": [
-    {
-     "titulo": "Expedia confirma ataque cibernético por fornecedor terceirizado",
-     "fonte": "Skift",
-     "url": "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/",
-     "publicado_em": "2026-11-12",
-     "resumo": "A Expedia Group confirmou que atacantes chegaram a seus sistemas por meio de um fornecedor comprometido, em um ataque de cadeia de suprimentos que também atingiu outras empresas. A empresa não divulgou a extensão de eventual exposição de dados e informou que suas plataformas permaneciam seguras para viajantes e parceiros.",
-     "tipo": "noticia",
-     "idioma_original": "en"
     }
    ]
   },
@@ -180,15 +157,6 @@
   {
    "titulo": "Pará, Amazônia & Sustentabilidade",
    "noticias": [
-    {
-     "titulo": "Incêndios em Alter do Chão mobilizam brigadistas e Pará decreta emergência ambiental",
-     "fonte": "G1",
-     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/13/incendios-florestais-seguem-mobilizando-brigadistas-em-alter-do-chao-para-decreta-emergencia.ghtml",
-     "publicado_em": "2026-11-13",
-     "resumo": "Incêndios florestais mobilizaram equipes em áreas próximas a Pindobal, Irurama e Areia Branca, em Alter do Chão, em 12 de novembro. O governo do Pará decretou emergência ambiental e climática em todo o estado por 120 dias e suspendeu permissões de queima em 31 municípios.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
-    },
     {
      "titulo": "Parque das Árvores Gigantes da Amazônia ganha base e trilha de 5 km",
      "fonte": "G1",

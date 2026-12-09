@@ -102,15 +102,6 @@
    "titulo": "Aviação & Turismo",
    "noticias": [
     {
-     "titulo": "Novas regras da Anac para atraso e cancelamento entram em vigor na segunda-feira",
-     "fonte": "Valor Econômico",
-     "url": "https://valor.globo.com/legislacao/noticia/2026/10/24/atrasos-e-cancelamento-de-voos-entenda-as-novas-regras-da-anac.ghtml",
-     "publicado_em": "2026-10-24",
-     "resumo": "A Resolução nº 813/2026 amplia a informação ao passageiro e detalha assistência em atrasos, cancelamentos e interrupções. Em esperas prolongadas, permanecem as obrigações de alimentação, hospedagem e transporte.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
-    },
-    {
      "titulo": "Após reação do trade, Gol recua e termina promoção B2C antes do prazo",
      "fonte": "PANROTAS",
      "url": "https://www.panrotas.com.br/aviacao/empresas/2026/10/apos-reacao-do-trade-gol-recua-e-termina-promocao-b2c-antes-do-prazo_233072.html",
@@ -203,29 +194,6 @@
      "url": "https://g1.globo.com/economia/noticia/2026/10/23/ipca-15-previa-da-inflacao-outubro.ghtml",
      "publicado_em": "2026-10-23",
      "resumo": "A prévia da inflação oficial avançou 0,32% em outubro e acumulou 4,62% em 12 meses.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
-    }
-   ]
-  },
-  {
-   "titulo": "Pará, Amazônia & Sustentabilidade",
-   "noticias": [
-    {
-     "titulo": "Antaq prevê recuperação da navegabilidade no Norte a partir do fim de novembro",
-     "fonte": "O Liberal",
-     "url": "https://www.oliberal.com/economia/antaq-estima-recuperacao-de-navegabilidade-na-regiao-norte-a-partir-de-novembro-1.1185435",
-     "publicado_em": "2026-10-22",
-     "resumo": "A vazante do Rio Negro restringe a navegação e a Antaq prevê normalização gradual a partir do fim de novembro, conforme o cenário de recuperação dos níveis dos rios.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
-    },
-    {
-     "titulo": "Estiagem e queimadas no Pará recebem pacote emergencial de R$ 300 milhões",
-     "fonte": "O Liberal",
-     "url": "https://www.oliberal.com/economia/estiagem-e-queimadas-no-para-governo-federal-anuncia-medidas-emergenciais-1.1185468",
-     "publicado_em": "2026-10-22",
-     "resumo": "O governo federal anunciou R$ 300 milhões para Defesa Civil, água, alimentos e combate a incêndios, com apoio a comunidades indígenas e tradicionais em Santarém e no oeste paraense.",
      "tipo": "noticia",
      "idioma_original": "pt"
     }

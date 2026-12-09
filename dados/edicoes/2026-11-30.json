@@ -238,15 +238,6 @@
    "titulo": "Eventos",
    "noticias": [
     {
-     "titulo": "Fortaleza pode recomendar suspensão de eventos por causa de calor extremo ligado ao El Niño",
-     "fonte": "G1 Ceará",
-     "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/fortaleza-pode-recomendar-suspensao-de-eventos-por-causa-de-calor-extremo-associado-ao-fenomeno-el-nino.ghtml",
-     "publicado_em": "2026-11-30",
-     "resumo": "Em períodos de risco associado ao calor extremo, órgãos de Fortaleza podem recomendar a suspensão de eventos públicos e privados com concentração de pessoas. A recomendação será baseada no monitoramento do tempo, em avisos e alertas e no Protocolo de Calor e Saúde.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
-    },
-    {
      "titulo": "Festival Amazônia POP adia programação por causa da fumaça em Manaus",
      "fonte": "G1 Amazonas",
      "url": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/29/ingressos-do-festival-amazonia-pop-continuam-validos-apos-adiamento-por-causa-da-fumaca-em-manaus-diz-organizacao.ghtml",
@@ -280,15 +271,6 @@
      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/30/saude-indigena-no-am-perde-85percent-das-embarcacoes-em-tres-anos-mpf-aciona-a-justica-contra-a-uniao.ghtml",
      "publicado_em": "2026-11-30",
      "resumo": "A frota usada na saúde indígena do Médio Rio Solimões e Afluentes caiu de 131 barcos em 2023 para 19 em 2026, uma redução de 85%. O serviço atende 22.882 indígenas em 14 municípios e 226 aldeias; dos 95 motores cadastrados, ao menos 21 estão com defeito, desgaste severo ou sem condições de uso.",
-     "tipo": "noticia",
-     "idioma_original": "pt"
-    },
-    {
-     "titulo": "Incêndio no sul do Amapá avança sobre florestas e destrói árvores centenárias",
-     "fonte": "G1 Amapá",
-     "url": "https://g1.globo.com/ap/amapa/noticia/2026/11/29/o-que-se-sabe-sobre-o-incendio-que-atinge-florestas-no-sul-do-amapa-e-destroi-areas-de-preservacao.ghtml",
-     "publicado_em": "2026-11-29",
-     "resumo": "O fogo atingia Laranjal do Jari e Vitória do Jari, no Vale do Jari, incluindo áreas de conservação e comunidades rurais. A reportagem cita a destruição de árvores centenárias como angelim-vermelho, castanheiras, maçarandubas e piquiás.",
      "tipo": "noticia",
      "idioma_original": "pt"
     }

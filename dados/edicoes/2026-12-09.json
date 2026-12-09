@@ -1,0 +1,215 @@
+{
+ "id": "2026-12-09",
+ "data": "2026-12-09",
+ "semanal": false,
+ "numero": 40,
+ "manchete": "Aviação entra em alerta operacional enquanto conectividade, IA e eventos sustentam oportunidades",
+ "resumo_executivo": [
+  "A transição para a escala 5x2 é apontada pelo setor aéreo como risco operacional para a malha durante as festas de fim de ano.",
+  "A expansão de aeroportos regionais sob a concessão da GRU Airport e o reforço de voos entre o Rio e Portugal ampliam opções de conectividade.",
+  "Tecnologia de IA avança na distribuição turística, enquanto a possível compra da Ideas pela Amadeus pode alterar o mercado de tecnologia hoteleira.",
+  "Feiras de turismo e hospitalidade reportam público, agendas de negócios e movimentação financeira relevantes para o ecossistema de eventos.",
+  "Estudos apontam crescimento das viagens corporativas, mas margem aérea menor e produção de SAF ainda limitada em 2027."
+ ],
+ "alertas": [
+  {
+   "titulo": "Abear alerta para risco de cancelamento de voos com escala 5x2",
+   "fonte": "Times Brasil | CNBC",
+   "url": "https://timesbrasil.com.br/empresas-e-negocios/aviacao/abear-alerta-para-risco-de-cancelamento-de-voos-com-escala-5x2/",
+   "publicado_em": "2026-12-08",
+   "categoria": "regulacao",
+   "local": "Malha aérea brasileira",
+   "periodo": "Até 16/12 e durante as festas de fim de ano",
+   "resumo": "A Abear considera insuficiente o prazo de 60 dias para adequar as operações à nova escala de trabalho, que termina no dia 16. A entidade afirma que a formação de pilotos exige pelo menos nove meses e a preparação de mecânicos de linha demanda três anos.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Temporais devem atingir os três estados do Sul nesta quarta; novo ciclone pode se formar à noite",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/temporais-novo-ciclone.ghtml",
+   "publicado_em": "2026-12-09",
+   "categoria": "clima",
+   "local": "Santa Catarina, Paraná e áreas do centro e norte do Rio Grande do Sul",
+   "periodo": "09/12; possível formação de ciclone entre a noite de 09/12 e 10/12",
+   "resumo": "O Inmet emitiu alerta laranja de perigo para tempestades. A Defesa Civil gaúcha prevê volumes que podem chegar pontualmente a 100 milímetros em 24 horas, e as rajadas podem atingir 90 km/h no Rio Grande do Sul.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Guarulhos suspende recebimento de cargas secas internacionais até 11 de dezembro",
+   "fonte": "Transporte Moderno",
+   "url": "https://transportemoderno.com.br/2026/12/08/guarulhos-suspende-recebimento-de-cargas-secas-internacionais-ate-11-de-dezembro/",
+   "publicado_em": "2026-12-08",
+   "categoria": "aeroporto",
+   "local": "Terminal de Cargas do Aeroporto Internacional de São Paulo, em Guarulhos",
+   "periodo": "07/12 a 11/12, às 23h59 UTC",
+   "resumo": "O aeroporto suspendeu temporariamente o recebimento de cargas secas internacionais no Terminal de Cargas para reduzir o volume de mercadorias acumuladas e normalizar o fluxo operacional. Cargas já armazenadas continuam sendo liberadas e a expedição permanece em funcionamento.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Névoa encobre Belém e moradores relatam cheiro de queimado",
+   "fonte": "O Liberal",
+   "url": "https://www.oliberal.com/belem/nevoa-encobre-belem-e-moradores-relatam-cheiro-de-queimado-nas-redes-sociais-1.1202297",
+   "publicado_em": "2026-12-08",
+   "categoria": "saude",
+   "local": "Belém; Santarém, Alenquer, Juruti, Monte Alegre, Óbidos e Oriximiná",
+   "periodo": "08/12",
+   "resumo": "Belém amanheceu encoberta por uma intensa névoa, com relatos de cheiro de queimado. A Universidade Federal do Oeste do Pará classificou como ruim a qualidade do ar nos municípios citados, e a Prefeitura de Santarém havia informado 42 atendimentos por intoxicação exógena provocada por fumaça nas últimas 24 horas.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Abear alerta para risco de cancelamento de voos com escala 5x2",
+     "fonte": "Times Brasil | CNBC",
+     "url": "https://timesbrasil.com.br/empresas-e-negocios/aviacao/abear-alerta-para-risco-de-cancelamento-de-voos-com-escala-5x2/",
+     "publicado_em": "2026-12-08",
+     "resumo": "A Abear considera insuficiente o prazo de 60 dias para adequar as operações das companhias aéreas à nova escala de trabalho, que termina no dia 16. Segundo a entidade, a formação de pilotos exige pelo menos nove meses e a preparação de mecânicos de linha demanda três anos.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Guerra no Oriente Médio reduz em 10 mi projeção de passageiros no Brasil",
+     "fonte": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/guerra-no-oriente-medio-tira-10-mi-de-passageiros-da-aviacao-brasileira",
+     "publicado_em": "2026-12-08",
+     "resumo": "Entre janeiro e outubro, o setor transportou 110,8 milhões de passageiros, crescimento de 3,9% sobre o mesmo período de 2025. O levantamento informa que 584 voos previstos para dezembro deixaram de integrar a programação; no Pará, a projeção de alta caiu de 11,5% para 2%.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Aeroportos incorporados à concessão da GRU Airport receberão R$ 630 mi de investimentos",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aeroportos-incorporados-a-concessao-da-gru-airport-receberao-r-630-mi-de-investimentos_234307.html",
+     "publicado_em": "2026-12-08",
+     "resumo": "Doze aeroportos regionais foram incorporados à concessão da GRU Airport pelo Programa AmpliAR. Os terminais, localizados em oito estados, têm previsão de receber cerca de R$ 630 milhões para modernização de pistas, pátios de aeronaves e terminais de passageiros; entre os estados atendidos estão Ceará, Maranhão, Piauí e Tocantins.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Meta amplia distribuição turística com Muse, agente de IA da empresa",
+     "fonte": "Brasilturis",
+     "url": "https://brasilturis.com.br/2026/12/08/meta-muse-inteligencia-artificial-distribuicao-turistica-europa/",
+     "publicado_em": "2026-12-08",
+     "resumo": "A Meta anunciou a expansão do Muse para os 27 países da União Europeia e ampliou parcerias com eDreams Odigeo, Flix, GetYourGuide, Sixt e Trivago. A Accor integrou ao Muse sua plataforma de reservas e fidelidade, a ALL Accor.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Amadeus negocia compra da Ideas por até US$ 1,5 bilhão",
+     "fonte": "Skift",
+     "url": "https://newsletters.skift.com/p/scoop-amadeus-billion-dollar-bet",
+     "publicado_em": "2026-12-08",
+     "resumo": "A Amadeus está em negociações avançadas para comprar a Ideas, empresa de gestão de receita hoteleira. A Skift relata que a Amadeus surgiu como provável compradora, em uma transação estimada entre US$ 1,2 bilhão e US$ 1,5 bilhão, que poderia ocorrer até o fim do ano.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "Enid Câmara é reeleita para comandar a ABEOC Brasil até 2029",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/vai-e-vem/enid-camara-e-reeleita-para-comandar-a-abeoc-brasil-ate-2029/",
+     "publicado_em": "2026-12-08",
+     "resumo": "Enid Câmara de Vasconcelos foi reeleita por aclamação para a presidência da ABEOC Brasil, que completa 50 anos em 2027. O III Dimensionamento do Setor de Eventos no Brasil aponta que o segmento movimenta R$ 813,5 bilhões, gera 12,7 milhões de empregos e representa 4,6% do PIB nacional.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Festuris fecha com alta de público e define tema da próxima edição",
+     "fonte": "Expo News Brasil",
+     "url": "https://www.exponewsbrasil.com.br/festuris-2026-confirma-crescimento-e-lanca-o-tema-para-a-proxima-edicao/",
+     "publicado_em": "2026-12-08",
+     "resumo": "A 38ª edição do Festuris registrou alta de 3,5% no público, 18 mil especialistas, 8.040 agendas de negócios, expansão de 30,5% sobre o ano anterior e R$ 600 milhões movimentados.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Dólar sobe a R$ 5,72 com frustração sobre pacote fiscal e expectativa pela Superquarta; Ibovespa cai",
+     "fonte": "G1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/08/dolar-ibovespa.ghtml",
+     "publicado_em": "2026-12-08",
+     "resumo": "O dólar fechou em alta de 0,57%, cotado a R$ 5,7239, enquanto o Ibovespa recuou 0,68%, aos 167.726 pontos. Os investidores reagiram à segunda etapa do pacote fiscal e aguardaram as decisões de juros do Copom e do Federal Reserve.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Forças Armadas unificam comando de combate a incêndios florestais no Pará",
+     "fonte": "Agência Gov",
+     "url": "https://agenciagov.ebc.com.br/noticias/202612/fab-anuncia-reforco-as-acoes-de-combate-contra-incendios-no-para",
+     "publicado_em": "2026-12-08",
+     "resumo": "Foi instituído um comando conjunto das Forças Armadas para apoiar o combate a incêndios no Pará. A força-tarefa anunciou aumento da equipe federal em campo de 700 para 1.400 combatentes até o fim da semana; cerca de 120 militares foram reforçados e 996 mil litros de água foram lançados no estado, na região de Santarém.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Café & Foodservice",
+   "noticias": [
+    {
+     "titulo": "Café recua na bolsa de Nova York com chuva nas lavouras do Brasil",
+     "fonte": "Globo Rural",
+     "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-recua-na-bolsa-de-nova-york-com-chuva-nas-lavouras-do-brasil.ghtml",
+     "publicado_em": "2026-12-08",
+     "resumo": "Os lotes de café com entrega para março de 2027 caíram 1,81%, cotados a US$ 2,6445 por libra-peso. Segundo a Barchart, a previsão de chuvas nas regiões produtoras do Brasil reduz preocupações com a oferta e favorece as lavouras.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "GBTA: viagens de negócios fecham 2026 acima do esperado e devem crescer em 2027",
+     "fonte": "GBTA",
+     "url": "https://gbta.org/pt/business-travel-finishes-2026-stronger-than-expected-with-growth-set-to-continue-in-2027/",
+     "publicado_em": "2026-12-08",
+     "resumo": "Na pesquisa com 472 profissionais de viagens de negócios no mundo, 64% dos compradores disseram que o volume de viagens de suas organizações aumentou em 2026 ante 2025, 74% relataram aumento dos gastos e 69% dos fornecedores e TMCs informaram aumento da receita relacionada a viagens de negócios.",
+     "tipo": "estudo",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Iata prevê queda de 36% no lucro líquido das companhias aéreas em 2027",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/pesquisas-e-estatisticas/2026/12/iata-preve-queda-de-36-no-lucro-liquido-das-companhias-aereas-em-2027_234314.html",
+     "publicado_em": "2026-12-08",
+     "resumo": "A Iata projeta lucro líquido combinado de US$ 13,9 bilhões para as companhias aéreas em 2027, ante US$ 21,6 bilhões em 2026. A margem líquida projetada é de 1,1%, contra 1,8% no ano anterior, e o lucro operacional de 2027 é estimado em US$ 38,5 bilhões.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 25
+}

@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [09/12/2026](2026/12/2026-12-09.md) — Aviação entra em alerta operacional enquanto conectividade, IA e eventos sustentam oportunidades
 - [08/12/2026](2026/12/2026-12-08.md) — Pressão sobre custos e clima convive com expansão de rotas e experiências no turismo
 - [07/12/2026](2026/12/2026-12-07.md) — Clima exige atenção operacional enquanto IA e experiências redesenham viagens
 - [05/12/2026 · Rhesumo da Semana](2026/12/semana-2026-12-05.md) — oferta e demanda avançam, mas custos, clima e operação exigem gestão mais precisa

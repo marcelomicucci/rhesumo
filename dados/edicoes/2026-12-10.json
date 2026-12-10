@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-10",
+ "data": "2026-12-10",
+ "semanal": false,
+ "numero": 41,
+ "manchete": "Calor, custos e tecnologia redesenham a operação de viagens e negócios",
+ "resumo_executivo": [
+  "Alertas de onda de calor, tempestade e uma greve de ônibus exigem contingência para deslocamentos em estados relevantes para clientes do Grupo Rhes.",
+  "O QAV subiu 105% desde março, segundo a Abear, enquanto o Grupo Lufthansa reajustará taxas em Amadeus e Sabre a partir de 1º de janeiro de 2027.",
+  "A Senacon abriu fiscalização sobre tarifas para Brasília entre 29 de dezembro e 7 de janeiro; a CBS de 10,5% começa a valer em 2027 e a Selic foi mantida em 13,75%.",
+  "A IA já é usada por até 80% dos viajantes do Oriente Médio para pesquisar viagens, mas menos de 1% das reservas é concluída nessas plataformas, segundo a reportagem da Skift.",
+  "Estudos projetam 2027 como o ano mais quente já registrado e relacionam o calor extremo à perda de capacidade de decolagem em aeroportos."
+ ],
+ "alertas": [
+  {
+   "titulo": "Inmet emite alerta vermelho para cinco estados por onda de calor",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
+   "publicado_em": "2026-12-09",
+   "categoria": "clima",
+   "local": "Minas Gerais, Bahia, Goiás, Piauí e Tocantins",
+   "periodo": "Até 14 de dezembro",
+   "resumo": "O Inmet emitiu aviso vermelho de grande perigo para onda de calor até 14 de dezembro. No Piauí, seis estações registraram temperaturas superiores a 40°C na terça-feira (8), com 41,2°C em Castelo do Piauí e 40,8°C em Teresina.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "SP pode ter tempestade e rajadas de vento de 70 km/h nesta quinta (10)",
+   "fonte": "Folha de S.Paulo",
+   "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-pode-ter-tempestade-e-rajadas-de-vento-de-70-kmh-nesta-quinta-10.shtml",
+   "publicado_em": "2026-12-10",
+   "categoria": "clima",
+   "local": "Grande São Paulo, sul e litoral de São Paulo",
+   "periodo": "Quinta-feira (10)",
+   "resumo": "A atuação de um ciclone extratropical deve influenciar o tempo no centro-sul do país. As rajadas podem chegar a 70 km/h na Grande São Paulo, no sul e no litoral; para a capital, a previsão indica aproximadamente 25 milímetros de chuva e temperaturas entre 19°C e 31°C.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Greve dos rodoviários chega ao 4º dia na Grande Vitória com frota reduzida",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/veja-como-esta-a-circulacao-de-onibus-no-4o-dia-de-greve-dos-rodoviarios-no-es.ghtml",
+   "publicado_em": "2026-12-10",
+   "categoria": "greve",
+   "local": "Grande Vitória (ES)",
+   "periodo": "4º dia em 10/12; julgamento do dissídio em 11/12",
+   "resumo": "A greve dos rodoviários chegou ao quarto dia. Os ônibus do Sistema Transcol circulam com frota reduzida, com manutenção de 60% dos coletivos e 70% nos horários de pico por determinação da Justiça; o julgamento do dissídio foi antecipado para 11/12.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Casos confirmados de Mpox no Brasil mais que dobram em 2026",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/saude/casos-confirmados-de-mpox-no-brasil-mais-que-dobram-em-2026/",
+   "publicado_em": "2026-12-09",
+   "categoria": "saude",
+   "local": "Brasil; São Paulo e Rio de Janeiro",
+   "periodo": "2026",
+   "resumo": "Dados do Ministério da Saúde mostram que os casos confirmados de Mpox mais que dobraram em 2026 ante 2025. São Paulo registra 864 confirmações e o Rio de Janeiro, 730; foram dois óbitos entre 2.466 casos confirmados, ambos no Rio de Janeiro.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Senacon abre fiscalização sobre preços de passagens aéreas para posse presidencial em Brasília",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/aviacao-2/senacon-abre-fiscalizacao-sobre-precos-de-passagens-aereas-para-posse-presidencial-em-brasilia/",
+     "publicado_em": "2026-12-09",
+     "resumo": "A Senacon abriu procedimento para investigar possíveis aumentos abusivos nas passagens com destino a Brasília durante a posse presidencial de janeiro de 2027. A fiscalização abrange viagens entre 29 de dezembro de 2026 e 7 de janeiro de 2027, incluindo voos de retorno, e pede às companhias dados sobre tarifas, oferta, ocupação e precificação dinâmica.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Alta do QAV tira 10 milhões de passageiros da aviação brasileira em 2026, diz Abear",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/alta-do-qav-tira-10-milhoes-de-passageiros-da-aviacao-brasileira-em-2026-diz-abear_234347.html",
+     "publicado_em": "2026-12-09",
+     "resumo": "O preço do QAV cresceu 105% desde março e contribuiu para deixar 10 milhões de passageiros fora do transporte aéreo brasileiro em 2026, segundo o presidente da Abear. O combustível representa 47% dos custos operacionais das companhias; até outubro, a aviação transportou 110,8 milhões de passageiros, alta de 3,9% ante o mesmo período do ano passado.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Grupo Lufthansa aumenta taxas para reservas via Amadeus e Sabre em 2027",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/grupo-lufthansa-aumenta-taxas-para-reservas-via-amadeus-e-sabre-em-2027_234354.html",
+     "publicado_em": "2026-12-09",
+     "resumo": "A partir de 1º de janeiro de 2027, o Grupo Lufthansa aumentará as taxas de reservas via Amadeus e Sabre e reduzirá a cobrança via Travelport. No padrão EDIFACT, a taxa passará de 19 para 22 libras no Amadeus, de € 22,50 para € 23 no Sabre e de € 23 para € 21 no Travelport; no NDC Public, permanecerá em € 8 por bilhete.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Paraty vira laboratório do DestinoLab, projeto da Embratur para testar turismo inteligente",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/tecnologia-e-inovacao/paraty-vira-laboratorio-de-inovacao-e-testa-modelo-de-turismo-inteligente-que-podera-ser-replicado-no-brasil-entenda/",
+     "publicado_em": "2026-12-09",
+     "resumo": "Paraty sediará um projeto-piloto para testar soluções de inovação no turismo e criar um modelo replicável em outros destinos. O DestinoLab reúne Embratur, Parque Tecnológico da UFRJ, UFF e prefeitura; cinco empresas foram selecionadas para desenvolver Provas de Conceito testadas no território.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Google quer que a IA reserve viagens, não apenas as planeje",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/10/google-wants-ai-to-book-trips-not-just-plan-them/",
+     "publicado_em": "2026-12-10",
+     "resumo": "Até 80% dos viajantes do Oriente Médio usam IA para pesquisar viagens, a maior taxa observada pelo Google; menos de 1% das reservas é concluída nessas plataformas. Na Europa, mais da metade dos viajantes faz o mesmo, percentual que supera 70% em viagens de longa distância.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "EUA ampliam acesso a passaportes, mas a espera por vistos continua longa",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/09/state-department-expand-urgent-passport-services/",
+     "publicado_em": "2026-12-09",
+     "resumo": "O Departamento de Estado dos EUA prepara seis novas agências, levando milhões de americanos a até cinco horas de carro de serviços urgentes de passaporte. A primeira unidade abre em Kansas City em 14 de dezembro, com outras previstas para Charlotte, Cincinnati, Orlando, Salt Lake City e San Antonio até 2028; muitos visitantes internacionais ainda esperam meses por entrevista de visto.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Abav MeetingSP reúne agentes e operadoras no Meliá Paulista",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/feiras-e-eventos/abav-meetingsp-2026-reune-trade-paulista-no-melia/",
+     "publicado_em": "2026-12-09",
+     "resumo": "A quinta edição do Abav MeetingSP reúne agentes de viagens, operadoras, fornecedores e representantes do trade nos dias 9 e 10 de dezembro, no Meliá Paulista, em São Paulo. A programação aborda Reforma Tributária, tecnologia, tendências de mercado e estratégias para fortalecer o agenciamento.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Senado aprova alíquota de 10,5% para a CBS, que começa a valer em 2027",
+     "fonte": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+     "publicado_em": "2026-12-09",
+     "resumo": "O Senado aprovou a alíquota de referência de 10,5% para a CBS, tributo federal sobre o consumo que começa a valer em 2027. A CBS substituirá PIS e Cofins, além de parte do IPI; o percentual ficou abaixo dos 11,3% calculados pelo TCU no fim de outubro.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Após Copom, mercado vê Selic em 13,75% por tempo prolongado",
+     "fonte": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/apos-copom-mercado-ve-juros-em-1375-por-tempo-prolongado/",
+     "publicado_em": "2026-12-10",
+     "resumo": "Analistas passaram a ver juros elevados por mais tempo após o Banco Central manter a Selic em 13,75% e não indicar quando retomará cortes. A projeção citada prevê cortes apenas no segundo semestre de 2027 e Selic de 12,50% no fim do próximo ano; incertezas fiscais e expectativas de inflação limitam a flexibilização no curto prazo.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Qualidade do ar em Santarém tem terceira alta consecutiva e chega a índice 173",
+     "fonte": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/queimadas-santarem-tem-nova-piora-e-itaituba-volta-a-ter-ar-bom/",
+     "publicado_em": "2026-12-10",
+     "resumo": "A Semas informou melhora da qualidade do ar em boa parte do Pará, mas níveis elevados de poluição persistem no oeste. Em Santarém, o índice chegou a 173, considerado muito ruim, na terceira alta consecutiva; Itaituba voltou à faixa de boa qualidade, com índice 40.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "2027 deve ser o ano mais quente já registrado, prevê Met Office",
+     "fonte": "G1",
+     "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/2027-devera-ser-o-ano-mais-quente-ja-registrado-no-mundo.ghtml",
+     "publicado_em": "2026-12-10",
+     "resumo": "Meteorologistas do Met Office estimam que 2027 ficará entre 1,58°C e 1,82°C acima da média de 1850 a 1900, ultrapassando o recorde de 2024, de 1,55°C. O resultado mais provável é de 1,7°C acima dos níveis pré-industriais.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Estudo aponta que calor extremo pode reduzir capacidade de decolagem em aeroportos",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/calor-extremo-pode-reduzir-capacidade-de-decolagem-e-colocar-aeroportos-em-alerta/",
+     "publicado_em": "2026-12-09",
+     "resumo": "O aquecimento global reduz a densidade do ar, a sustentação das asas e o desempenho dos motores, exigindo mais pista ou menor peso na decolagem. Em 2017, a American Eagle cancelou mais de 40 voos em Phoenix após a pista atingir 49°C; pesquisadores da UFG e da Edith Cowan University avaliaram 12 aeroportos de oito países da América Latina e do Caribe.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 28
+}

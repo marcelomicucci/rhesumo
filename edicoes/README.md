@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [11/12/2026](2026/12/2026-12-11.md) — Aviação entra na temporada de fim de ano sob pressão de custos, regulação e alertas operacionais
 - [10/12/2026](2026/12/2026-12-10.md) — Calor, custos e tecnologia redesenham a operação de viagens e negócios
 - [09/12/2026](2026/12/2026-12-09.md) — Aviação entra em alerta operacional enquanto conectividade, IA e eventos sustentam oportunidades
 - [08/12/2026](2026/12/2026-12-08.md) — Pressão sobre custos e clima convive com expansão de rotas e experiências no turismo

@@ -12,11 +12,11 @@
 
 ---
 
-### Hoje no Rhesumo · 10/12/2026
+### Hoje no Rhesumo · 11/12/2026
 
-> **Calor, custos e tecnologia redesenham a operação de viagens e negócios**
+> **Aviação entra na temporada de fim de ano sob pressão de custos, regulação e alertas operacionais**
 >
-> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-10)
+> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-11)
 
 ---
 
@@ -40,8 +40,8 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **41 edições**, **623 notícias**
-e **195 alertas de viagem**, de **160 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **42 edições**, **642 notícias**
+e **202 alertas de viagem**, de **160 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 
 ## Dados abertos
@@ -56,13 +56,13 @@ Tudo está disponível em formatos simples, para ler ou reutilizar:
 
 ## Últimas edições
 
+- [11/12/2026](edicoes/2026/12/2026-12-11.md) — Aviação entra na temporada de fim de ano sob pressão de custos, regulação e alertas operacionais
 - [10/12/2026](edicoes/2026/12/2026-12-10.md) — Calor, custos e tecnologia redesenham a operação de viagens e negócios
 - [09/12/2026](edicoes/2026/12/2026-12-09.md) — Aviação entra em alerta operacional enquanto conectividade, IA e eventos sustentam oportunidades
 - [08/12/2026](edicoes/2026/12/2026-12-08.md) — Pressão sobre custos e clima convive com expansão de rotas e experiências no turismo
 - [07/12/2026](edicoes/2026/12/2026-12-07.md) — Clima exige atenção operacional enquanto IA e experiências redesenham viagens
 - [05/12/2026 · Rhesumo da Semana](edicoes/2026/12/semana-2026-12-05.md) — oferta e demanda avançam, mas custos, clima e operação exigem gestão mais precisa
 - [04/12/2026](edicoes/2026/12/2026-12-04.md) — Aviação amplia oferta e apoio, enquanto operações e custos pedem atenção
-- [03/12/2026](edicoes/2026/12/2026-12-03.md) — Aviação e eventos entram em 2027 com mais oferta, mas sob pressão de custos e riscos operacionais
 
 [Ver todas as edições →](edicoes/README.md)
 

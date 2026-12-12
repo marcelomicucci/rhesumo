@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-12",
  "feiras": [
   {
    "nome": "CES 2027",
@@ -101,16 +101,6 @@
    "url": "https://www.madridfusion.net/"
   },
   {
-   "nome": "Show Rural Coopavel 2027",
-   "cidade": "Cascavel",
-   "uf": "PR",
-   "pais": "Brasil",
-   "inicio": "2027-02-01",
-   "fim": "2027-02-05",
-   "setor": "agro",
-   "url": "https://www.showrural.com.br/sobre.html"
-  },
-  {
    "nome": "Spielwarenmesse 2027",
    "cidade": "Nuremberg",
    "pais": "Alemanha",
@@ -129,31 +119,14 @@
    "url": "https://www.fruitlogistica.com/en"
   },
   {
-   "nome": "EMITT 2027",
-   "cidade": "Istambul",
-   "pais": "Turquia",
-   "inicio": "2027-02-04",
-   "fim": "2027-02-06",
-   "setor": "outro",
-   "url": "https://www.emittistanbul.com/"
-  },
-  {
-   "nome": "BIT Milano 2027",
-   "cidade": "Milão",
-   "pais": "Itália",
-   "inicio": "2027-02-09",
-   "fim": "2027-02-11",
-   "setor": "outro",
-   "url": "https://bit.fieramilano.it/en/"
-  },
-  {
-   "nome": "BioFach 2027",
-   "cidade": "Nuremberg",
-   "pais": "Alemanha",
-   "inicio": "2027-02-16",
-   "fim": "2027-02-19",
-   "setor": "alimentos",
-   "url": "https://www.biofach.de/en"
+   "nome": "ABCasa Fair Fevereiro 2027",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "pais": "Brasil",
+   "inicio": "2027-02-14",
+   "fim": "2027-02-17",
+   "setor": "varejo",
+   "url": "https://www.abcasa.org.br/abcasa-fair"
   },
   {
    "nome": "Expo Revestir 2027",
@@ -166,16 +139,6 @@
    "url": "https://www.exporevestir.com.br/"
   },
   {
-   "nome": "FESPA Brasil 2027",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "pais": "Brasil",
-   "inicio": "2027-03-01",
-   "fim": "2027-03-04",
-   "setor": "industria",
-   "url": "https://www.fespa.com/en/events/fespa-brasil-2027/"
-  },
-  {
    "nome": "Amazonas Óleo, Gás e Energia 2027",
    "cidade": "Manaus",
    "uf": "AM",
@@ -184,16 +147,6 @@
    "fim": "2027-03-11",
    "setor": "industria",
    "url": "https://amazonasoleogasenergia.com.br/"
-  },
-  {
-   "nome": "INTER'ISP Teresina 2027",
-   "cidade": "Teresina",
-   "uf": "PI",
-   "pais": "Brasil",
-   "inicio": "2027-03-11",
-   "fim": "2027-03-11",
-   "setor": "tecnologia",
-   "url": "https://www.interisp.com.br/"
   },
   {
    "nome": "Tecnoshow Comigo 2027",
@@ -294,6 +247,16 @@
    "fim": "2027-05-21",
    "setor": "outro",
    "url": "https://transpoamazonia.com.br/"
+  },
+  {
+   "nome": "BFSHOW 2027 (8ª edição)",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "pais": "Brasil",
+   "inicio": "2027-05-31",
+   "fim": "2027-06-02",
+   "setor": "industria",
+   "url": "https://bfshow.com.br/"
   }
  ]
 }

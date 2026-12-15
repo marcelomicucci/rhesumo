@@ -3,13 +3,214 @@
  "data": "2026-12-15",
  "semanal": false,
  "numero": 45,
- "manchete": "Janela sem coleta jornalística; PNCP registra oportunidades em hospedagem, café e eventos",
+ "manchete": "Aviação, IA e destinos regionais moldam as decisões de 2027 sob pressão de clima e custos",
  "resumo_executivo": [
-  "A coleta de notícias da janela de 14/12 às 08h a 15/12 às 08h veio vazia; por isso, não há alertas de viagem, notícias ou tendências a publicar.",
-  "A consulta direta ao PNCP registrou 1.390 registros e encontrou cinco oportunidades; três foram selecionadas por aderência ao Grupo Rhes e aos estados prioritários.",
-  "As oportunidades selecionadas abrangem hospedagem e alimentação para equipes esportivas em Jaú (SP), hospedagem com café da manhã em Beneditinos (PI) e infraestrutura para eventos em Fortim (CE)."
+  "Avisos de onda de calor e tempestades abrangem estados prioritários, enquanto Santarém soma 792 atendimentos por fumaça de queimadas, duas mortes confirmadas e suspensão de eventos públicos municipais.",
+  "A Latam abriu vendas para a rota direta Brasília–Jericoacoara, com início em 1º de julho de 2027, e o Brasil chegou a 8,2 milhões de visitantes estrangeiros entre janeiro e novembro, acima da meta de 8,1 milhões para 2027.",
+  "A reforma tributária pode elevar em até 12% as passagens internacionais de e para o Brasil, segundo previsão da TAP, e entidades do turismo alertam para crédito mais caro, redução de incentivos e possível impacto sobre investimentos e preços.",
+  "Soluções de IA avançam na distribuição e na gestão de viagens: a WTS prepara novas funções da TIA no WhatsApp, a Ixigo comprará o controle da Yatra na Índia e a Instinct passou a reservar hotéis por mensagens para usuários nos Estados Unidos.",
+  "O Visite Ceará projeta R$ 1,37 bilhão de impacto direto de eventos corporativos em 2026, enquanto o estudo do BNDES e do BID propõe caminhos de escala para a restauração florestal na Amazônia."
  ],
- "alertas": [],
- "secoes": [],
- "fontes_consultadas": 1390
+ "alertas": [
+  {
+   "titulo": "Inmet mantém avisos de calor extremo e tempestades em várias regiões do Brasil",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/inmet-emite-avisos-para-calor-extremo-tempestades-e-baixa-umidade-ventos-podem-chegar-a-100-kmh.ghtml",
+   "publicado_em": "2026-12-14",
+   "categoria": "clima",
+   "local": "Bahia, Piauí, Tocantins, Goiás, Minas Gerais, estados do Sul, São Paulo e Mato Grosso do Sul",
+   "periodo": "Aviso vermelho de onda de calor até 23h59 de 16/12; tempestades em vigor em 14/12",
+   "resumo": "O Inmet mantém avisos de onda de calor, tempestades e baixa umidade. O aviso vermelho de grande perigo para onda de calor abrange áreas da Bahia, Piauí, Tocantins, Goiás e Minas Gerais; o aviso laranja para tempestades alcança os três estados do Sul, além de áreas de São Paulo e Mato Grosso do Sul, com ventos de 60 a 100 km/h e chuva de até 100 milímetros por dia.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Fumaça de queimadas mantém emergência de saúde pública em Santarém",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/santarem-passa-de-790-atendimentos-por-inalacao-de-fumaca-de-queimadas-duas-mortes-foram-confirmadas.ghtml",
+   "publicado_em": "2026-12-14",
+   "categoria": "saude",
+   "local": "Santarém, oeste do Pará",
+   "periodo": "Emergência em saúde pública por 180 dias; eventos suspensos enquanto persistir a baixa qualidade do ar",
+   "resumo": "Santarém atingiu 792 atendimentos médicos por intoxicação provocada pela fumaça das queimadas em 2026, com 31 novos casos no domingo (13). Duas mortes causadas pela poluição foram confirmadas, e a prefeitura suspendeu eventos públicos municipais, incluindo festivais, programações esportivas, culturais e convenções, enquanto persistir a baixa qualidade do ar.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Etihad cancela voos entre Abu Dhabi e dois destinos da Arábia Saudita",
+   "fonte": "Travel Monitor",
+   "url": "https://www.travelmonitor.com.au/daily-watch-list-what-is-affecting-travel-today-14-december-2026/",
+   "publicado_em": "2026-12-14",
+   "categoria": "outro",
+   "local": "Rotas Abu Dhabi–Riyadh e Abu Dhabi–Dammam, Arábia Saudita",
+   "periodo": "Até 31/12, inclusive",
+   "resumo": "A Etihad Airways cancelou todos os voos de passageiros e de carga entre Abu Dhabi e Riyadh e Dammam até, inclusive, quinta-feira (31). Os demais voos de Abu Dhabi para a Arábia Saudita operavam conforme o programado, mas a companhia informou que novas mudanças eram possíveis.",
+   "severo": false,
+   "idioma_original": "en"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Latam abre vendas para voos diretos entre Brasília e Jericoacoara a partir de julho de 2027",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/latam-abre-vendas-para-voos-diretos-entre-brasilia-e-jericoacoara-a-partir-de-julho-de-2027/",
+     "publicado_em": "2026-12-14",
+     "resumo": "A Latam iniciou a venda de passagens para a nova rota direta entre Brasília e Jericoacoara, com início em 1º de julho de 2027. Os voos serão diários em julho e agosto e passarão a cinco frequências semanais a partir de setembro, operados por aeronaves da família Airbus A320 com capacidade para até 180 passageiros.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Brasil supera 8,2 milhões e bate meta de turistas estrangeiros de 2027",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/brasil-supera-82-milhoes-e-bate-meta-de-turistas-estrangeiros-de-2027_234481.html",
+     "publicado_em": "2026-12-14",
+     "resumo": "Entre janeiro e novembro de 2026, o Brasil recebeu 8,2 milhões de visitantes estrangeiros, acima da meta de 8,1 milhões prevista para 2027. A via aérea respondeu por 5,9 milhões de desembarques, alta de 7,8%; a Argentina liderou com 2,6 milhões de turistas, e a China cresceu 82,6%, para 172 mil visitantes.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "TAP prevê alta de até 12% nas passagens com a reforma tributária",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/tap-air-portugal-preve-alta-de-ate-12-nas-passagens-com-reforma-tributaria_234504.html",
+     "publicado_em": "2026-12-14",
+     "resumo": "As passagens aéreas internacionais de e para o Brasil podem ficar até 12% mais caras a partir de janeiro de 2027, segundo previsão do diretor da TAP, Carlos Antunes. A expectativa do setor aéreo é de carga tributária superior a 26% sobre as companhias com a implementação da reforma, o que teria impacto direto nos preços.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "WTS amplia plataforma e prepara expansão de IA para viagens corporativas",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/wts-agrega-43-novas-agencias-em-2026-e-prepara-expansao-de-sua-ia-para-2027_234513.html",
+     "publicado_em": "2026-12-14",
+     "resumo": "A WTS informou que 43 novas agências licenciaram o HubWTS em 2026. A TIA, assistente de IA, já permite buscas de voos pelo WhatsApp; para 2027, a empresa planeja incluir consulta de reservas e prestação de contas pelo WhatsApp, além de registrar notas fiscais pelo celular em janeiro.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Ixigo compra controle da Yatra por até US$ 153 milhões e aposta em viagens corporativas e IA",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/14/ixigo-to-buy-control-of-yatra-in-bid-for-indias-corporate-travel-market/",
+     "publicado_em": "2026-12-14",
+     "resumo": "A controladora do Ixigo concordou em comprar 55,59% da Yatra Online por cerca de INR 9,6 bilhões (US$ 104 milhões). Uma oferta obrigatória por até mais 26% pode elevar a participação para 81,59% e o investimento total para cerca de INR 14,08 bilhões (US$ 153 milhões); a Yatra atende mais de 1.300 empresas grandes e médias e mais de 60 mil pequenas e médias empresas, e o Ixigo planeja aplicar IA agêntica a políticas, aprovações, interrupções e rotinas administrativas de viagens corporativas.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Instinct integra Booking.com e Expedia para reservar hotéis por mensagem",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/14/instinct-adds-booking-com-and-expedia-so-users-can-book-hotels-by-text/",
+     "publicado_em": "2026-12-14",
+     "resumo": "A startup de IA Instinct integrou Booking.com e Expedia e passou a permitir que usuários nos Estados Unidos reservem hotéis no mundo todo por mensagem de texto, inclusive em conversas de grupo. O agente usa a conversa, as preferências e viagens anteriores para recomendar opções e, após a aprovação, efetua a reserva com disponibilidade e preços ao vivo.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "Visite Ceará projeta R$ 1,37 bilhão de impacto de eventos corporativos em 2026",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/12/visite-ceara-projeta-r-14-bilhao-em-impacto-de-eventos-corporativos-em-2026_234512.html",
+     "publicado_em": "2026-12-14",
+     "resumo": "O Visite Ceará projeta R$ 1,37 bilhão de impacto direto na economia gerado por eventos corporativos realizados em 2026. O balanço registra 94 eventos captados e apoiados, mais de 230 mil participantes e R$ 926 milhões de impacto direto projetado para Fortaleza nos próximos anos, até 2029; há ainda 42 eventos em prospecção.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "GBTA oferece condições especiais para brasileiros na Convention 2027",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/12/gbta-lanca-condicoes-especiais-para-gbta-convention-2027-em-san-diego_234490.html",
+     "publicado_em": "2026-12-14",
+     "resumo": "A GBTA Convention 2027 será realizada em San Diego, nos Estados Unidos, de 2 a 4 de agosto. Buyers têm 40% de desconto sobre os valores globais de inscrição durante todos os lotes, e suppliers têm 20%, com códigos específicos para associados atuais ou novos.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Voto no STF mantém início da transição da escala 5x2 em 16 de dezembro",
+     "fonte": "UOL Economia",
+     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/14/moraes-segue-dino-e-vota-para-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-na-transicao.htm",
+     "publicado_em": "2026-12-14",
+     "resumo": "Alexandre de Moraes acompanhou o voto de Flávio Dino para manter o início da transição da jornada 5x2 em 16 de dezembro. As empresas poderão distribuir de forma não uniforme as 42 horas semanais em cinco dias mediante negociação coletiva; sem acordo, até 15 de dezembro de 2027 jornadas de até 8h24 não terão adicional sobre os 24 minutos além de oito horas diárias.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Pacote fiscal pode pressionar custos e investimentos do turismo em 2027",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/politica/pacote-fiscal-pode-pressionar-custos-e-investimentos-do-turismo-em-2027-alertam-entidades/",
+     "publicado_em": "2026-12-14",
+     "resumo": "A segunda etapa do pacote de ajuste fiscal, apresentada pelo Governo Federal em 7 de dezembro, pode afetar crédito, benefícios tributários, intermediação digital e gastos públicos. Abav Nacional e FBHA apontam possível redução de 20% nos incentivos tributários, encarecimento do crédito e corte de 30% no custeio administrativo federal, com reflexos sobre preços, investimentos, competitividade e agências que atendem órgãos públicos.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Volendam chega a Belém em escala de cruzeiro internacional",
+     "fonte": "Diário do Pará",
+     "url": "https://diariodopara.com.br/cotidiano/volendam-conheca-o-navio-de-cruzeiro-internacional-que-chega-a-belem-nesta-segunda-feira/",
+     "publicado_em": "2026-12-14",
+     "resumo": "O navio Volendam, da Holland America Line, chegou em 14 de dezembro ao Terminal Portuário de Outeiro, em Belém, com capacidade para 1.432 passageiros e 647 profissionais de tripulação, permanecendo na capital até as 17h. A escala integra roteiro amazônico que também passou por Macapá, Santarém, Boca da Valéria, Manaus e Parintins.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Pesquisa Mapie aponta busca por encontros presenciais e cautela ao delegar reservas à IA",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/brasileiros-querem-menos-telas-mais-encontros-e-viagens-sem-multidao-veja-tendencias-para-2027_234499.html",
+     "publicado_em": "2026-12-14",
+     "resumo": "O estudo Tendências de Comportamento e Consumo 2027, da Mapie, ouviu 705 brasileiros em pesquisa online realizada em outubro. 76% se dizem otimistas, 54,2% buscam mais encontros presenciais e menos tempo de tela; no Turismo, 87,9% já usaram ou usariam IA para planejar uma viagem, mas só 17,4% permitiriam que a ferramenta concluísse reserva e pagamento sem intervenção humana.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "PNDT mostra permanência de cinco noites ou mais em destinos do Nordeste",
+     "fonte": "Estado de Minas",
+     "url": "https://www.em.com.br/turismo/2026/12/7551652-pesquisa-inedita-turistas-ficam-mais-de-5-dias-em-destinos-do-nordeste.html",
+     "publicado_em": "2026-12-09",
+     "resumo": "O diagnóstico regional da Pesquisa Nacional de Demanda Turística ouviu 8.128 turistas nos nove estados nordestinos. Em oito dos 18 destinos analisados, a maioria ficou cinco noites ou mais; Porto Seguro registrou 71%, Natal 70% e Cabedelo 67%, enquanto a gastronomia de Teresina teve 100% de aprovação.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "BNDES e BID apontam caminhos para restaurar a Amazônia",
+     "fonte": "Brasil 247",
+     "url": "https://www.brasil247.com/bndes/relatorio-do-bndes-e-bid-aponta-caminhos-para-restaurar-a-amazonia/",
+     "publicado_em": "2026-12-14",
+     "resumo": "O relatório executivo Desafios à Restauração em Larga Escala na Amazônia Brasileira registra que mais de 40% do desmatamento na Amazônia Legal entre 2023 e 2024 ocorreu em florestas públicas não destinadas. O estudo estima custo de R$ 1.095 a R$ 5.856 por hectare para regeneração natural assistida; o trabalho incluiu um workshop em Belém com 30 convidados e três oficinas on-line com mais de 80 participantes.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 27
 }

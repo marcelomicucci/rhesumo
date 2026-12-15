@@ -14,7 +14,7 @@
 
 ### Hoje no Rhesumo · 15/12/2026
 
-> **Janela sem coleta jornalística; PNCP registra oportunidades em hospedagem, café e eventos**
+> **Aviação, IA e destinos regionais moldam as decisões de 2027 sob pressão de clima e custos**
 >
 > [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-15)
 
@@ -40,8 +40,8 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **45 edições**, **671 notícias**
-e **218 alertas de viagem**, de **164 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **45 edições**, **688 notícias**
+e **221 alertas de viagem**, de **166 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 
 ## Dados abertos
@@ -56,7 +56,7 @@ Tudo está disponível em formatos simples, para ler ou reutilizar:
 
 ## Últimas edições
 
-- [15/12/2026](edicoes/2026/12/2026-12-15.md) — Janela sem coleta jornalística; PNCP registra oportunidades em hospedagem, café e eventos
+- [15/12/2026](edicoes/2026/12/2026-12-15.md) — Aviação, IA e destinos regionais moldam as decisões de 2027 sob pressão de clima e custos
 - [14/12/2026](edicoes/2026/12/2026-12-14.md) — Novas regras e alertas de viagem dividem o noticiário com projeções de expansão para 2027
 - [12/12/2026 · Rhesumo da Semana](edicoes/2026/12/semana-2026-12-12.md) — aviação sob pressão de custos e regulação, enquanto IA, conectividade e Amazônia abrem frentes de crescimento
 - [11/12/2026](edicoes/2026/12/2026-12-11.md) — Aviação entra na temporada de fim de ano sob pressão de custos, regulação e alertas operacionais

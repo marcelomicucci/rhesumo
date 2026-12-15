@@ -5,7 +5,7 @@
 
 ## Dezembro de 2026
 
-- [15/12/2026](2026/12/2026-12-15.md) — Janela sem coleta jornalística; PNCP registra oportunidades em hospedagem, café e eventos
+- [15/12/2026](2026/12/2026-12-15.md) — Aviação, IA e destinos regionais moldam as decisões de 2027 sob pressão de clima e custos
 - [14/12/2026](2026/12/2026-12-14.md) — Novas regras e alertas de viagem dividem o noticiário com projeções de expansão para 2027
 - [12/12/2026 · Rhesumo da Semana](2026/12/semana-2026-12-12.md) — aviação sob pressão de custos e regulação, enquanto IA, conectividade e Amazônia abrem frentes de crescimento
 - [11/12/2026](2026/12/2026-12-11.md) — Aviação entra na temporada de fim de ano sob pressão de custos, regulação e alertas operacionais

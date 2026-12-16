@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [16/12/2026](2026/12/2026-12-16.md) — Falhas digitais e pressão operacional dividem o dia entre riscos imediatos e novas oportunidades para viagens
 - [15/12/2026](2026/12/2026-12-15.md) — Aviação, IA e destinos regionais moldam as decisões de 2027 sob pressão de clima e custos
 - [14/12/2026](2026/12/2026-12-14.md) — Novas regras e alertas de viagem dividem o noticiário com projeções de expansão para 2027
 - [12/12/2026 · Rhesumo da Semana](2026/12/semana-2026-12-12.md) — aviação sob pressão de custos e regulação, enquanto IA, conectividade e Amazônia abrem frentes de crescimento

@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-16",
+ "data": "2026-12-16",
+ "semanal": false,
+ "numero": 46,
+ "manchete": "Falhas digitais e pressão operacional dividem o dia entre riscos imediatos e novas oportunidades para viagens",
+ "resumo_executivo": [
+  "Incidentes digitais na GOL e na Latam exigem atenção a dados de reservas, atendimento e canais de venda.",
+  "A Argentina adiou uma paralisação prevista para 24 aeroportos, enquanto uma onda de calor mantém risco operacional no Piauí e em outros estados brasileiros.",
+  "Novas rotas, um plano aeroviário de longo prazo e a conversão de um hotel em Teresina ampliam as alternativas de conectividade e hospedagem.",
+  "Tecnologia para agências, IA no planejamento de viagens e reorganização de empresas internacionais mostram mudança nos canais de distribuição e atendimento.",
+  "Estudos apontam alta temporada robusta, compra antecipada de passagens e maior uso de IA; oportunidades públicas incluem agenciamento de viagens e alimentação no Norte e Sudeste."
+ ],
+ "alertas": [
+  {
+   "titulo": "GOL identifica acesso não autorizado e alerta para exposição de dados de clientes",
+   "fonte": "Panrotas",
+   "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/gol-identifica-invasao-de-sistema-e-alerta-clientes-sobre-exposicao-de-dados-pessoais_234548.html",
+   "publicado_em": "2026-12-15",
+   "categoria": "sistemas",
+   "local": "Ambiente tecnológico da GOL e clientes com reservas",
+   "periodo": "Incidente identificado em 10/12/2026; investigação em andamento",
+   "resumo": "A GOL informou que identificou acesso não autorizado a um ambiente tecnológico em 10 de dezembro. Não foram identificados comprometimentos de senhas, cartões, informações de pagamento, contas ou alterações em reservas, mas podem ter sido acessados dados de reserva, nome, CPF, data de nascimento, telefone, e-mail e, em alguns casos, passaporte.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Site e aplicativo da Latam seguem instáveis e companhia prioriza o Contact Center",
+   "fonte": "Panrotas",
+   "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/com-aplicativo-e-site-ainda-instaveis-latam-orienta-passageiros-e-agentes_234529.html",
+   "publicado_em": "2026-12-15",
+   "categoria": "sistemas",
+   "local": "latam.com, aplicativo e atendimento da Latam",
+   "periodo": "15/12/2026 e voos programados nas 24 horas seguintes",
+   "resumo": "A instabilidade começou na madrugada de 15 de dezembro e impediu compra e resgate de passagens e serviços do Latam Pass. A companhia orientou passageiros e agentes a buscar o Contact Center para voos programados nas próximas 24 horas e informou que os voos seguiam operando normalmente.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Greve da ATE em 24 aeroportos da Argentina é adiada por 48 horas",
+   "fonte": "Canal 26",
+   "url": "https://canal26.com/politica/2026/12/15/paro-de-ate-en-24-aeropuertos-anac-rechazo-la-medida-el-gremio-la-postergo-48-horas-y-advirtio-que-podria-afectar-al-25-de-los-vuelos",
+   "publicado_em": "2026-12-15",
+   "categoria": "greve",
+   "local": "24 aeroportos da Argentina",
+   "periodo": "A partir de 17/12/2026; anúncio original previa 15 a 31/12, durante 24 horas",
+   "resumo": "A ANAC argentina rejeitou a medida anunciada pela Associação de Trabalhadores do Estado (ATE), alegando que a notificação não cumpria requisitos legais para garantir serviços mínimos. O sindicato manteve a medida de força, mas a adiou por 48 horas, com início previsto para 17 de dezembro, e advertiu que ela poderia afetar 25% dos voos.",
+   "severo": true,
+   "idioma_original": "es"
+  },
+  {
+   "titulo": "Onda de calor mantém cinco estados brasileiros sob alerta vermelho",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/cinco-estados-brasileiros-estao-sob-alerta-vermelho-para-onda-de-calor-diz-inmet.ghtml",
+   "publicado_em": "2026-12-15",
+   "categoria": "clima",
+   "local": "Piauí e outros quatro estados brasileiros",
+   "periodo": "Alerta vermelho vigente em 15/12/2026",
+   "resumo": "O Inmet colocou cinco estados sob alerta vermelho para onda de calor, entre eles o Piauí. Oeiras registrou 63 dias com temperaturas de 40ºC ou mais em 2026, Teresina teve chuva 82% abaixo da média histórica em novembro e foi decretada situação de emergência em 72 cidades.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Aplicativo de pré-cadastro do EES está disponível apenas na Suécia e em Portugal",
+   "fonte": "Panrotas",
+   "url": "https://www.panrotas.com.br/mercado/destinos/2026/12/ees-app-para-diminuir-filas-na-europa-so-funciona-em-dois-paises-as-vesperas-do-natal_234526.html",
+   "publicado_em": "2026-12-15",
+   "categoria": "regulacao",
+   "local": "Fronteiras externas do Espaço Schengen; Suécia e Portugal",
+   "periodo": "Situação informada em 15/12/2026; sem data definida para o EU Digital Travel",
+   "resumo": "O aplicativo Travel to Europe, da Frontex, permitia em 15 de dezembro antecipar informações de viagem apenas na Suécia e em Portugal; os outros 27 países da União Europeia ainda não o haviam habilitado. Na Suécia estavam disponíveis dados do passaporte, fotografia facial e questionário; em Portugal, apenas o questionário.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "JetSmart anuncia nova rota direta entre São Paulo e Buenos Aires",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/12/jetsmart-anuncia-nova-rota-direta-entre-sao-paulo-e-buenos-aires_234543.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "A JetSmart colocou à venda em 15 de dezembro uma nova rota direta entre Guarulhos (GRU) e o Aeroparque Jorge Newbery (AEP), com início em 22 de abril de 2027 e sete frequências semanais até fevereiro de 2028. O lançamento é a 17ª rota anunciada pela companhia no Brasil, que estima transportar aproximadamente 92 mil passageiros no trecho no período.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Plano Aeroviário considera aeroportos de países vizinhos para ampliar acesso ao setor",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/plano-aeroviario-considera-aeroportos-de-paises-vizinhos-para-ampliar-acesso-ao-setor_234546.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "O Plano Aeroviário Nacional 2026-2056 incluiu quatro aeroportos de países vizinhos entre as alternativas para ampliar o acesso de brasileiros ao transporte aéreo: Capitán Aníbal Arab, na Bolívia, Artigas e Rivera, no Uruguai, e Santa Elena de Uairén, na Venezuela. A consulta pública foi prorrogada por 45 dias e ficará aberta até 27 de janeiro de 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Handwritten Collection, da Accor, estreia no Brasil com hotel no Nordeste",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/hotelaria/inauguracoes/2026/12/handwritten-collection-da-accor-estreia-no-brasil-com-hotel-no-nordeste_234545.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "O Monã Hotel Teresina, no Piauí, passou a integrar a Handwritten Collection e é o primeiro empreendimento da marca no Brasil. Inaugurado em julho de 2024, o hotel tem 64 apartamentos, restaurante, bar, rooftop com piscina, academia, estacionamento e centro de eventos; a Accor informou que a coleção reúne mais de 50 hotéis em operação e outros 50 em desenvolvimento.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "TripMap anuncia aporte de R$ 1 milhão e amplia soluções tecnológicas para agências",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/tripmap-anuncia-aporte-de-r-1-milhao-e-amplia-solucoes-tecnologicas-para-agencias_234486.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "A TripMap anunciou aporte de R$ 1 milhão e informou ter 62 agências ativas e 784 viajantes cadastrados. A nova versão do aplicativo redesenhou a interface, aprimorou mapas e notificações e passou a reunir comunicação individual e em grupo, documentos e contato com a agência em um único ambiente.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Ryanair deixa principal lobby aéreo europeu em meio a disputa entre companhias",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/15/ryanair-quits-europes-biggest-airline-lobby-as-rivalries-boil-over/",
+     "publicado_em": "2026-12-15",
+     "resumo": "A Ryanair deixou a Airlines for Europe (A4E), maior grupo de lobby da aviação europeia, acusando Lufthansa e Air France-KLM de enfraquecer posições acordadas pelo setor em uma disputa que, segundo a companhia, ameaça sua licença de operação. A Ryanair era membro fundadora da A4E e a maior companhia aérea europeia por número de passageiros.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Travel Live troca Wamos Circuitos por Ecoplus Mapa para reforçar atuação na América Latina",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180608_los-cambios-de-travel-live-para-reforzar-su-apuesta-por-latinoamerica.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "O grupo Travel Live mudou a marca de venda de circuitos ao viajante latino-americano: Wamos Circuitos passa a se chamar Ecoplus Mapa, que continuará comercializando viagens organizadas por meio de agências da região. A mudança coincide com a renovação do acordo da Nautalia Viajes com a República Dominicana para promover o destino na Espanha; o grupo Wamos mantém presença em Portugal com Top Atlântico, GeoStar e NetViagens.pt.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Ubrafe reformula estrutura e cria novas diretorias para enfrentar desafios do setor de eventos",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/agencias-e-operadoras/ubrafe-reformula-estrutura-e-cria-novas-diretorias-para-enfrentar-desafios-do-setor-de-eventos/",
+     "publicado_em": "2026-12-15",
+     "resumo": "A Ubrafe anunciou uma reformulação organizacional após as comemorações de seus 40 anos e a terceira edição da Experience Expo. A entidade criou diretorias de Comunicação, Institucional e Jurídica e definiu como prioridades acompanhar a reforma tributária, construir um marco regulatório para eventos e fortalecer a articulação com órgãos públicos.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Fim da escala 6x1 começa com semana de 42 horas e dois dias de descanso",
+     "fonte": "DOL",
+     "url": "https://dol.com.br/noticias/brasil/971141/fim-da-escala-6x1-veja-o-que-muda-a-partir-desta-quarta-feira-16",
+     "publicado_em": "2026-12-15",
+     "resumo": "As primeiras mudanças da Emenda Constitucional 141/26 entram em vigor em 16 de dezembro: o limite semanal cai de 44 para 42 horas e o trabalhador passa a ter dois dias de descanso remunerado por semana, sem corte de salário. A redução para 40 horas semanais está prevista para 16 de dezembro de 2027, e o STF formou maioria para manter o calendário de transição definido pelo Congresso.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Café & Foodservice",
+   "noticias": [
+    {
+     "titulo": "Café volta a subir nas bolsas internacionais, com reversão em Londres e recompras de posições em Nova York",
+     "fonte": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433106-cafe-volta-a-subir-nas-bolsas-internacionais-com-reversao-em-londres-e-recompras-de-posicoes-em-nova-york.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "Os futuros do café subiram em 15 de dezembro: em Nova York, os contratos mais próximos ganharam de 170 a 200 pontos e o dezembro de 2026 fechou a 280,70 cents de dólar por libra-peso; em Londres, as altas ficaram entre US$ 24 e US$ 27 por tonelada. A recuperação foi parcialmente associada à recompra de posições vendidas, enquanto estoques certificados e perspectivas de oferta seguem limitando a alta.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Boletim Braztoa mostra destinos líderes e desaceleração esperada das vendas em 2027",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/para-onde-os-brasileiros-vao-viajar-nas-festas-e-no-verao-operadoras-revelam_234528.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "O Boletim Braztoa 2026 aponta Gramado e Orlando como líderes para o Natal, Rio de Janeiro e Maceió entre os destinos nacionais mais vendidos no Réveillon e Punta Cana na liderança internacional. O levantamento também informa que 85% das operadoras embarcaram mais passageiros em 2026, mas esperam perda de força nas vendas em 2027.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Quase metade dos consumidores brasileiros recorre à Inteligência Artificial para planejar viagens, aponta estudo",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/tecnologia-e-inovacao/quase-metade-dos-consumidores-brasileiros-recorre-a-inteligencia-artificial-para-planejar-viagens-aponta-estudo-da-criteo/",
+     "publicado_em": "2026-12-15",
+     "resumo": "No estudo Consumer Sentiment Insights, da Criteo, 43% dos consumidores brasileiros usam frequentemente assistentes de IA para pesquisar e reservar viagens, ante 23% na média global; 56% usam agências online e 38%, agências tradicionais. Entre os brasileiros que consideram IA útil, 63% citam recomendações de hospedagem e 60% descoberta de destinos.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "CNC projeta faturamento recorde do Turismo de R$ 237 bilhões na alta temporada",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/cnc-projeta-faturamento-recorde-do-turismo-de-r-237-bilhoes-na-alta-temporada_234540.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "A CNC projeta faturamento de R$ 237,13 bilhões para o Turismo brasileiro na alta temporada 2026/2027, entre novembro de 2026 e fevereiro de 2027, alta de 1,7% sobre a temporada anterior. A estimativa inclui 81 mil postos formais, R$ 33,3 bilhões no transporte aéreo, R$ 23,8 bilhões em hospedagem e R$ 7,6 bilhões em agências de viagens.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Deixar para a última hora pode encarecer aéreo em até 40% no fim do ano, revela pesquisa",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/deixar-para-a-ultima-hora-pode-encarecer-aereo-em-ate-40-no-fim-do-ano-revela-pesquisa_234547.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "O Viajala registrou buscas de passagens cerca de 108 dias antes do embarque em voos nacionais, contra 89 no ano anterior, e 157 dias nos internacionais, contra 119. Nos 15 dias anteriores à viagem, o bilhete nacional custava em média R$ 2,3 mil, ante cerca de R$ 1,7 mil quando buscado com mais de 30 dias; no internacional, a diferença chegava a 25%.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 31
+}

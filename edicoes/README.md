@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [17/12/2026](2026/12/2026-12-17.md) — Conectividade e demanda turística avançam, enquanto alertas operacionais e ajustes regulatórios exigem preparação
 - [16/12/2026](2026/12/2026-12-16.md) — Falhas digitais e pressão operacional dividem o dia entre riscos imediatos e novas oportunidades para viagens
 - [15/12/2026](2026/12/2026-12-15.md) — Aviação, IA e destinos regionais moldam as decisões de 2027 sob pressão de clima e custos
 - [14/12/2026](2026/12/2026-12-14.md) — Novas regras e alertas de viagem dividem o noticiário com projeções de expansão para 2027

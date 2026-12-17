@@ -12,11 +12,11 @@
 
 ---
 
-### Hoje no Rhesumo · 16/12/2026
+### Hoje no Rhesumo · 17/12/2026
 
-> **Falhas digitais e pressão operacional dividem o dia entre riscos imediatos e novas oportunidades para viagens**
+> **Conectividade e demanda turística avançam, enquanto alertas operacionais e ajustes regulatórios exigem preparação**
 >
-> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-16)
+> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-17)
 
 ---
 
@@ -40,8 +40,8 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **46 edições**, **706 notícias**
-e **226 alertas de viagem**, de **168 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **47 edições**, **723 notícias**
+e **231 alertas de viagem**, de **175 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 
 ## Dados abertos
@@ -56,13 +56,13 @@ Tudo está disponível em formatos simples, para ler ou reutilizar:
 
 ## Últimas edições
 
+- [17/12/2026](edicoes/2026/12/2026-12-17.md) — Conectividade e demanda turística avançam, enquanto alertas operacionais e ajustes regulatórios exigem preparação
 - [16/12/2026](edicoes/2026/12/2026-12-16.md) — Falhas digitais e pressão operacional dividem o dia entre riscos imediatos e novas oportunidades para viagens
 - [15/12/2026](edicoes/2026/12/2026-12-15.md) — Aviação, IA e destinos regionais moldam as decisões de 2027 sob pressão de clima e custos
 - [14/12/2026](edicoes/2026/12/2026-12-14.md) — Novas regras e alertas de viagem dividem o noticiário com projeções de expansão para 2027
 - [12/12/2026 · Rhesumo da Semana](edicoes/2026/12/semana-2026-12-12.md) — aviação sob pressão de custos e regulação, enquanto IA, conectividade e Amazônia abrem frentes de crescimento
 - [11/12/2026](edicoes/2026/12/2026-12-11.md) — Aviação entra na temporada de fim de ano sob pressão de custos, regulação e alertas operacionais
 - [10/12/2026](edicoes/2026/12/2026-12-10.md) — Calor, custos e tecnologia redesenham a operação de viagens e negócios
-- [09/12/2026](edicoes/2026/12/2026-12-09.md) — Aviação entra em alerta operacional enquanto conectividade, IA e eventos sustentam oportunidades
 
 [Ver todas as edições →](edicoes/README.md)
 

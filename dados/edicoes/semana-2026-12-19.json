@@ -1,0 +1,216 @@
+{
+ "id": "semana-2026-12-19",
+ "data": "2026-12-19",
+ "semanal": true,
+ "numero": 49,
+ "manchete": "conectividade aérea, IA e demanda turística avançam, enquanto regulação, clima e custos exigem preparação para 2027",
+ "resumo_executivo": [
+  "A conectividade aérea regional e internacional ganhou novas rotas, acordos e capacidade adicional, ampliando alternativas para destinos do Norte, Nordeste e para viagens ao exterior.",
+  "A inteligência artificial já participa do planejamento, da tecnologia de agências e dos sistemas de viagem, mas transparência, proteção do consumidor e controle humano continuam no centro da discussão.",
+  "A reforma tributária entrou na fase operacional de 2027, com confirmação do cronograma de CBS e IBS e necessidade de preparação de caixa, faturamento e sistemas.",
+  "Investimentos em hotelaria, aeroportos, promoção internacional e eventos reforçaram oportunidades para o turismo e para a economia criativa em estados prioritários do Grupo Rhes.",
+  "As projeções de turismo e viagens corporativas indicam demanda forte, enquanto clima extremo, atrasos em fronteiras e greve aeroportuária exigem acompanhamento na alta temporada."
+ ],
+ "alertas": [
+  {
+   "titulo": "EES: setor aéreo exige ações urgentes para evitar caos nos aeroportos europeus no Natal",
+   "fonte": "Panrotas",
+   "url": "https://panrotas.com.br/aviacao/aeroportos/2026/12/ees-setor-aereo-exige-acoes-urgentes-para-evitar-caos-nos-aeroportos-europeus-no-natal_234596.html",
+   "publicado_em": "2026-12-18",
+   "categoria": "regulacao",
+   "local": "Hubs e grandes aeroportos do Espaço Schengen",
+   "periodo": "21/12/2026 a 10/01/2027",
+   "resumo": "Entidades do setor aéreo manifestaram preocupação com falhas estruturais do Sistema de Entrada/Saída do Espaço Schengen (EES). As filas frequentemente ultrapassam de 60 a 90 minutos e chegam a mais de três horas em determinados locais; a previsão é de quase 25 mil voos diários no período.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Tempestade com granizo avança sobre 17 estados e mantém 3.097 cidades em alerta amarelo até domingo (20)",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/12/19/tempestade-com-granizo-avanca-sobre-17-estados-e-mantem-3-097-cidades-em-alerta-amarelo-ate-domingo-20",
+   "publicado_em": "2026-12-19",
+   "categoria": "clima",
+   "local": "3.097 cidades de 17 estados; São Paulo, Minas Gerais e Rio Grande do Sul concentram 1.713",
+   "periodo": "19 a 20/12/2026",
+   "resumo": "O Inmet mantém alerta amarelo de tempestade para 3.097 cidades de 17 estados. O aviso prevê chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos de 40 a 60 km/h e queda de granizo.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Greve em aeroportos da Argentina começa em 24 terminais e coloca até 25% dos voos de fim de ano em risco para passageiros",
+   "fonte": "Latin Times",
+   "url": "https://www.latintimes.com/argentina-airport-workers-strike-24-airports-december-31-602936",
+   "publicado_em": "2026-12-18",
+   "categoria": "greve",
+   "local": "24 aeroportos da Argentina",
+   "periodo": "17 a 31/12/2026; greve nacional de 24 horas em 21/12",
+   "resumo": "Paralisações parciais de integrantes do sindicato ATE começaram em 17 de dezembro em 24 aeroportos e estão previstas até 31 de dezembro. O plano mantém 75% dos voos programados em cada aeroporto e faixa horária, deixando até 25% expostos a atrasos, remarcações ou cancelamentos; uma lista de voos afetados de 22 a 31 de dezembro foi divulgada.",
+   "severo": true,
+   "idioma_original": "en"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Latam abre vendas para voos diretos entre Brasília e Jericoacoara a partir de julho de 2027",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/latam-abre-vendas-para-voos-diretos-entre-brasilia-e-jericoacoara-a-partir-de-julho-de-2027/",
+     "publicado_em": "2026-12-14",
+     "resumo": "A Latam iniciou a venda de passagens para a nova rota direta entre Brasília e Jericoacoara, com início em 1º de julho de 2027. Os voos serão diários em julho e agosto e passarão a cinco frequências semanais a partir de setembro, operados por aeronaves da família Airbus A320 com capacidade para até 180 passageiros.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Azul firma parceria com Air France e KLM e amplia conexões entre Brasil e Europa",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/azul-firma-parceria-com-air-france-e-klm-e-amplia-conexoes-entre-brasil-e-europa/",
+     "publicado_em": "2026-12-16",
+     "resumo": "A Azul firmou acordo de interline com Air France e KLM para combinar trechos transatlânticos com voos domésticos da companhia brasileira a partir de Guarulhos, Galeão, Fortaleza e Salvador. Entre os destinos atendidos estão Belém, Curitiba, Porto Alegre, Recife, Aracati, Lençóis e Punta del Este.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília",
+     "fonte": "G1",
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
+     "publicado_em": "2026-12-17",
+     "resumo": "A Inframerica venceu o leilão para renegociar a concessão do Aeroporto de Brasília e continuará responsável pelo terminal até julho de 2037. O novo contrato prevê aproximadamente R$ 1,2 bilhão em investimentos; a empresa também assumirá outros dez aeroportos regionais em cinco estados e deverá aportar cerca de R$ 660 milhões nesses terminais.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Azul terá mais de 380 voos extras no Carnaval 2027; veja destinos",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/aviacao/empresas/2026/12/azul-tera-mais-de-380-voos-extras-no-carnaval-2027-veja-destinos_234637.html",
+     "publicado_em": "2026-12-18",
+     "resumo": "Entre os dias 5 e 14 de fevereiro de 2027, a Azul oferecerá um total de 381 voos extras, entre chegadas e partidas, para a alta demanda do Carnaval 2027, com oferta de aproximadamente 57 mil assentos. A programação contemplará 34 destinos nacionais, com 171 voos extras para aeroportos do Nordeste e 183 para a região Sudeste.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "ABTA alerta para vácuo regulatório sobre agentes de IA em pacotes de viagem",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180556_viajes-combinados-agencias-britanicas-alertan-de-vacios-en-la-regulacion-de-los-agentes-de-ia.html",
+     "publicado_em": "2026-12-14",
+     "resumo": "A ABTA e a ABTOT pediram ao governo britânico e à autoridade de concorrência uma declaração clara sobre as obrigações dos agentes de inteligência artificial no cumprimento da norma de viagens combinadas (PTR). As entidades temem que agentes de IA não cumpram as obrigações da norma e prestem ao consumidor informação incompleta ou inexata sobre seus direitos.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    },
+    {
+     "titulo": "TripMap anuncia aporte de R$ 1 milhão e amplia soluções tecnológicas para agências",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/tripmap-anuncia-aporte-de-r-1-milhao-e-amplia-solucoes-tecnologicas-para-agencias_234486.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "A TripMap anunciou aporte de R$ 1 milhão e informou ter 62 agências ativas e 784 viajantes cadastrados. A nova versão do aplicativo redesenhou a interface, aprimorou mapas e notificações e passou a reunir comunicação individual e em grupo, documentos e contato com a agência em um único ambiente.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Megatendências de viagens para 2027: preços acessíveis, IA e o que vem a seguir",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/18/the-2027-travel-megatrends-ai-affordability-and-whats-next/",
+     "publicado_em": "2026-12-18",
+     "resumo": "Os editores apontam os preços acessíveis como a megatendência de 2027: os preços de passagens e hotéis cruzaram limites aos quais os viajantes reagem, e os gastos de férias não estão batendo recordes, embora também não estejam despencando. A bolha do luxo identificada no ano passado continua forte, enquanto a IA já está incorporada a todos os sistemas e backends; os editores esperam uma reação e uma mudança do marketing para o toque humano.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "UFPA sediará pela primeira vez o Fórum Nacional de Museus Universitários",
+     "fonte": "Folha1 Pará",
+     "url": "https://folha1pa.com.br/2026/12/18/ufpa-sediara-pela-primeira-vez-o-forum-nacional-de-museus-universitarios/",
+     "publicado_em": "2026-12-18",
+     "resumo": "A Universidade Federal do Pará (UFPA), em Belém, vai sediar pela primeira vez na Amazônia a 9ª edição do Fórum Permanente de Museus Universitários (FPMU), de 7 a 14 de junho de 2027. O tema será “Museus e Coleções Universitárias: Patrimônio, Ciência e Cooperação na Amazônia”. As inscrições e a submissão de trabalhos começam em 18 de dezembro, e o prazo para enviar propostas termina em 25 de fevereiro de 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Embratur lança edital de feiras internacionais de 2027 com nova estratégia de promoção brasileira",
+     "fonte": "Paraíba Total",
+     "url": "https://paraibatotal.com.br/2026/12/17/embratur-lanca-primeiro-edital-de-feiras-internacionais-de-2027-com-nova-estrategia-para-qualificar-a-presenca-dos-destinos-brasileiros-nos-eventos",
+     "publicado_em": "2026-12-17",
+     "resumo": "A Embratur publicou o primeiro edital de participação em feiras internacionais de turismo de 2027, com inscrições até 30 de dezembro. O edital contempla ANATO, em Bogotá, BTL, em Lisboa, e ITB Berlin; para 2027, a Agência prevê participação em 18 feiras e admite destinar até 10% das vagas de cada feira a micro e pequenas empresas sem cobrança de coinvestimento.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "STF forma maioria para manter cobrança do IBS e CBS a partir de 1º de janeiro de 2027",
+     "fonte": "Contábeis",
+     "url": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027",
+     "publicado_em": "2026-12-18",
+     "resumo": "O Supremo Tribunal Federal (STF) formou maioria para manter intacto o cronograma da reforma tributária do consumo, assegurando o início da cobrança integral da Contribuição sobre Bens e Serviços (CBS), em substituição ao PIS e à Cofins, e a etapa prevista para o Imposto sobre Bens e Serviços (IBS) a partir de 1º de janeiro de 2027. Em sessão extraordinária do plenário virtual, o placar alcançou 6 votos a 0 na quinta-feira (17), confirmando a decisão monocrática proferida na quarta-feira (16) pelo ministro relator Dias Toffoli.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "ACA discute estratégias para impulsionar o turismo no Amazonas",
+     "fonte": "Folha1 Amazonas",
+     "url": "https://folha1am.com.br/2026/12/16/aca-discute-estrategias-para-impulsionar-o-turismo-no-amazonas/",
+     "publicado_em": "2026-12-16",
+     "resumo": "A Associação Comercial do Amazonas participou da 145ª Reunião da Câmara Setorial do Turismo da SEDECTI, em Manaus. Foram discutidos a Rua Gastronômica, melhorias no Parque Encontro das Águas, a requalificação do Teatro Amazonas e de seu entorno, o projeto Viva Paricatuba e estratégias para ampliar a conectividade aérea.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Pesquisa Mapie aponta busca por encontros presenciais e cautela ao delegar reservas à IA",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/brasileiros-querem-menos-telas-mais-encontros-e-viagens-sem-multidao-veja-tendencias-para-2027_234499.html",
+     "publicado_em": "2026-12-14",
+     "resumo": "O estudo Tendências de Comportamento e Consumo 2027, da Mapie, ouviu 705 brasileiros em pesquisa online realizada em outubro. 76% se dizem otimistas, 54,2% buscam mais encontros presenciais e menos tempo de tela; no Turismo, 87,9% já usaram ou usariam IA para planejar uma viagem, mas só 17,4% permitiriam que a ferramenta concluísse reserva e pagamento sem intervenção humana.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "CNC projeta faturamento recorde do Turismo de R$ 237 bilhões na alta temporada",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/cnc-projeta-faturamento-recorde-do-turismo-de-r-237-bilhoes-na-alta-temporada_234540.html",
+     "publicado_em": "2026-12-15",
+     "resumo": "A CNC projeta faturamento de R$ 237,13 bilhões para o Turismo brasileiro na alta temporada 2026/2027, entre novembro de 2026 e fevereiro de 2027, alta de 1,7% sobre a temporada anterior. A estimativa inclui 81 mil postos formais, R$ 33,3 bilhões no transporte aéreo, R$ 23,8 bilhões em hospedagem e R$ 7,6 bilhões em agências de viagens.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Viagens corporativas: chegadas devem crescer 11% em 2027, projeta WTTC",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/viagens-corporativas/pesquisas-e-estatisticas/2026/12/viagens-corporativas-chegadas-internacionais-devem-crescer-11-em-2027-projeta-wttc_234640.html",
+     "publicado_em": "2026-12-18",
+     "resumo": "As chegadas internacionais de viajantes a negócios devem crescer 11,2% em 2027, alcançando 206,6 milhões de chegadas com pernoite em todo o mundo. O aumento representa quase 21 milhões de viagens adicionais em apenas um ano. O estudo prevê ainda que os gastos internacionais de visitantes a negócios aumentem 11,9%, chegando a US$ 274,1 bilhões em 2027, ante US$ 244,9 bilhões em 2026.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 160
+}

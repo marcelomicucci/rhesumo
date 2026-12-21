@@ -12,11 +12,11 @@
 
 ---
 
-### Hoje no Rhesumo · 19/12/2026
+### Hoje no Rhesumo · 21/12/2026
 
-> **conectividade aérea, IA e demanda turística avançam, enquanto regulação, clima e custos exigem preparação para 2027**
+> **Fim de ano combina pressão operacional, demanda turística e decisões regulatórias**
 >
-> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/semana-2026-12-19)
+> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-21)
 
 ---
 
@@ -40,8 +40,8 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **49 edições**, **752 notícias**
-e **241 alertas de viagem**, de **184 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **50 edições**, **773 notícias**
+e **247 alertas de viagem**, de **196 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 
 ## Dados abertos
@@ -56,13 +56,13 @@ Tudo está disponível em formatos simples, para ler ou reutilizar:
 
 ## Últimas edições
 
+- [21/12/2026](edicoes/2026/12/2026-12-21.md) — Fim de ano combina pressão operacional, demanda turística e decisões regulatórias
 - [19/12/2026 · Rhesumo da Semana](edicoes/2026/12/semana-2026-12-19.md) — conectividade aérea, IA e demanda turística avançam, enquanto regulação, clima e custos exigem preparação para 2027
 - [18/12/2026](edicoes/2026/12/2026-12-18.md) — Alertas climáticos e operacionais pressionam viagens enquanto aviação, infraestrutura e reforma tributária redesenham 2027
 - [17/12/2026](edicoes/2026/12/2026-12-17.md) — Conectividade e demanda turística avançam, enquanto alertas operacionais e ajustes regulatórios exigem preparação
 - [16/12/2026](edicoes/2026/12/2026-12-16.md) — Falhas digitais e pressão operacional dividem o dia entre riscos imediatos e novas oportunidades para viagens
 - [15/12/2026](edicoes/2026/12/2026-12-15.md) — Aviação, IA e destinos regionais moldam as decisões de 2027 sob pressão de clima e custos
 - [14/12/2026](edicoes/2026/12/2026-12-14.md) — Novas regras e alertas de viagem dividem o noticiário com projeções de expansão para 2027
-- [12/12/2026 · Rhesumo da Semana](edicoes/2026/12/semana-2026-12-12.md) — aviação sob pressão de custos e regulação, enquanto IA, conectividade e Amazônia abrem frentes de crescimento
 
 [Ver todas as edições →](edicoes/README.md)
 

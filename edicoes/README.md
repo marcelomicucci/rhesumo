@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [22/12/2026](2026/12/2026-12-22.md) — Fim de ano reúne novas conexões e demanda, mas clima, greves e regulação pressionam a operação
 - [21/12/2026](2026/12/2026-12-21.md) — Fim de ano combina pressão operacional, demanda turística e decisões regulatórias
 - [19/12/2026 · Rhesumo da Semana](2026/12/semana-2026-12-19.md) — conectividade aérea, IA e demanda turística avançam, enquanto regulação, clima e custos exigem preparação para 2027
 - [18/12/2026](2026/12/2026-12-18.md) — Alertas climáticos e operacionais pressionam viagens enquanto aviação, infraestrutura e reforma tributária redesenham 2027

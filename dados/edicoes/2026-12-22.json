@@ -1,0 +1,218 @@
+{
+ "id": "2026-12-22",
+ "data": "2026-12-22",
+ "semanal": false,
+ "numero": 51,
+ "manchete": "Fim de ano reúne novas conexões e demanda, mas clima, greves e regulação pressionam a operação",
+ "resumo_executivo": [
+  "Greves e tempestades já afetaram voos na Argentina e nos Estados Unidos, enquanto alertas meteorológicos permanecem ativos no Sul do Brasil e há onda de calor prevista para o período de festas.",
+  "A Latam anunciou novas rotas diretas de Brasília, Curitiba e Fortaleza para a Argentina em 2027, ampliando a oferta entre Brasil e o país vizinho.",
+  "A inteligência artificial avança na decisão e na distribuição de viagens, mas a votação do marco regulatório brasileiro ficou para fevereiro e incidentes ligados a fornecedores elevam a atenção à segurança de dados.",
+  "Hotelaria, turismo e viagens corporativas encerram o ano com demanda e receita positivas, embora os indicadores apontem pressão sobre ocupação, emprego e custos de operação."
+ ],
+ "alertas": [
+  {
+   "titulo": "Greve na Argentina provoca atrasos e cancelamento de voos em Aeroparque",
+   "fonte": "Poder360",
+   "url": "https://www.poder360.com.br/poder-internacional/greve-na-argentina-provoca-atrasos-e-cancelamento-de-voos/",
+   "publicado_em": "2026-12-21",
+   "categoria": "greve",
+   "local": "Aeroporto Aeroparque Jorge Newbery, em Buenos Aires",
+   "periodo": "21/12/2026; medidas da ATE nos aeroportos a partir de 22/12/2026",
+   "resumo": "A greve de sindicatos da aviação provocou atrasos e cancelamentos no Aeroparque em 21 de dezembro. Cerca de 5 operações foram afetadas no início da paralisação da CGT, que durou 4 horas, das 10h às 14h no horário local, incluindo o cancelamento de um voo da JetSMART para Mendoza. A ATE também fez greve nacional de 24 horas e comunicou medidas nos aeroportos a partir de 22 de dezembro, com possível impacto em 25% dos serviços.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Centenas de voos são cancelados enquanto tempestade interrompe viagens pré-Natal nos EUA",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us",
+   "publicado_em": "2026-12-22",
+   "categoria": "clima",
+   "local": "Seattle, noroeste do Pacífico dos Estados Unidos e Seattle-Tacoma International Airport",
+   "periodo": "21–22/12/2026; avanço previsto para as Planícies em 22/12",
+   "resumo": "Uma tempestade de neve no noroeste do Pacífico deixou Seattle paralisada e provocou centenas de cancelamentos na semana de viagens de Natal. O aeroporto de Seattle-Tacoma registrou 90 cancelamentos e 72 atrasos na segunda-feira, depois de 312 cancelamentos e 141 atrasos no domingo. Cerca de 350.000 clientes estavam sem energia na tarde de segunda-feira, e a tempestade deveria avançar para as Planícies na terça-feira, com frio ártico e avisos de ventos fortes e neve intensa.",
+   "severo": true,
+   "idioma_original": "en"
+  },
+  {
+   "titulo": "Alerta de tempestade põe 831 municípios de SC, RS, PR e MS sob perigo até o fim desta terça (22)",
+   "fonte": "Radar Meteorológico",
+   "url": "https://radarmeteorologico.com.br/blog/alerta-tempestade-831-municipios-sul-ms",
+   "publicado_em": "2026-12-22",
+   "categoria": "clima",
+   "local": "831 municípios de Santa Catarina, Rio Grande do Sul, Paraná e Mato Grosso do Sul, incluindo Porto Alegre",
+   "periodo": "Até 23h59 de 22/12/2026",
+   "resumo": "O INMET mantém aviso de tempestade de nível Perigo para 831 municípios. A previsão indica chuva entre 30 e 60 mm por hora, ou de 50 a 100 mm acumulados no dia, ventos de 60 a 100 km/h e queda de granizo, com risco de corte de energia, estragos em plantações, queda de árvores e alagamentos.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Onda de calor com até 7°C acima da média deve atingir o Brasil no Natal e no Ano-Novo",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-com-ate-7c-acima-da-media-vai-varrer-o-natal-virar-o-ano-no-brasil-veja-mapa-das-regioes/",
+   "publicado_em": "2026-12-21",
+   "categoria": "clima",
+   "local": "São Paulo, Rio de Janeiro, Minas Gerais, Espírito Santo, Mato Grosso, Mato Grosso do Sul, Goiás, Distrito Federal, Paraná, Santa Catarina, interior da Bahia, extremo sul do Maranhão, sul do Piauí, Rondônia e Tocantins",
+   "periodo": "23/12/2026 a 01/01/2027",
+   "resumo": "O Climatempo prevê temperaturas próximas de 40°C em diversas regiões do Brasil a partir de 23 de dezembro, até 7°C acima da média, com permanência prevista até 1º de janeiro de 2027. No Rio de Janeiro, as máximas podem chegar a 38°C na quarta-feira, 39°C na véspera e no dia de Natal e 40°C no sábado.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Latam terá voos diretos de Brasília, Curitiba e Fortaleza para a Argentina em 2027",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/aviacao/novas-rotas/2026/12/latam-tera-voos-diretos-de-brasilia-curitiba-e-fortaleza-para-a-argentina-em-2027_234667.html",
+     "publicado_em": "2026-12-21",
+     "resumo": "A Latam anunciou três novas rotas internacionais diretas para a Argentina em 2027. Curitiba terá três voos semanais para o Aeroparque a partir de 29 de março; Brasília voará para o Aeroparque a partir de 18 de abril, com quatro frequências semanais; e Fortaleza terá operação sazonal para Ezeiza, com um voo semanal entre 5 de junho e 31 de outubro. A companhia oferecerá mais de 1,5 milhão de assentos por ano entre Brasil e Argentina e ampliará sua oferta no mercado argentino em 7%.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Rio e Buenos Aires lideram buscas para Natal e Réveillon na Decolar",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/agencias-de-viagens/mercado/2026/12/rio-e-buenos-aires-lideram-buscas-para-natal-e-reveillon-na-decolar_234668.html",
+     "publicado_em": "2026-12-21",
+     "resumo": "Rio de Janeiro e Buenos Aires lideram as buscas dos brasileiros por viagens nacionais e internacionais para o Natal e o Réveillon, segundo levantamento da Decolar. Parnaíba, no Piauí, teve alta de 94% nas buscas para o Natal, Brasília avançou 122% para o Réveillon e Praia, capital de Cabo Verde, registrou crescimento de 607% na procura para o Ano Novo.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Hotelaria brasileira encerra o ano com indicadores positivos, porém menor crescimento",
+     "fonte": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/turismo/2026/12/7558159-hotelaria-brasileira-encerra-a-ano-com-indicadores-positivos-porem-menor-crescimento.html",
+     "publicado_em": "2026-12-22",
+     "resumo": "A hotelaria brasileira encerra 2026 com ocupação média de 64,1% até novembro, estável ante 2025, diária média de R$ 444, contra R$ 422 em 2025 e R$ 381 em 2024, e RevPAR médio de R$ 287, alta de 1,8% ante 2025. O Rio de Janeiro teve alta de 39% no RevPAR, enquanto Belém e Brasília enfrentaram retrações. O pipeline reúne 178 hotéis, cerca de 26 mil unidades habitacionais e aproximadamente R$ 13,6 bilhões em investimentos.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Deputados adiam regulamentação da inteligência artificial para fevereiro",
+     "fonte": "Rádio Câmara",
+     "url": "https://www.camara.leg.br/radio/programas/a-voz-do-brasil/1332068-deputados-adiam-regulamentacao-da-inteligencia-artificial-para-fevereiro",
+     "publicado_em": "2026-12-21",
+     "resumo": "A votação do PL 2338/23, que cria um marco legal para o desenvolvimento e o uso da inteligência artificial no Brasil, ficou para fevereiro após pedidos de deputados e ameaça de obstrução. A proposta define regras para empresas e órgãos públicos, cria mecanismos de fiscalização e estabelece direitos para cidadãos afetados por conteúdos automatizados. O texto prevê direitos autorais para conteúdos usados no treinamento e multas de até R$ 50 milhões por infração.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Violações de dados de fornecedores se acumulam no setor de viagens",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/21/vendor-data-breaches-are-piling-up-across-travel/",
+     "publicado_em": "2026-12-21",
+     "resumo": "A Booking.com confirmou que passaportes e documentos de identidade mantidos por um fornecedor terceirizado de verificação podem ter sido expostos, no segundo vazamento da empresa em 2026. O texto também cita incidentes que afetaram cerca de 500.000 clientes da Ryanair e 75.000 da Jet2, além de dados de aproximadamente 53.000 reservas da Cathay Pacific e 92.000 clientes do JAL Group. A Visa registrou alta de 62% nos incidentes ligados a fornecedores terceirizados no primeiro semestre de 2026, com fornecedores de hotelaria como categoria mais atingida.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    },
+    {
+     "titulo": "Airbnb busca acordos com plataformas de venda de ingressos",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
+     "publicado_em": "2026-12-21",
+     "resumo": "Duas vagas publicadas em dezembro detalham os planos da Airbnb para construir um negócio de ingressos para shows, esportes e festivais. A vaga de 15 de dezembro prevê acordos com vendedores primários e marketplaces de revenda, discutindo quais ingressos seriam vendidos, divisão de receita, compartilhamento de dados e eventual exclusividade. A estratégia busca aproveitar que a reserva de hospedagem informa cidade e datas, enquanto shows e jogos costumam ser comprados meses antes da acomodação.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Clube Turismo transforma sua convenção 2027 em uma feira na Paraíba aberta a todo o trade",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/agencias-de-viagens/mercado/2026/12/clube-turismo-amplia-sua-convencao-2027-em-uma-feira-na-paraiba-aberta-a-todo-o-trade_234659.html",
+     "publicado_em": "2026-12-21",
+     "resumo": "A Clube Turismo prepara a Clube Turismo Expo, feira de negócios aberta a profissionais e empresas de todo o mercado turístico, entre 15 e 17 de agosto de 2027, no Garden Hotel e Resort, em Campina Grande (PB). O encontro deverá reunir cerca de 400 profissionais e 50 empresas expositoras, com palestras e capacitação, e também aceitará participantes que não fazem parte da rede de franquias.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Toffoli homologa acordo e adia início da reforma tributária para março",
+     "fonte": "Poder360",
+     "url": "https://www.poder360.com.br/poder-economia/toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-marco/",
+     "publicado_em": "2026-12-21",
+     "resumo": "Dias Toffoli homologou acordo que adia para 1º de março de 2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. De 1º de janeiro a 28 de fevereiro de 2027, ficam suspensos os efeitos das normas que alterariam o sistema tributário e permanece o modelo vigente em 31 de dezembro de 2026, incluindo PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS. A decisão depende de ratificação pelos demais ministros do STF.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Entenda como fica pagamento de VR, VA e vale-transporte com o fim da escala 6x1",
+     "fonte": "Cidade Verde",
+     "url": "https://cidadeverde.com/noticias/468357/entenda-como-fica-pagamento-de-vr-va-e-vale-transporte-com-o-fim-da-escala-6x1",
+     "publicado_em": "2026-12-21",
+     "resumo": "Com a adoção da escala 5x2, os profissionais terão menos dias úteis nas empresas e poderá haver redução no vale-alimentação, vale-refeição e vale-transporte. Especialistas ouvidos pela Folha afirmam que o vale-transporte pode ser cortado com menos dias úteis, enquanto os vales-refeição e alimentação não estão previstos em lei, fazem parte do PAT e são geralmente negociados por convenções e acordos coletivos. O ministro Luiz Marinho reconheceu a possibilidade de redução nesses benefícios.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Governo do Pará entrega mais de 20 obras em 2026, em todas as regiões do Estado",
+     "fonte": "Agência Pará",
+     "url": "https://agenciapara.com.br/noticia/81255/governo-do-para-entrega-mais-de-20-obras-em-2026-em-todas-as-regioes-do-estado",
+     "publicado_em": "2026-12-22",
+     "resumo": "O Governo do Pará encerra 2026 com mais de 20 obras concluídas e entregues em saúde, saneamento, mobilidade, urbanismo, esporte, lazer e convivência. Desde 2019, são cerca de 500 obras entregues, e ao menos 180 estão em execução, com cronograma de entregas para 2027. Entre os investimentos estão o Centro de Convenções de Castanhal, a nova Orla de Icoaraci, em Belém, e o novo Colosso do Tapajós, em Santarém.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Café & Foodservice",
+   "noticias": [
+    {
+     "titulo": "Café arábica recua em Nova York após altas da última semana; robusta sobe em Londres",
+     "fonte": "Notícias Agrícolas",
+     "url": "https://noticiasagricolas.com.br/noticias/cafe/433368-cafe-arabica-recua-em-ny-apos-fortes-altas-da-ultima-semana-enquanto-robusta-sobe-em-londres-nesta-2-feira.html",
+     "publicado_em": "2026-12-21",
+     "resumo": "O café arábica recuava em Nova York na manhã de 21 de dezembro, com o contrato março/27 negociado a 284,15 cents de dólar por libra-peso por volta das 8h. Em Londres, o robusta janeiro/27 subia US$ 11, para US$ 2.764 por tonelada. O USDA estimou produção mundial de 2026/27 em recorde de 191,6 milhões de sacas, alta de 6% ante o ciclo anterior, e produção brasileira de 72,5 milhões de sacas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "55% dos viajantes descartam hotéis não recomendados pela IA, aponta estudo",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/hotelaria/mercado/2026/12/55-dos-viajantes-descartam-hoteis-nao-recomendados-pela-ia-aponta-estudo_234656.html",
+     "publicado_em": "2026-12-21",
+     "resumo": "O Travel Trends 2027, da Letsbook, aponta que 55% dos viajantes já descartam um hotel antes do clique se ele não for recomendado por IA. As sessões originadas via IA cresceram 943% e a receita avançou 841% na base da Letsbook; 79% dos viajantes planejam estadas de uma noite. A antecedência média é de 52 dias em resorts e 16 dias na hotelaria corporativa, ante média global de 63 dias.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "IDET PANROTAS: empresas de turismo vendem mais em novembro, mas emprego não acompanha",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/idet-panrotas-empresas-de-turismo-vendem-mais-em-novembro-mas-emprego-nao-acompanha_234660.html",
+     "publicado_em": "2026-12-21",
+     "resumo": "Entre as 33 empresas participantes do IDET PANROTAS em novembro, 81,82% venderam mais que em novembro de 2025, com crescimento médio de 22,54%, e 63,64% ampliaram a rentabilidade na comparação anual. O quadro de pessoal não acompanhou: 45,45% tinham mais funcionários que um ano antes, 24,24% tinham menos e a contratação líquida recuou pelo segundo mês consecutivo. Participaram 11 consolidadoras, 11 operadoras e 11 TMCs, além de dados de hotelaria da Omnibees.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 26
+}

@@ -1,0 +1,222 @@
+{
+ "id": "2026-12-24",
+ "data": "2026-12-24",
+ "semanal": false,
+ "numero": 53,
+ "manchete": "Calor extremo e pressão ambiental convivem com expansão do turismo, eventos e conectividade",
+ "resumo_executivo": [
+  "Calor extremo no Rio, enchentes em Mato Grosso do Sul e risco de alagamentos em Manaus elevam a atenção operacional para as viagens de fim de ano.",
+  "Novas combinações de voos via Fortaleza e o recorde de visitantes na República Dominicana reforçam a demanda internacional e a conectividade regional.",
+  "A inteligência artificial avança da automação para funções estratégicas no turismo, mas a capacitação prática continua sendo uma barreira para as empresas.",
+  "A captação de eventos internacionais mantém o MICE como vetor de atividade para destinos, hotéis, restaurantes, transporte e serviços.",
+  "Queimadas no Pará ampliam a pressão ambiental na Amazônia, enquanto inflação e preços de insumos exigem atenção de operações de alimentação e serviços."
+ ],
+ "alertas": [
+  {
+   "titulo": "Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez",
+   "publicado_em": "2026-12-23",
+   "categoria": "clima",
+   "local": "Rio de Janeiro (RJ)",
+   "periodo": "23/12/2026; durante o episódio de Calor 5",
+   "resumo": "A cidade chegou ao estágio de Calor 5 pela primeira vez desde a criação da escala, em 2024, com máxima de 41°C às 12h no Aeroporto de Jacarepaguá. O nível é o mais crítico e alerta para a possibilidade de a temperatura superar 44°C por ao menos duas horas por dia; a Defesa Civil enviou alerta sonoro e o município passou a divulgar boletins a cada seis horas.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Enchentes atingem 8 em cada 10 cidades de MS, deixam dois mortos e quase mil pessoas fora de casa",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/24/enchentes-atingem-82percent-das-cidades-de-ms-deixam-quase-mil-pessoas-fora-de-casa-e-deixam-dois-mortos.ghtml",
+   "publicado_em": "2026-12-24",
+   "categoria": "clima",
+   "local": "Mato Grosso do Sul",
+   "periodo": "A partir de 23/12/2026; sem prazo de normalização informado",
+   "resumo": "Sessenta e cinco dos 79 municípios de Mato Grosso do Sul foram atingidos por enchentes, com duas pessoas mortas e 976 desalojadas. O estado registrou 44 bloqueios em rodovias, e os temporais comprometeram pontes e o atendimento de serviços essenciais.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Em menos de 30 minutos, Defesa Civil emite dois alertas de risco de alagamentos em Manaus",
+   "fonte": "G1 Amazonas",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/23/em-menos-de-30-minutos-defesa-civil-emite-dois-alertas-para-risco-de-alagamentos-em-manaus.ghtml",
+   "publicado_em": "2026-12-23",
+   "categoria": "clima",
+   "local": "Manaus (AM)",
+   "periodo": "23/12/2026, até 14h",
+   "resumo": "A Defesa Civil de Manaus emitiu dois alertas de risco de alagamento e enxurrada às 9h11 e às 9h37, com intervalo de 25 minutos. As mensagens alertaram para a possibilidade de alagamentos pela superação da capacidade de drenagem urbana; o Climatempo previa chuva forte durante o dia.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Ministério da Saúde envia alerta sobre queimadas pelo WhatsApp no PA",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/ministerio-da-saude-envia-alerta-sobre-queimadas-pelo-whatsapp-no-pa/",
+   "publicado_em": "2026-12-23",
+   "categoria": "saude",
+   "local": "Baixo Amazonas, Tapajós e Xingu (PA)",
+   "periodo": "23/12/2026; sem prazo de encerramento informado",
+   "resumo": "O Ministério da Saúde enviou mensagens pelo WhatsApp com orientações de proteção à saúde para cerca de 500 mil pessoas em áreas afetadas por queimadas na Região Norte. No Pará, a ação contempla municípios do Baixo Amazonas, Tapajós e Xingu; as recomendações incluem manter portas e janelas fechadas, evitar atividades físicas intensas ao ar livre, beber água e usar máscaras PFF2 ou N95 quando necessário sair.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Rio Negro volta a subir em Manaus, mas nível segue abaixo do esperado",
+   "fonte": "A Crítica",
+   "url": "https://www.acritica.com/geral/rio-negro-volta-a-subir-em-manaus-mas-nivel-segue-abaixo-do-esperado/",
+   "publicado_em": "2026-12-23",
+   "categoria": "clima",
+   "local": "Manaus e bacias monitoradas do Amazonas",
+   "periodo": "23/12/2026; durante a transição para o período de cheia",
+   "resumo": "O Rio Negro voltou a subir em Manaus após meses de estiagem, atingindo 17,98 metros e iniciando a transição para o período de cheia. O nível do rio e o volume acumulado de chuvas continuam abaixo do esperado para esta época; a vazante extrema havia isolado lagos e dificultado a circulação de pequenas embarcações.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Acordo aéreo deve ampliar potencial turístico e econômico de Fortaleza com a Europa",
+     "fonte": "O Estado CE",
+     "url": "https://oestadoce.com.br/home-carrossel/acordo-aereo-deve-ampliar-potencial-turistico-e-economico-de-fortaleza-com-a-europa/",
+     "publicado_em": "2026-12-23",
+     "resumo": "Um acordo entre Azul, Air France e KLM prevê que as companhias estrangeiras comercializem trechos com conexões em itinerários da Azul a partir de quatro aeroportos brasileiros. Pelo Aeroporto de Fortaleza, as conexões podem alcançar Aracati, Recife, Belém, Confins e outros destinos; o acordo ainda não foi anunciado oficialmente. A Fortaleza Airport projeta quase 60 mil passageiros em voos internacionais em dezembro, recorde para o mês.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "República Dominicana supera pela primeira vez os 12 milhões de turistas internacionais em um ano",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180742_republica-dominicana-supera-por-primera-vez-los-12-millones-de-turistas-internacionales-en-un-ano.html",
+     "publicado_em": "2026-12-24",
+     "resumo": "A República Dominicana alcançou 12.001.039 turistas internacionais em 2026, alta de 7,9% sobre o mesmo período do ano anterior. Foi a primeira vez que o país superou 12 milhões de visitantes em um ano; o recorde anterior era de 11,6 milhões, em 2025. Estados Unidos, França, Inglaterra, Alemanha, Brasil, Argentina e Canadá estão entre os mercados destacados.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "IA, robótica e dados: as tendências que devem movimentar o Turismo em 2027",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/ia-robotica-e-dados-as-tendencias-que-devem-movimentar-o-turismo-em-2027_234722.html",
+     "publicado_em": "2026-12-23",
+     "resumo": "A inteligência artificial deve avançar da automação de tarefas para funções estratégicas em vendas, atendimento, gestão e personalização. A ClickBus projeta crescimento de 30% nas vendas na alta temporada 2026/2027 e usa agentes de IA capazes de produzir 1,5 mil campanhas de push em 48 minutos. A tecnologia também aparece na Rota Turística do Café Sul de Minas, com 47 experiências em nove municípios.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "IHG compra a Plum Guide e entra no aluguel de temporada de luxo",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180740_ihg-compra-plum-guide-y-entra-en-el-alquiler-vacacional-de-lujo.html",
+     "publicado_em": "2026-12-23",
+     "resumo": "A IHG anunciou a aquisição da Plum Guide, plataforma de aluguel de moradias turísticas premium e de luxo; o valor não foi divulgado. A plataforma tem cerca de 35.000 propriedades e usa inteligência artificial para selecionar os imóveis, aceitando habitualmente 3% dos avaliados. A IHG pretende incorporar a oferta aos seus canais durante 2027, em um mercado global de aluguel de curta duração estimado em US$ 220 bilhões.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "Embratur confirma 70 eventos internacionais no Brasil, com impacto de US$ 616 milhões",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/embratur-confirma-70-eventos-internacionais-no-brasil-com-impacto-de-us-616-milhoes_234702.html",
+     "publicado_em": "2026-12-23",
+     "resumo": "A Embratur atuou em 108 oportunidades de captação e promoção de eventos internacionais MICE, das quais 70 foram confirmadas, entre encontros realizados e previstos no Brasil até 2034. O impacto estimado é de US$ 616,1 milhões; há outros 20 processos em andamento que podem acrescentar cerca de US$ 170 milhões. O programa registra taxa de conversão de aproximadamente 65%.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "TRT-8 cria Mesa de Diálogo para discutir implementação da jornada de trabalho 5x2",
+     "fonte": "O Liberal",
+     "url": "https://www.oliberal.com/belem/trt-8-cria-mesa-de-dialogo-para-discutir-implementacao-da-jornada-de-trabalho-5x2-1.1206908",
+     "publicado_em": "2026-12-23",
+     "resumo": "O TRT-8 instituiu uma Mesa de Diálogo Social para discutir a implementação da jornada 5x2, prevista na Emenda Constitucional nº 141/2026. A Portaria PRESI nº 1.150, de 23 de dezembro de 2026, criou a iniciativa temporária para estimular negociações coletivas e prevenir conflitos trabalhistas, incluindo o compartilhamento de estudos técnicos e a busca de soluções para os impactos da nova jornada.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+     "fonte": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+     "publicado_em": "2026-12-23",
+     "resumo": "O IPCA-15 subiu 0,67% em dezembro, ante 0,22% em novembro, e fechou 2026 em 5,08%, acima do limite de tolerância de 4,5% da meta do Banco Central. Alimentos e bebidas tiveram alta de 1,34% e impacto de 0,3 ponto percentual, quase metade do índice do mês.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
+     "fonte": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
+     "publicado_em": "2026-12-23",
+     "resumo": "A Amazônia registrou 1.873 km² de degradação florestal em novembro, contra 78 km² no mesmo mês do ano passado, segundo o Imazon. No Pará foram 1.567 km², equivalentes a 84% da área degradada na Amazônia; nove dos dez municípios mais degradados ficam no estado.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Justiça Federal suspende licença para obras no Pedral do Lourenço",
+     "fonte": "O Liberal",
+     "url": "https://www.oliberal.com/brasil/justica-federal-suspende-licenca-para-obras-no-pedral-do-lourenco-1.1206900",
+     "publicado_em": "2026-12-23",
+     "resumo": "O TRF1 suspendeu a licença de instalação do trecho 2 da hidrovia Araguaia-Tocantins, interrompendo obras de dragagem e de explosão de rochas no Pedral do Lourenço, no Rio Tocantins. A decisão, de 18 de dezembro, questiona falhas no licenciamento ambiental e a ausência de consulta prévia a comunidades tradicionais; a suspensão vale até o julgamento do recurso pela 5ª Turma do TRF1.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Café & Foodservice",
+   "noticias": [
+    {
+     "titulo": "Café arábica dispara 5,4% em NY, atinge máxima de sete semanas e volta a flertar com os 300 cents/lb",
+     "fonte": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433552-cafe-arabica-dispara-5-4-em-ny-atinge-maxima-de-sete-semanas-e-volta-a-flertar-com-os-300-cents-lb.html",
+     "publicado_em": "2026-12-23",
+     "resumo": "O contrato de café arábica para março de 2027 subiu 15,05 cents de dólar por libra-peso, ou 5,37%, a 295,45 cents/lb em Nova York, maior patamar em sete semanas. O movimento foi associado ao tempo seco nas regiões produtoras do Brasil e à valorização do real. A StoneX estima superávit global de 5,8 milhões de sacas em 2027, enquanto o USDA projeta produção mundial recorde de 191,57 milhões de sacas em 2026/27.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Falta de capacitação prática dificulta uso de IA em 48% das empresas, aponta Amcham",
+     "fonte": "Rádio Guaíba",
+     "url": "https://guaiba.com.br/falta-de-capacitacao-pratica-dificulta-uso-de-ia-em-48-das-empresas-aponta-amcham/",
+     "publicado_em": "2026-12-23",
+     "resumo": "Na pesquisa Panorama 2027, da Amcham Brasil com a Humanizadas, 48% dos executivos apontaram a falta de capacitação prática como barreira à adoção de IA. Em 42% das organizações a IA ainda é pouco discutida na gestão de pessoas, 36% citaram lideranças pouco preparadas e 63% colocaram a tecnologia entre as principais prioridades para 2027.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Metade dos empresários vai segurar investimentos em 2027, aponta pesquisa",
+     "fonte": "Rádio Guaíba",
+     "url": "https://guaiba.com.br/metade-dos-empresarios-vai-segurar-investimentos-em-2027-aponta-pesquisa/",
+     "publicado_em": "2026-12-23",
+     "resumo": "Levantamento do Think Tank Mercado & Opinião indica que 47,5% dos executivos pretendem conter investimentos e priorizar caixa em 2027; 36,1% só investirão em projetos com retorno rápido e comprovado. O otimismo médio subiu de 4,9 para 5,5 em escala de 0 a 10, e automação e inteligência artificial concentram 44,3% das prioridades de investimento.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 32
+}

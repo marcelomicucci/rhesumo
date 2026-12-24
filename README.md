@@ -12,11 +12,11 @@
 
 ---
 
-### Hoje no Rhesumo · 23/12/2026
+### Hoje no Rhesumo · 24/12/2026
 
-> **Fim de ano combina demanda forte, riscos operacionais e pressão por eficiência**
+> **Calor extremo e pressão ambiental convivem com expansão do turismo, eventos e conectividade**
 >
-> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-23)
+> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-24)
 
 ---
 
@@ -40,8 +40,8 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **52 edições**, **806 notícias**
-e **255 alertas de viagem**, de **203 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **53 edições**, **823 notícias**
+e **260 alertas de viagem**, de **206 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 
 ## Dados abertos
@@ -56,13 +56,13 @@ Tudo está disponível em formatos simples, para ler ou reutilizar:
 
 ## Últimas edições
 
+- [24/12/2026](edicoes/2026/12/2026-12-24.md) — Calor extremo e pressão ambiental convivem com expansão do turismo, eventos e conectividade
 - [23/12/2026](edicoes/2026/12/2026-12-23.md) — Fim de ano combina demanda forte, riscos operacionais e pressão por eficiência
 - [22/12/2026](edicoes/2026/12/2026-12-22.md) — Fim de ano reúne novas conexões e demanda, mas clima, greves e regulação pressionam a operação
 - [21/12/2026](edicoes/2026/12/2026-12-21.md) — Fim de ano combina pressão operacional, demanda turística e decisões regulatórias
 - [19/12/2026 · Rhesumo da Semana](edicoes/2026/12/semana-2026-12-19.md) — conectividade aérea, IA e demanda turística avançam, enquanto regulação, clima e custos exigem preparação para 2027
 - [18/12/2026](edicoes/2026/12/2026-12-18.md) — Alertas climáticos e operacionais pressionam viagens enquanto aviação, infraestrutura e reforma tributária redesenham 2027
 - [17/12/2026](edicoes/2026/12/2026-12-17.md) — Conectividade e demanda turística avançam, enquanto alertas operacionais e ajustes regulatórios exigem preparação
-- [16/12/2026](edicoes/2026/12/2026-12-16.md) — Falhas digitais e pressão operacional dividem o dia entre riscos imediatos e novas oportunidades para viagens
 
 [Ver todas as edições →](edicoes/README.md)
 

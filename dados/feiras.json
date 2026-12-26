@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-26",
  "feiras": [
   {
    "nome": "CES 2027",
@@ -9,6 +9,15 @@
    "fim": "2027-01-09",
    "setor": "tecnologia",
    "url": "https://www.ces.tech/"
+  },
+  {
+   "nome": "NRF 2027: Retail's Big Show",
+   "cidade": "Nova York",
+   "pais": "Estados Unidos",
+   "inicio": "2027-01-10",
+   "fim": "2027-01-12",
+   "setor": "varejo",
+   "url": "https://nrfbigshow.nrf.com/"
   },
   {
    "nome": "Heimtextil 2027",
@@ -29,6 +38,15 @@
    "url": "https://www.ifema.es/en/fitur"
   },
   {
+   "nome": "Sirha Lyon 2027",
+   "cidade": "Lyon",
+   "pais": "França",
+   "inicio": "2027-01-21",
+   "fim": "2027-01-25",
+   "setor": "alimentos",
+   "url": "https://www.sirha-lyon.com/"
+  },
+  {
    "nome": "Sigep World 2027",
    "cidade": "Rimini",
    "pais": "Itália",
@@ -38,13 +56,13 @@
    "url": "https://www.sigep.it/en/"
   },
   {
-   "nome": "WHX Dubai 2027 (ex-Arab Health)",
-   "cidade": "Dubai",
-   "pais": "Emirados Árabes Unidos",
-   "inicio": "2027-01-25",
-   "fim": "2027-01-28",
-   "setor": "saude",
-   "url": "https://www.worldhealthexpo.com/events/healthcare/dubai/"
+   "nome": "Ambiente 2027",
+   "cidade": "Frankfurt",
+   "pais": "Alemanha",
+   "inicio": "2027-01-29",
+   "fim": "2027-02-02",
+   "setor": "varejo",
+   "url": "https://ambiente.messefrankfurt.com/frankfurt/en.html"
   },
   {
    "nome": "ISM 2027",
@@ -54,15 +72,6 @@
    "fim": "2027-02-03",
    "setor": "alimentos",
    "url": "https://www.ism-cologne.com/"
-  },
-  {
-   "nome": "NY NOW Winter 2027",
-   "cidade": "Nova York",
-   "pais": "Estados Unidos",
-   "inicio": "2027-01-31",
-   "fim": "2027-02-02",
-   "setor": "varejo",
-   "url": "https://nynow.com/"
   },
   {
    "nome": "Madrid Fusión 2027",
@@ -130,16 +139,6 @@
    "url": "https://www.exporevestir.com.br/"
   },
   {
-   "nome": "INTER'ISP Goiânia 2027",
-   "cidade": "Goiânia",
-   "uf": "GO",
-   "pais": "Brasil",
-   "inicio": "2027-02-24",
-   "fim": "2027-02-24",
-   "setor": "tecnologia",
-   "url": "https://www.interisp.com.br/"
-  },
-  {
    "nome": "Amazonas Óleo, Gás e Energia 2027",
    "cidade": "Manaus",
    "uf": "AM",
@@ -148,26 +147,6 @@
    "fim": "2027-03-11",
    "setor": "industria",
    "url": "https://amazonasoleogasenergia.com.br/"
-  },
-  {
-   "nome": "INTER'ISP Teresina 2027",
-   "cidade": "Teresina",
-   "uf": "PI",
-   "pais": "Brasil",
-   "inicio": "2027-03-11",
-   "fim": "2027-03-11",
-   "setor": "tecnologia",
-   "url": "https://www.interisp.com.br/"
-  },
-  {
-   "nome": "Tecnoshow Comigo 2027",
-   "cidade": "Rio Verde",
-   "uf": "GO",
-   "pais": "Brasil",
-   "inicio": "2027-04-05",
-   "fim": "2027-04-09",
-   "setor": "agro",
-   "url": "https://www.tecnoshowcomigo.com.br/"
   },
   {
    "nome": "Big Show Amazônia 2027",
@@ -188,16 +167,6 @@
    "fim": "2027-04-09",
    "setor": "construcao",
    "url": "https://www.feicon.com.br/"
-  },
-  {
-   "nome": "INTER'ISP Fortaleza 2027",
-   "cidade": "Fortaleza",
-   "uf": "CE",
-   "pais": "Brasil",
-   "inicio": "2027-04-07",
-   "fim": "2027-04-07",
-   "setor": "tecnologia",
-   "url": "https://www.interisp.com.br/"
   },
   {
    "nome": "Intermodal South America 2027",
@@ -268,16 +237,6 @@
    "fim": "2027-05-21",
    "setor": "outro",
    "url": "https://transpoamazonia.com.br/"
-  },
-  {
-   "nome": "INTER'ISP Belém 2027",
-   "cidade": "Belém",
-   "uf": "PA",
-   "pais": "Brasil",
-   "inicio": "2027-05-20",
-   "fim": "2027-05-20",
-   "setor": "tecnologia",
-   "url": "https://www.interisp.com.br/"
   },
   {
    "nome": "BFSHOW 2027 (8ª edição)",

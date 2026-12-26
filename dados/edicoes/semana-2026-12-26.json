@@ -1,0 +1,265 @@
+{
+ "id": "semana-2026-12-26",
+ "data": "2026-12-26",
+ "semanal": true,
+ "numero": 54,
+ "manchete": "demanda turística, conectividade e eventos avançam, enquanto clima, regulação e custos exigem preparação para 2027",
+ "resumo_executivo": [
+  "A demanda internacional ganhou tração: novas rotas para a Argentina, avanço de 82,6% na entrada de turistas chineses e maior presença de eventos MICE no Brasil ampliam oportunidades para viagens, receptivo e hospitalidade.",
+  "O mercado corporativo de viagens movimentou R$ 13,68 bilhões até novembro, enquanto a agenda de eventos internacionais confirmada pela Embratur tem impacto estimado de US$ 616,1 milhões.",
+  "IA entrou simultaneamente em regulação, adoção de produto e aplicações regionais; a votação do marco legal ficou para fevereiro e o Piauí anunciou o Soberano 2, modelo multimodal.",
+  "A escala 5x2 e os desafios trabalhistas, tributários e logísticos do café exigem revisão de custos, equipes, sistemas e contratos para 2027.",
+  "Alertas de greves aéreas, enchentes, calor extremo, incêndio com fumaça e condições de rodovias permanecem relevantes para a operação de viagens na virada do ano."
+ ],
+ "alertas": [
+  {
+   "titulo": "Greve indefinida de controladores da Saerco afeta a operação aérea na Espanha durante o Natal",
+   "fonte": "Merca2",
+   "url": "https://www.merca2.es/2026/12/20/huelga-controladores-saerco-navidad-2583447/",
+   "publicado_em": "2026-12-20",
+   "categoria": "greve",
+   "local": "Oito aeródromos com torres privatizadas na Espanha, incluindo Fuerteventura, Lanzarote e La Palma; conexões com as Ilhas Canárias",
+   "periodo": "18/12/2026 a 10/01/2027; greve por tempo indefinido",
+   "resumo": "Controladores das torres geridas pela Saerco mantêm greve indefinida convocada por USCA e CCOO. Os serviços mínimos variam de 71% a 86% em oito aeródromos; a Aena coordena 133.648 voos na Espanha e 32.423 nas Canárias no período, e o governo estima que a paralisação possa condicionar os deslocamentos de mais de 3,4 milhões de passageiros.",
+   "severo": false,
+   "idioma_original": "es"
+  },
+  {
+   "titulo": "Filtros de segurança do Aeroporto de Barcelona-El Prat podem retomar greve durante o Natal",
+   "fonte": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/local/baix-llobregat/20261220/11713361/filtros-seguridad-aeropuerto-prat-preparan-volver-huelga-navidad.html",
+   "publicado_em": "2026-12-20",
+   "categoria": "greve",
+   "local": "Filtros de segurança do Aeroporto de Barcelona-El Prat",
+   "periodo": "A partir de 21/12/2026 até 07/01/2027, caso não haja acordo",
+   "resumo": "Sem acordo nas negociações, os trabalhadores dos filtros de segurança do Aeroporto de El Prat podem reiniciar a greve na segunda-feira. A paralisação se estenderia até 7 de janeiro, durante uma campanha de Natal com 21.527 operações comerciais programadas no aeroporto.",
+   "severo": false,
+   "idioma_original": "es"
+  },
+  {
+   "titulo": "Pilotos da QantasLink iniciam uma semana de ações trabalhistas e voos são cancelados",
+   "fonte": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+   "publicado_em": "2026-12-20",
+   "categoria": "greve",
+   "local": "Voos da QantasLink na Austrália",
+   "periodo": "20 a 27/12/2026",
+   "resumo": "Voos da QantasLink foram cancelados quando os pilotos iniciaram uma semana de ações trabalhistas. Os pilotos da subsidiária National Jet Systems receberam autorização da Fair Work Commission para realizar diferentes restrições de trabalho entre 20 e 27 de dezembro; quase 20 voos haviam sido cancelados até a tarde de domingo.",
+   "severo": false,
+   "idioma_original": "en"
+  },
+  {
+   "titulo": "Trabalhadores do handling da Ryanair arrancam greve até final do ano",
+   "fonte": "Observador",
+   "url": "https://observador.pt/2026/12/25/trabalhadores-do-handling-da-ryanair-arrancam-greve-ate-final-do-ano/",
+   "publicado_em": "2026-12-25",
+   "categoria": "greve",
+   "local": "Operações de assistência em terra da Ryanair",
+   "periodo": "25/12/2026 a 31/01/2027; greve total em 27 e 28/12/2026",
+   "resumo": "Os trabalhadores da Ryanair que prestam serviços de assistência em terra fazem greve ao trabalho suplementar de 25 de dezembro até o final do ano e greve total no domingo e na segunda-feira. A paralisação total está prevista para 27 e 28 de dezembro.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Enchentes atingem 8 em cada 10 cidades de MS, deixam dois mortos e quase mil pessoas fora de casa",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/24/enchentes-atingem-82percent-das-cidades-de-ms-deixam-quase-mil-pessoas-fora-de-casa-e-deixam-dois-mortos.ghtml",
+   "publicado_em": "2026-12-24",
+   "categoria": "clima",
+   "local": "Mato Grosso do Sul",
+   "periodo": "A partir de 23/12/2026; sem prazo de normalização informado",
+   "resumo": "Sessenta e cinco dos 79 municípios de Mato Grosso do Sul foram atingidos por enchentes, com duas pessoas mortas e 976 desalojadas. O estado registrou 44 bloqueios em rodovias, e os temporais comprometeram pontes e o atendimento de serviços essenciais.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Fundtur-MS orienta sobre o acesso aos destinos de Mato Grosso do Sul por conta das chuvas",
+   "fonte": "Panrotas",
+   "url": "https://panrotas.com.br/mercado/destinos/2026/12/fundtur-ms-orienta-sobre-o-acesso-aos-destinos-de-mato-grosso-do-sul-por-conta-das-chuvas_234735.html",
+   "publicado_em": "2026-12-25",
+   "categoria": "clima",
+   "local": "Jardim, Bodoquena, Bonito e Corumbá (MS)",
+   "periodo": "A partir de 24/12/2026; durante as chuvas no estado",
+   "resumo": "A Fundtur-MS emitiu comunicado para orientar turistas e o trade sobre as chuvas que atingem Mato Grosso do Sul e o impacto nos destinos e atrações turísticos. Jardim, Bodoquena, Bonito e Corumbá não estão entre as áreas mais afetadas, mas podem sofrer alterações; a entidade recomenda acompanhar as condições das rodovias antes dos deslocamentos.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Incêndio de grandes proporções atinge margens da BR-308, no PA, e fumaça reduz visibilidade de motoristas",
+   "fonte": "G1 Pará",
+   "url": "https://g1.globo.com/pa/para/noticia/2026/12/26/incendio-de-grandes-proporcoes-atinge-margens-da-br-308-no-pa-e-fumaca-reduz-visibilidade-de-motoristas.ghtml",
+   "publicado_em": "2026-12-26",
+   "categoria": "clima",
+   "local": "Comunidade Upuquara, zona rural de Bragança, às margens da BR-308 (PA)",
+   "periodo": "Desde 25/12/2026; durante a ocorrência do incêndio",
+   "resumo": "Um incêndio de grandes proporções foi registrado na comunidade Upuquara, na zona rural de Bragança, às margens da BR-308. As chamas se alastravam rapidamente por causa do vento forte e da estiagem, e a fumaça reduziu a visibilidade no trecho da rodovia.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Após Natal mais quente em 83 anos, SP pode bater novo recorde de calor",
+   "fonte": "O Liberal",
+   "url": "https://www.oliberal.com/brasil/apos-natal-mais-quente-em-83-anos-sp-pode-bater-novo-recorde-de-calor-1.1207399",
+   "publicado_em": "2026-12-26",
+   "categoria": "clima",
+   "local": "São Paulo, na estação Mirante de Santana",
+   "periodo": "26/12/2026; previsão de até 37°C",
+   "resumo": "São Paulo registrou 36,6°C no dia de Natal, a maior temperatura em 83 anos para a data. Projeções do Centro de Gerenciamento de Emergências Climáticas indicam que os termômetros podem atingir 37°C neste sábado, o que faria do dia o mais quente do ano.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados",
+   "fonte": "G1 Maranhão",
+   "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/25/notificacoes-de-mpox-aumentam-35percent-em-cinco-dias-no-maranhao-estado-tem-65-casos-confirmados.ghtml",
+   "publicado_em": "2026-12-25",
+   "categoria": "saude",
+   "local": "Maranhão, com concentração de casos confirmados em São Luís",
+   "periodo": "A partir de 25/12/2026; sem prazo de encerramento informado",
+   "resumo": "As notificações de mpox subiram 35% em cinco dias no Maranhão, acumulando 293 registros. O estado tem 65 casos confirmados, e São Luís concentra 67,7% dos casos confirmados.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Latam terá voos diretos de Brasília, Curitiba e Fortaleza para a Argentina em 2027",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/aviacao/novas-rotas/2026/12/latam-tera-voos-diretos-de-brasilia-curitiba-e-fortaleza-para-a-argentina-em-2027_234667.html",
+     "publicado_em": "2026-12-21",
+     "resumo": "A Latam anunciou três novas rotas internacionais diretas para a Argentina em 2027. Curitiba terá três voos semanais para o Aeroparque a partir de 29 de março; Brasília voará para o Aeroparque a partir de 18 de abril, com quatro frequências semanais; e Fortaleza terá operação sazonal para Ezeiza, com um voo semanal entre 5 de junho e 31 de outubro. A companhia oferecerá mais de 1,5 milhão de assentos por ano entre Brasil e Argentina e ampliará sua oferta no mercado argentino em 7%.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Turistas chineses crescem 82,6% e MTur prorroga GT Brasil-China até o fim de 2027",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/mercado/economia-e-politica/2026/12/turistas-chineses-crescem-826-e-mtur-prorroga-gt-brasil-china-ate-o-fim-de-2027_234733.html",
+     "publicado_em": "2026-12-24",
+     "resumo": "O Brasil recebeu mais de 172 mil turistas chineses de janeiro a novembro de 2026, alta de 82,6% em relação ao mesmo período de 2025, quando foram cerca de 94,4 mil. Em novembro, o crescimento chegou a 97,1%, o melhor resultado da série para o mês. O MTur prorrogou até 31 de dezembro de 2027 o Grupo de Trabalho de Turismo Brasil-China.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Cinco dilemas das empresas de hotéis de luxo em 2027",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027/",
+     "publicado_em": "2026-12-26",
+     "resumo": "Grupos hoteleiros de luxo querem crescer sem comprometer a exclusividade de suas marcas ou o poder de precificação. As decisões de 2026 sobre marcas, propriedade, receita e IA configuram cinco dilemas para 2027. A Marriott tem mais de 300 hotéis de luxo em seu pipeline.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "TMCs crescem 7,19% em 2026 e faturam R$ 13,68 bilhões até novembro",
+     "fonte": "Panrotas",
+     "url": "https://panrotas.com.br/viagens-corporativas/tmcs/2026/12/tmcs-crescem-719-em-2026-e-faturam-r-1368-bilhoes-ate-novembro_234683.html",
+     "publicado_em": "2026-12-22",
+     "resumo": "As principais agências de viagens corporativas movimentaram R$ 13,68 bilhões entre janeiro e novembro de 2026, alta de 7,19% sobre 2025. A aviação respondeu por cerca de 95% do crescimento líquido; serviços aéreos somaram R$ 8,24 bilhões e hotelaria, R$ 4,01 bilhões.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Deputados adiam regulamentação da inteligência artificial para fevereiro",
+     "fonte": "Rádio Câmara",
+     "url": "https://www.camara.leg.br/radio/programas/a-voz-do-brasil/1332068-deputados-adiam-regulamentacao-da-inteligencia-artificial-para-fevereiro",
+     "publicado_em": "2026-12-21",
+     "resumo": "A votação do PL 2338/23, que cria um marco legal para o desenvolvimento e o uso da inteligência artificial no Brasil, ficou para fevereiro após pedidos de deputados e ameaça de obstrução. A proposta define regras para empresas e órgãos públicos, cria mecanismos de fiscalização e estabelece direitos para cidadãos afetados por conteúdos automatizados. O texto prevê direitos autorais para conteúdos usados no treinamento e multas de até R$ 50 milhões por infração.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos",
+   "noticias": [
+    {
+     "titulo": "Embratur confirma 70 eventos internacionais no Brasil, com impacto de US$ 616 milhões",
+     "fonte": "Panrotas",
+     "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/embratur-confirma-70-eventos-internacionais-no-brasil-com-impacto-de-us-616-milhoes_234702.html",
+     "publicado_em": "2026-12-23",
+     "resumo": "A Embratur atuou em 108 oportunidades de captação e promoção de eventos internacionais MICE, das quais 70 foram confirmadas, entre encontros realizados e previstos no Brasil até 2034. O impacto econômico estimado é de US$ 616,1 milhões; há outros 20 processos em andamento que podem acrescentar cerca de US$ 170 milhões. O programa registra taxa de conversão de aproximadamente 65%.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "IHG compra a Plum Guide e entra no aluguel de temporada de luxo",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180740_ihg-compra-plum-guide-y-entra-en-el-alquiler-vacacional-de-lujo.html",
+     "publicado_em": "2026-12-23",
+     "resumo": "A IHG anunciou a aquisição da Plum Guide, plataforma de aluguel de moradias turísticas premium e de luxo; o valor não foi divulgado. A plataforma tem cerca de 35.000 propriedades e usa inteligência artificial para selecionar os imóveis, aceitando habitualmente 3% dos avaliados. A IHG pretende incorporar a oferta aos seus canais durante 2027, em um mercado global de aluguel de curta duração estimado em US$ 220 bilhões.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    },
+    {
+     "titulo": "Carnaval 2027 exige planejamento antecipado e ações regionais das marcas",
+     "fonte": "Valor Econômico",
+     "url": "https://valor.globo.com/empresas/marketing/noticia/2026/12/26/carnaval-2027-exige-planejamento-antecipado-e-acoes-regionais-das-marcas.ghtml",
+     "publicado_em": "2026-12-26",
+     "resumo": "O planejamento das marcas para o Carnaval de 2027 começa cada vez mais cedo e vai além da compra de espaços em blocos e camarotes. Agências de live marketing e organizadores de eventos têm estruturado projetos que combinam experiências presenciais, serviços ao folião, influenciadores, produção de conteúdo e análise de dados para transformar a festa em uma plataforma de negócios. Outra frente é a regionalização das campanhas e a aproximação com a geração Z.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Nova escala 5x2 reduz jornada semanal para 42 horas e prevê nova redução em 2027",
+     "fonte": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+     "publicado_em": "2026-12-20",
+     "resumo": "A escala 5x2 entrou em vigor e substituiu o modelo de seis dias de trabalho por dois dias de descanso remunerado por semana. A jornada máxima semanal caiu de 44 para 42 horas, sem redução salarial, e a Emenda Constitucional 141/2026 prevê novo limite de 40 horas a partir de 16 de dezembro de 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Café & Foodservice",
+   "noticias": [
+    {
+     "titulo": "Café brasileiro terá de superar desafios tributários, trabalhistas e logísticos em 2027",
+     "fonte": "Canal Rural",
+     "url": "https://www.canalrural.com.br/agricultura/cafe/cafe-brasileiro-tera-de-superar-desafios-tributarios-trabalhistas-e-logisticos-em-2027",
+     "publicado_em": "2026-12-25",
+     "resumo": "O consumo mundial de café deve continuar em alta em 2027, abrindo oportunidades para o setor cafeeiro. Para aproveitar esse cenário, o Brasil terá de enfrentar custos trabalhistas, mudanças tributárias, novas exigências ambientais e limitações na infraestrutura portuária. Segundo o executivo citado, o consumo mundial cresceu 4,8% em 2026, enquanto a produção avançou principalmente pelo desempenho de Brasil e Vietnã.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Metade das scale-ups brasileiras já tem IA no centro do produto, mas só uma em cada três repensou o preço",
+     "fonte": "Itatiaia",
+     "url": "https://www.itatiaia.com.br/economia/negocios/50-das-scale-ups-brasileiras-ja-tem-ia-no-centro-do-produto-mas-so-1-em-cada-3-repensou-quanto-cobrar/",
+     "publicado_em": "2026-12-20",
+     "resumo": "O estudo da Endeavor ouviu 124 empresas. O levantamento aponta que 50% das scale-ups já têm IA no centro do produto, mas só uma em cada três repensou quanto cobrar; 111 das 124 empresas usam ferramentas de IA com licença enterprise e apenas seis têm modelo próprio.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Lazer e praia impulsionam turismo no Ceará, aponta pesquisa",
+     "fonte": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/12/25/lazer-e-praia-impulsionam-turismo-no-ceara-aponta-pesquisa.html",
+     "publicado_em": "2026-12-25",
+     "resumo": "Segundo a Pesquisa Nacional de Demanda Turística 2026, lazer é a motivação principal para 74% dos entrevistados em Fortaleza e Caucaia. Sol e praia são as atividades mais realizadas, com 87% em Fortaleza e 85% em Caucaia; Fortaleza atrai 89% de turistas de outros estados e 85% por via aérea.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 139
+}

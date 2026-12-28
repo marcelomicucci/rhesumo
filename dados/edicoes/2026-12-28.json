@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-28",
+ "data": "2026-12-28",
+ "semanal": false,
+ "numero": 55,
+ "manchete": "Demanda de viagens segue forte; clima, conflitos, custos e IA elevam a agenda operacional",
+ "resumo_executivo": [
+  "Companhias aéreas ampliam a oferta para o período de festas, enquanto a CNC estima faturamento recorde do turismo brasileiro na alta temporada 2026/27.",
+  "Greve de trabalhadores de assistência em terra da Ryanair já cancelou mais de 40 voos em Portugal; restrições temporárias no espaço aéreo de Havana e alertas meteorológicos exigem acompanhamento de itinerários.",
+  "Crédito mais lento, a cobrança do Imposto Seletivo a partir de março e a transição para novas jornadas de trabalho entram na agenda de planejamento para 2027.",
+  "Agentes de IA, cibersegurança, competências não técnicas e a volatilidade do café reforçam frentes de tecnologia, pessoas e custos para o Grupo Rhes e seus clientes."
+ ],
+ "alertas": [
+  {
+   "titulo": "Lufthansa suspende voos sobre o espaço aéreo de Havana por 24h após ataque dos EUA",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/empresas/noticia/2026/12/28/lufthansa-suspende-voos-sobre-o-espaco-aereo-de-havana-por-24h-apos-ataque-dos-eua.ghtml",
+   "publicado_em": "2026-12-28",
+   "categoria": "conflito",
+   "local": "Espaço aéreo de Havana, Cuba",
+   "periodo": "Por pelo menos 24 horas a partir de 28/12/2026",
+   "resumo": "A Lufthansa suspendeu voos sobre o espaço aéreo de Havana por pelo menos 24 horas como medida de precaução, após ataques a instalações militares na capital cubana anunciados pelos Estados Unidos. As companhias do grupo citadas na matéria não oferecem conexões diretas para Havana.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Espaço aéreo cubano é fechado a companhias aéreas americanas por 12 horas",
+   "fonte": "Simple Flying",
+   "url": "https://simpleflying.com/faa-shuts-cuban-airspace-us-airlines-f-35-strike-havana/",
+   "publicado_em": "2026-12-28",
+   "categoria": "regulacao",
+   "local": "Região de informação de voo de Havana, Cuba",
+   "periodo": "28/12/2026, das 2h às 14h",
+   "resumo": "A autoridade de aviação dos Estados Unidos proibiu companhias aéreas, operadores comerciais e aeronaves registradas nos Estados Unidos de voar no espaço aéreo cubano, em todas as altitudes, das 2h às 14h de 28 de dezembro, com possibilidade de extensão. Quatro voos estavam no ar perto de Cuba quando a medida entrou em vigor, incluindo três da United Airlines e um da JetBlue.",
+   "severo": true,
+   "idioma_original": "en"
+  },
+  {
+   "titulo": "Portugal: mais de 40 voos cancelados devido a greve da Ryanair",
+   "fonte": "Euronews",
+   "url": "https://pt.euronews.com/2026/12/27/portugal-mais-de-40-voos-cancelados-devido-a-greve-da-ryanair",
+   "publicado_em": "2026-12-27",
+   "categoria": "greve",
+   "local": "Aeroportos de Lisboa, Porto e Faro, Portugal",
+   "periodo": "27 e 28/12/2026; trabalho suplementar até 31/01/2027",
+   "resumo": "Trabalhadores dos serviços de assistência em terra da Ryanair/Groundlink iniciaram dois dias de greve em Portugal, com adesão acima de 90%. O protesto já cancelou mais de 40 voos nos aeroportos do continente, e a greve de 48 horas se soma a uma paralisação de trabalho suplementar iniciada em 25 de dezembro.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
+   "fonte": "Valor Econômico",
+   "url": "https://valor.globo.com/brasil/noticia/2026/12/27/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade.ghtml",
+   "publicado_em": "2026-12-27",
+   "categoria": "clima",
+   "local": "Goiás, Piauí, Tocantins, Amazonas e outras áreas do Brasil",
+   "periodo": "Até 29/12/2026, conforme o tipo de alerta",
+   "resumo": "O Inmet emitiu aviso de onda de calor, classificado como de grande perigo, válido até 23h59 de 29 de dezembro, com temperaturas 5 graus Celsius acima da média em áreas de vários Estados. Também foram emitidos alertas de baixa umidade, entre 30% e 20%, e de chuvas intensas para Acre, Amazonas, Rondônia e partes de Mato Grosso.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Brasileiro viaja mais e aéreas ampliam oferta",
+     "fonte": "Valor Econômico",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/28/brasileiro-viaja-mais-e-aereas-ampliam-oferta.ghtml",
+     "publicado_em": "2026-12-28",
+     "resumo": "Gol e Azul apontaram crescimento de cerca de 100 mil assentos cada para o período de festas. A Latam programou quase 25,5 mil voos domésticos no Brasil em dezembro, alta de 8% no ano, e a Decolar apontou Rio de Janeiro e Buenos Aires como os destinos mais buscados para Natal e Ano Novo.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Turismo brasileiro deve registrar faturamento recorde na alta temporada 26/27",
+     "fonte": "Mercado&Consumo",
+     "url": "https://mercadoeconsumo.com.br/27/12/2026/economia/turismo-brasileiro-deve-registrar-faturamento-recorde-na-alta-temporada-26-27/",
+     "publicado_em": "2026-12-27",
+     "resumo": "A CNC estima faturamento de R$ 237,13 bilhões para o turismo brasileiro entre novembro de 2026 e fevereiro de 2027, alta de 1,7% sobre a temporada anterior, com 81 mil postos de trabalho formal. O transporte aéreo deverá movimentar R$ 33,3 bilhões, enquanto as passagens aéreas subiram 23,8% em 12 meses até outubro.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Preços disparam e interesse internacional por Espanha aumenta na Noite de Ano Novo",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180758_precios-disparados-y-mayor-interes-internacional-por-espana-en-nochevieja.html",
+     "publicado_em": "2026-12-28",
+     "resumo": "O preço médio da hospedagem em dez dos destinos mais populares para a Noite de Ano Novo subiu 68,4%: a noite de 31 de dezembro custa em média 348,50 euros, contra 207 euros em 12 de dezembro. Las Palmas de Gran Canaria teve o maior aumento percentual, de 142%, passando de 130 para 315 euros.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    },
+    {
+     "titulo": "Portugal duplica sua oferta de branded residences, com liderança da Pestana",
+     "fonte": "Hosteltur",
+     "url": "https://www.hosteltur.com/180752_portugal-duplica-su-oferta-de-branded-residences-con-el-liderazgo-de-pestana.html",
+     "publicado_em": "2026-12-28",
+     "resumo": "O mercado português de branded residences alcança 4.023 unidades em 38 empreendimentos, com valor estimado de 4.733 milhões de euros. A Pestana lidera com 47% da oferta; 1.919 unidades estão em 19 projetos concluídos, 1.528 em construção e 576 em cinco iniciativas planejadas.",
+     "tipo": "noticia",
+     "idioma_original": "es"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Cibersegurança: IA ajuda mais quem ataca do que quem defende",
+     "fonte": "Valor Econômico",
+     "url": "https://valor.globo.com/inovacao/coluna/ciberseguranca-ia-ajuda-mais-quem-ataca-do-que-quem-defende.ghtml",
+     "publicado_em": "2026-12-28",
+     "resumo": "Incidentes e vulnerabilidades identificados pelo CTIR Gov passaram de 15.132 em 2023 para 18.092 em 2025 e chegaram a 61.378 até outubro de 2026. A CrowdStrike atendeu cinco invasões assistidas por IA em julho e 457 em novembro; o Banco Central registrou 115 incidentes no ano, 78 deles de fraude.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Agentes de IA devem influenciar estratégias em 2027",
+     "fonte": "Valor Econômico",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/28/agentes-de-ia-devem-influenciar-estrategias-em-2027.ghtml",
+     "publicado_em": "2026-12-28",
+     "resumo": "Especialistas ouvidos pelo Valor apontam a pressão sobre o orçamento das famílias e a participação crescente de agentes de inteligência artificial nas decisões de compra como fatores que influenciarão as estratégias de marketing em 2027. Anunciantes e agências terão de demonstrar diferenciais das marcas a consumidores mais criteriosos e aos sistemas que intermediam suas escolhas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Crédito vai desacelerar em 2027 em meio a juros e inadimplência elevados, dizem bancos",
+     "fonte": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/credito-vai-desacelerar-em-2027-em-meio-a-juros-e-inadimplencia-elevados-dizem-bancos.shtml",
+     "publicado_em": "2026-12-28",
+     "resumo": "Projeções de 18 instituições financeiras ouvidas pela Febraban indicam expansão de 6,9% do estoque de crédito em 2027, ante 7,1% esperados em novembro. Para 2026, a previsão é de crescimento de 8%; os atrasos acima de 90 dias em recursos livres foram projetados em 6,7% em 2026 e 6,5% em 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Imposto Seletivo: veja quando começa a cobrança e quais produtos serão taxados",
+     "fonte": "G1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+     "publicado_em": "2026-12-28",
+     "resumo": "A Lei nº 15.588/2026, sancionada em 16 de dezembro, definiu as regras do Imposto Seletivo, criado pela reforma tributária para encarecer produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente. A cobrança, inicialmente prevista para 2 de fevereiro de 2027, foi adiada para 1º de março por decisão do ministro Dias Toffoli, do STF; os itens citados incluem cigarros, bebidas alcoólicas e refrigerantes.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Datafolha: maioria vê fim da escala 6x1 como ganho para trabalhadores, mas cresce preocupação com empresas",
+     "fonte": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/datafolha-maioria-ve-fim-da-escala-6x1-como-ganho-para-trabalhadores-mas-cresce-preocupacao-com-empresas.shtml",
+     "publicado_em": "2026-12-27",
+     "resumo": "Para 71% dos brasileiros, o fim da escala 6x1 será ótimo ou bom para a qualidade de vida. Sobre as consequências para as empresas, 46% veem efeito negativo, ante 41% em outubro, e entre quem trabalha seis ou sete dias por semana, 39% disseram que a empresa não havia ajustado a escala em meados de dezembro.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Economia do Piauí em 2026: emprego, empresas e exportações crescem, mas renda cai",
+     "fonte": "G1 Piauí",
+     "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/economia-do-piaui-em-2026.ghtml",
+     "publicado_em": "2026-12-28",
+     "resumo": "Entre janeiro e agosto, foram abertas 30,2 mil empresas no Piauí; o saldo de empregos formais chegou a 17,8 mil vagas até outubro e as exportações cresceram 16,4% até novembro. O rendimento médio caiu para R$ 2.547 no segundo trimestre, o segundo menor do Brasil; entre janeiro e novembro, o Estado exportou US$ 1,372 bilhão, com a soja como principal produto.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "Café com Arte é reconhecido como Patrimônio Cultural Imaterial de Belém",
+     "fonte": "O Liberal",
+     "url": "https://www.oliberal.com/belem/cafe-com-arte-e-reconhecido-como-patrimonio-cultural-imaterial-de-belem-1.1207606",
+     "publicado_em": "2026-12-27",
+     "resumo": "O Café com Arte foi reconhecido como Patrimônio Cultural de Natureza Imaterial de Belém pela Lei nº 10.427, sancionada em 3 de dezembro. A lei considera o espaço uma expressão cultural que reúne valorização de artistas locais, saberes tradicionais, economia criativa e convivência social; o estabelecimento funciona desde 2002 em um casarão de 1918, no bairro de Nazaré.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Há uma ‘indústria do fogo’ na Amazônia para degradar floresta e ocupar terras",
+     "fonte": "Observador",
+     "url": "https://observador.pt/2026/12/27/ha-uma-industria-do-fogo-na-amazonia-para-degradar-floresta-e-ocupar-terras/",
+     "publicado_em": "2026-12-27",
+     "resumo": "O ministro do Meio Ambiente e Mudança do Clima afirmou que criminosos recorrem a incêndios para degradar florestas e ocupar terras públicas. Segundo ele, em algumas regiões cerca de 30% da área atingida neste ano era de floresta, ante 3% a 5% anteriormente; no Pará, o Prevfogo/Ibama registrou 290 incêndios até 16 de dezembro e equipes embargaram cerca de 20,9 mil hectares em 12 municípios.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "Retro 2026 - Café/Cepea: safra recorde pressiona cotações; estoques baixos e clima mantêm volatilidade",
+     "fonte": "Cepea/Esalq-USP",
+     "url": "https://www.cepea.org.br/br/diarias-de-mercado/retro-2026-cafe-cepea-safra-recorde-pressiona-cotacoes-estoques-baixos-e-clima-mantem-volatilidade.aspx",
+     "publicado_em": "2026-12-23",
+     "resumo": "Até 21 de dezembro, o Indicador CEPEA/ESALQ do arábica acumulou desvalorização nominal de 23,7% na média de 2026 frente a 2025. O robusta caiu 33,9% na média anual, influenciado pela ampla oferta internacional e pela safra recorde do Vietnã; estoques globais ajustados, clima, geopolítica e câmbio mantiveram a volatilidade.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Jovens priorizam independência financeira e deixam aposentadoria em segundo plano, diz pesquisa",
+     "fonte": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/jovens-priorizam-independencia-financeira-e-deixam-aposentadoria-em-segundo-plano-diz-pesquisa.shtml",
+     "publicado_em": "2026-12-27",
+     "resumo": "No estudo Previdência POP, do Instituto Locomotiva, independência financeira foi citada por 39% dos jovens e reserva para emergências por 36%; guardar dinheiro para a velhice ficou em sétimo lugar, com 19%. A pesquisa ouviu mil pessoas de 18 a 30 anos; 37% temem ficar sem dinheiro e 27% depender de outras pessoas nas próximas décadas.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Sete das 10 habilidades mais procuradas pelas empresas em 2027 não são técnicas, aponta estudo",
+     "fonte": "Surgiu",
+     "url": "https://surgiu.com.br/2026/12/27/sete-das-10-habilidades-mais-procuradas-pelas-empresas-em-2027-nao-sao-tecnicas-aponta-estudo/",
+     "publicado_em": "2026-12-27",
+     "resumo": "O Future of Jobs Report 2027, do Fórum Econômico Mundial, aponta que sete das dez competências mais procuradas não são técnicas. Letramento em IA aparece em primeiro, com 53% dos empregadores, seguido por aplicação de IA, automação e dados, com 52%; no Brasil, aplicação de IA, automação e dados e pensamento analítico e sistêmico lideram, ambos com 56%.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 25
+}

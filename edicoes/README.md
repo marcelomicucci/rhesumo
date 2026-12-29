@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [29/12/2026](2026/12/2026-12-29.md) — Operação de viagens sob pressão de greves, conflitos e clima, enquanto IA e conectividade avançam
 - [28/12/2026](2026/12/2026-12-28.md) — Demanda de viagens segue forte; clima, conflitos, custos e IA elevam a agenda operacional
 - [26/12/2026 · Rhesumo da Semana](2026/12/semana-2026-12-26.md) — demanda turística, conectividade e eventos avançam, enquanto clima, regulação e custos exigem preparação para 2027
 - [24/12/2026](2026/12/2026-12-24.md) — Calor extremo e pressão ambiental convivem com expansão do turismo, eventos e conectividade

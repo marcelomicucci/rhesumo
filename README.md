@@ -12,11 +12,11 @@
 
 ---
 
-### Hoje no Rhesumo · 29/12/2026
+### Hoje no Rhesumo · 30/12/2026
 
-> **Operação de viagens sob pressão de greves, conflitos e clima, enquanto IA e conectividade avançam**
+> **Greves e clima pressionam a operação, enquanto conectividade, turismo regional e IA ampliam a agenda de 2027**
 >
-> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-29)
+> [Abrir a edição completa →](https://rhesumo.rhes.com.br/#/e/2026-12-30)
 
 ---
 
@@ -40,8 +40,8 @@ Pará, Amazônia & Sustentabilidade · Café & Foodservice · Estudos & Pesquisa
 
 ## Uma memória do turismo
 
-Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **56 edições**, **873 notícias**
-e **280 alertas de viagem**, de **217 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
+Cada edição fica guardada e pesquisável. Desde 21/10/2026, já são **57 edições**, **891 notícias**
+e **285 alertas de viagem**, de **222 fontes**. A [busca avançada](https://rhesumo.rhes.com.br/#/busca) filtra por palavra,
 frase exata, período, seção, fonte, tipo (notícia, estudo, alerta) e idioma original.
 
 ## Dados abertos
@@ -56,13 +56,13 @@ Tudo está disponível em formatos simples, para ler ou reutilizar:
 
 ## Últimas edições
 
+- [30/12/2026](edicoes/2026/12/2026-12-30.md) — Greves e clima pressionam a operação, enquanto conectividade, turismo regional e IA ampliam a agenda de 2027
 - [29/12/2026](edicoes/2026/12/2026-12-29.md) — Operação de viagens sob pressão de greves, conflitos e clima, enquanto IA e conectividade avançam
 - [28/12/2026](edicoes/2026/12/2026-12-28.md) — Demanda de viagens segue forte; clima, conflitos, custos e IA elevam a agenda operacional
 - [26/12/2026 · Rhesumo da Semana](edicoes/2026/12/semana-2026-12-26.md) — demanda turística, conectividade e eventos avançam, enquanto clima, regulação e custos exigem preparação para 2027
 - [24/12/2026](edicoes/2026/12/2026-12-24.md) — Calor extremo e pressão ambiental convivem com expansão do turismo, eventos e conectividade
 - [23/12/2026](edicoes/2026/12/2026-12-23.md) — Fim de ano combina demanda forte, riscos operacionais e pressão por eficiência
 - [22/12/2026](edicoes/2026/12/2026-12-22.md) — Fim de ano reúne novas conexões e demanda, mas clima, greves e regulação pressionam a operação
-- [21/12/2026](edicoes/2026/12/2026-12-21.md) — Fim de ano combina pressão operacional, demanda turística e decisões regulatórias
 
 [Ver todas as edições →](edicoes/README.md)
 

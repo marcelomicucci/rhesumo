@@ -5,6 +5,7 @@
 
 ## Dezembro de 2026
 
+- [31/12/2026](2026/12/2026-12-31.md) — Greves e conflitos elevam o risco operacional, enquanto aviação, turismo e oportunidades regionais preparam 2027
 - [30/12/2026](2026/12/2026-12-30.md) — Greves e clima pressionam a operação, enquanto conectividade, turismo regional e IA ampliam a agenda de 2027
 - [29/12/2026](2026/12/2026-12-29.md) — Operação de viagens sob pressão de greves, conflitos e clima, enquanto IA e conectividade avançam
 - [28/12/2026](2026/12/2026-12-28.md) — Demanda de viagens segue forte; clima, conflitos, custos e IA elevam a agenda operacional

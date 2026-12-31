@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-31",
+ "data": "2026-12-31",
+ "semanal": false,
+ "numero": 58,
+ "manchete": "Greves e conflitos elevam o risco operacional, enquanto aviação, turismo e oportunidades regionais preparam 2027",
+ "resumo_executivo": [
+  "Greves no Ceará e em Portugal e cancelamentos ligados a Cuba exigem acompanhamento de itinerários e alternativas.",
+  "A Anac avalia redistribuir slots em Congonhas, a Latam concluiu a entrega de 12 jatos E195-E2 em 2026 e a Cativa encerra o ano com forte expansão.",
+  "Moses Rodrigues assumirá o Ministério do Turismo em 2027, enquanto a Feira do Empreendedor do Sebrae/PA abre pré-inscrições para rodadas de negócios no Hangar, em Belém.",
+  "Pesquisas indicam maior intenção de viagens no recesso e alta propensão de retorno entre estrangeiros que já visitaram o Brasil; o PNCP traz oportunidades em viagens, eventos e alimentação."
+ ],
+ "alertas": [
+  {
+   "titulo": "TST suspende greve dos aeroviários no CE e sindicato recorre",
+   "fonte": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/tst-suspende-greve-dos-aeroviarios-no-ce-e-sindicato-recorre.html",
+   "publicado_em": "2026-12-30",
+   "categoria": "greve",
+   "local": "Ceará",
+   "periodo": "30/12/2026; greve prevista suspensa por liminar",
+   "resumo": "O TST suspendeu a greve dos aeroviários prevista para 30 de dezembro no Ceará por falta de comunicação formal prévia de 72 horas, exigida para serviços essenciais. O Sindaero-CE informou que cumpre a decisão, mas vai recorrer e tenta abrir negociação local.",
+   "severo": false,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Air Europa cancela voos entre Madri e Havana até 4 de janeiro após ataques dos EUA a Cuba",
+   "fonte": "Mercado & Eventos",
+   "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/air-europa-cancela-voos-entre-madri-e-havana-ate-4-de-janeiro-apos-ataques-dos-eua-a-cuba/",
+   "publicado_em": "2026-12-30",
+   "categoria": "conflito",
+   "local": "Espaço aéreo cubano; rota Madri–Havana",
+   "periodo": "Até 04/01/2027",
+   "resumo": "A Air Europa cancelou os voos entre Madri e Havana até 4 de janeiro de 2027 após ataques aéreos dos Estados Unidos contra Cuba. A decisão acompanha a recomendação da EASA para que as companhias evitem o espaço aéreo cubano e afeta os voos UX051 e UX052.",
+   "severo": true,
+   "idioma_original": "pt"
+  },
+  {
+   "titulo": "Ryanair e easyJet: mais de 400 voos cancelados por greves em Portugal",
+   "fonte": "Hosteltur",
+   "url": "https://hosteltur.com/180834_las-huelgas-de-ryanair-y-easyjet-en-portugal-dejan-mas-de-400-vuelos-cancelados.html",
+   "publicado_em": "2026-12-31",
+   "categoria": "greve",
+   "local": "Aeroportos de Lisboa, Porto e Faro, Portugal",
+   "periodo": "Greve até 03/01/2027; horas extras da Ryanair até 31/01/2027",
+   "resumo": "Greves do pessoal de terra da Ryanair e dos tripulantes de cabine da easyJet em Portugal resultaram em pelo menos 403 voos cancelados. A easyJet confirmou o cancelamento antecipado de 280 dos cerca de 710 voos previstos durante cinco dias de greve; a paralisação de horas extras da Ryanair segue até 31 de janeiro.",
+   "severo": true,
+   "idioma_original": "es"
+  },
+  {
+   "titulo": "Copa Airlines retoma voos de e para Cuba com operações apenas durante o dia",
+   "fonte": "Mercado & Eventos",
+   "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/copa-airlines-retoma-voos-de-e-para-cuba-com-operacoes-apenas-durante-o-dia/",
+   "publicado_em": "2026-12-30",
+   "categoria": "conflito",
+   "local": "Voos de e para Cuba",
+   "periodo": "A partir de 30/12/2026, com operação apenas durante o dia",
+   "resumo": "A Copa Airlines retomou as operações de e para Cuba com ajustes nos itinerários para voar apenas durante o dia. A companhia informou que continuará monitorando as condições operacionais e contatará diretamente passageiros cujos itinerários forem afetados.",
+   "severo": false,
+   "idioma_original": "pt"
+  }
+ ],
+ "secoes": [
+  {
+   "titulo": "Aviação & Turismo",
+   "noticias": [
+    {
+     "titulo": "Moses Rodrigues é anunciado novo ministro do Turismo; conheça o perfil e os desafios da pasta",
+     "fonte": "Mercado & Eventos",
+     "url": "https://www.mercadoeeventos.com.br/noticias/politica/moses-rodrigues-e-anunciado-novo-ministro-do-turismo-conheca-o-perfil-e-os-desafios-da-pasta/",
+     "publicado_em": "2026-12-30",
+     "resumo": "Luiz Inácio Lula da Silva anunciou Moses Rodrigues como novo ministro do Turismo. Deputado federal pelo União Brasil do Ceará, ele assumirá a pasta em 2027, sucedendo Gustavo Feliciano, que deverá presidir a Embratur.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Anac avalia mudanças em Congonhas para receber novas aéreas, incluindo internacionais",
+     "fonte": "Portal PANROTAS",
+     "url": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/anac-avalia-mudancas-em-congonhas-para-receber-novas-aereas-incluindo-internacionais_234808.html",
+     "publicado_em": "2026-12-30",
+     "resumo": "A Anac estuda mudanças na distribuição de slots de Congonhas para ampliar a competitividade e facilitar a entrada de novas companhias. O aeroporto tem 36 slots por hora para a aviação comercial, e outros quatro slots mantidos como reserva de segurança deverão ser direcionados à aviação comercial a partir de 2028.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Aena estuda ponte aérea internacional entre Congonhas e Buenos Aires",
+     "fonte": "Portal PANROTAS",
+     "url": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aena-estuda-ponte-aerea-internacional-entre-congonhas-e-buenos-aires_234816.html",
+     "publicado_em": "2026-12-30",
+     "resumo": "A Aena Brasil estuda uma ponte aérea internacional entre Congonhas e o Aeroparque Jorge Newbery, em Buenos Aires. O diretor-presidente da concessionária informou que 17 companhias procuraram a Aena para obter informações sobre operações internacionais em Congonhas.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Latam cumpre meta de 2026 com 12 jatos da Embraer; veja a trajetória",
+     "fonte": "Portal PANROTAS",
+     "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/latam-cumpre-meta-de-2026-com-12-jatos-da-embraer-veja-a-trajetoria_234811.html",
+     "publicado_em": "2026-12-30",
+     "resumo": "A Latam Airlines Brasil e a Embraer cumpriram a meta de entregar 12 aeronaves E195-E2 em 2026. Dez unidades já estão em operação comercial, e as outras 12 aeronaves previstas no pedido firme deverão ser entregues ao longo de 2027.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "Cativa Operadora encerra 2026 com alta superior a 40% no faturamento",
+     "fonte": "Portal PANROTAS",
+     "url": "https://www.panrotas.com.br/mercado/operadoras/2026/12/cativa-operadora-encerra-2026-com-alta-superior-a-40-no-faturamento_234804.html",
+     "publicado_em": "2026-12-30",
+     "resumo": "A Cativa terminou 2026 com mais de 250 mil passageiros embarcados, alta de 50% sobre 2025. A operadora também triplicou o volume de assentos pré-comprados em bloqueios aéreos, de 50 mil para mais de 150 mil, e informou crescimento superior a 40% no faturamento.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Viagens Corporativas & Tecnologia",
+   "noticias": [
+    {
+     "titulo": "Starlink vira diferencial disputado pelas companhias aéreas em 2027",
+     "fonte": "Skift",
+     "url": "https://skift.com/2026/12/30/in-flight-wi-fi-is-airlines-new-battleground-in-2027/",
+     "publicado_em": "2026-12-30",
+     "resumo": "Companhias aéreas dos Estados Unidos disputam a instalação de Wi-Fi via satélite, com a Starlink como opção dominante e a Amazon Leo como concorrente. Southwest, United e American miram instalações até 2027; a Jefferies estima custo de cerca de US$ 500 mil por Boeing 737-800 e aproximadamente US$ 15 mil mensais por aeronave.",
+     "tipo": "noticia",
+     "idioma_original": "en"
+    }
+   ]
+  },
+  {
+   "titulo": "Feiras & Grandes Eventos",
+   "noticias": [
+    {
+     "titulo": "Feira do Empreendedor 2027 abre pré-inscrições gratuitas para mais de mil reuniões de negócios até 6 de janeiro",
+     "fonte": "Revista Bacana",
+     "url": "https://revistabacana.com.br/geral/feira-do-empreendedor-2027-abre-pre-inscricoes-gratuitas-para-mais-de-mil-reunioes-de-negocios-ate-6-de-janeiro/",
+     "publicado_em": "2026-12-30",
+     "resumo": "A Feira do Empreendedor 2027, promovida pelo Sebrae/PA, recebe pré-inscrições gratuitas até 6 de janeiro para rodadas de negócios com mais de mil reuniões entre compradores e fornecedores. As rodadas ocorrerão de 14 a 16 de janeiro, no Hangar, em Belém.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Economia, Gestão & Regulação",
+   "noticias": [
+    {
+     "titulo": "Ibovespa sobe 4,33% em 2026; dólar encerra ano em R$ 5,72, alta de 4,34%",
+     "fonte": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-30-dezembro-2026/",
+     "publicado_em": "2026-12-30",
+     "resumo": "O Ibovespa fechou 2026 com ganho de 4,33%, a 168.104,04 pontos, após recuar 0,07% no último pregão. O dólar encerrou o ano em alta de 4,34%, cotado a R$ 5,727, depois de subir 0,89% no dia.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Pará, Amazônia & Sustentabilidade",
+   "noticias": [
+    {
+     "titulo": "PRF inicia Operação Ano Novo nas rodovias federais do Pará; saiba como viajar com segurança",
+     "fonte": "G1 Pará",
+     "url": "https://g1.globo.com/pa/para/noticia/2026/12/30/prf-inicia-operacao-ano-novo-nas-rodovias-federais-do-para-saiba-como-viajar-com-seguranca.ghtml",
+     "publicado_em": "2026-12-30",
+     "resumo": "A PRF iniciou em 31 de dezembro a Operação Ano Novo 2026 nas rodovias federais do Pará, integrada à Operação Rodovida 2026/2027, com duração até 3 de janeiro. A corporação alertou que chuvas fortes aumentam o risco de aquaplanagem e reduzem drasticamente a visibilidade.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Café & Foodservice",
+   "noticias": [
+    {
+     "titulo": "Preços do café fecham com alta em NY nesta 4ª feira (30); robusta recua em Londres",
+     "fonte": "Notícias Agrícolas",
+     "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433739-arabica-coffee-rebounds-as-pending-brazil-coffee-gradings-fall-rich-asplund-barchart-1-hour-ago-columnist-dark-roasted-coffee-beans-with-scoop-by-rattanapol-via-shutterstock-dark-roasted-coffee-beans-with-scoop-by-rattanapol-via-shutterstock-march-arabica.html",
+     "publicado_em": "2026-12-30",
+     "resumo": "O contrato de arábica para março de 2027 subiu 0,32% em Nova York e fechou a 283,75 cents de dólar por libra-peso. Em Londres, o robusta do mesmo vencimento perdeu US$ 30 por tonelada, ou 1,05%, encerrando a US$ 2.834 por tonelada.",
+     "tipo": "noticia",
+     "idioma_original": "pt"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudos & Pesquisas",
+   "noticias": [
+    {
+     "titulo": "53% dos brasileiros pretendem viajar no recesso de fim de ano, aponta pesquisa",
+     "fonte": "Focus Poder",
+     "url": "https://focuspoder.com.br/53-dos-brasileiros-pretendem-viajar-no-recesso-de-fim-de-ano-aponta-pesquisa",
+     "publicado_em": "2026-12-30",
+     "resumo": "Pesquisa do Instituto Locomotiva com a QuestionPro indica que 53% pretendem viajar no recesso, contra 47% em 2025. Entre os que planejam viajar, 65% preferem praias ou cidades litorâneas; hotéis e pousadas lideram a hospedagem com 48%, e hotéis, pousadas e imóveis alugados somam 74% das preferências.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    },
+    {
+     "titulo": "72% dos turistas internacionais que visitaram o Brasil planejam voltar ao país",
+     "fonte": "Jalapão News",
+     "url": "https://jalapaonews.com.br/turismo/72-dos-turistas-internacionais-que-visitaram-o-brasil-planejam-voltar-ao-pais",
+     "publicado_em": "2026-12-30",
+     "resumo": "Pesquisa da Embratur com a Ipsos ouviu 20.900 viajantes estrangeiros em 24 países. Entre os que já visitaram o Brasil, 53% recomendariam o país com notas 9 ou 10 e 72% pretendem voltar; natureza e paisagens tiveram 87% de aprovação, hospitalidade 83%, cultura 82% e gastronomia 80%.",
+     "tipo": "estudo",
+     "idioma_original": "pt"
+    }
+   ]
+  }
+ ],
+ "fontes_consultadas": 32
+}
